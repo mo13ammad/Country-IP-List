@@ -1,4 +1,4 @@
-# Last update: 2026-11-28 14:40:20 UTC
+# Last update: 2026-11-28 21:56:16 UTC
 # Country: ID
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ID&v4_format=prefix
 
@@ -2031,6 +2031,7 @@
 :do { add address=2001:df7:eb00::/48 list=IDv6 } on-error={}
 :do { add address=2001:df7:ebc0::/48 list=IDv6 } on-error={}
 :do { add address=2001:df7:ec40::/48 list=IDv6 } on-error={}
+:do { add address=2001:df7:ecc0::/48 list=IDv6 } on-error={}
 :do { add address=2001:df7:ed00::/48 list=IDv6 } on-error={}
 :do { add address=2001:df7:f100::/48 list=IDv6 } on-error={}
 :do { add address=2001:df7:f200::/48 list=IDv6 } on-error={}
@@ -7536,6 +7537,7 @@
 :do { add address=141.229.54.0/23 list=IP-ID } on-error={}
 :do { add address=141.229.60.0/23 list=IP-ID } on-error={}
 :do { add address=141.229.66.0/23 list=IP-ID } on-error={}
+:do { add address=141.229.92.0/23 list=IP-ID } on-error={}
 :do { add address=144.48.12.0/22 list=IP-ID } on-error={}
 :do { add address=144.79.9.0/24 list=IP-ID } on-error={}
 :do { add address=144.79.17.0/24 list=IP-ID } on-error={}
@@ -8584,6 +8586,7 @@
 :do { add address=192.77.8.0/24 list=IP-ID } on-error={}
 :do { add address=192.77.17.0/24 list=IP-ID } on-error={}
 :do { add address=192.82.230.0/24 list=IP-ID } on-error={}
+:do { add address=192.83.104.0/24 list=IP-ID } on-error={}
 :do { add address=192.86.132.0/24 list=IP-ID } on-error={}
 :do { add address=192.88.101.0/24 list=IP-ID } on-error={}
 :do { add address=192.92.15.0/24 list=IP-ID } on-error={}

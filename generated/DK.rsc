@@ -1,4 +1,4 @@
-# Last update: 2026-11-28 14:40:20 UTC
+# Last update: 2026-11-28 21:56:16 UTC
 # Country: DK
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=DK&v4_format=prefix
 
@@ -409,6 +409,7 @@
 :do { add address=2a13:e740::/29 list=DKv6 } on-error={}
 :do { add address=2a13:ec80::/29 list=DKv6 } on-error={}
 :do { add address=2a13:f540::/29 list=DKv6 } on-error={}
+:do { add address=2a14:1ac0::/32 list=DKv6 } on-error={}
 :do { add address=2a14:1c80::/29 list=DKv6 } on-error={}
 :do { add address=2a14:4640::/29 list=DKv6 } on-error={}
 :do { add address=2a14:50c0::/29 list=DKv6 } on-error={}

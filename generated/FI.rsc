@@ -1,4 +1,4 @@
-# Last update: 2026-11-28 14:40:20 UTC
+# Last update: 2026-11-28 21:56:16 UTC
 # Country: FI
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=FI&v4_format=prefix
 
@@ -270,14 +270,12 @@
 :do { add address=2a0e:8bc0::/29 list=FIv6 } on-error={}
 :do { add address=2a0e:9200::/29 list=FIv6 } on-error={}
 :do { add address=2a0e:cd80::/29 list=FIv6 } on-error={}
-:do { add address=2a0e:d9c0::/29 list=FIv6 } on-error={}
 :do { add address=2a0e:dd00::/29 list=FIv6 } on-error={}
 :do { add address=2a0e:e180::/29 list=FIv6 } on-error={}
 :do { add address=2a0f:180::/29 list=FIv6 } on-error={}
 :do { add address=2a0f:1d80::/29 list=FIv6 } on-error={}
 :do { add address=2a0f:4080::/29 list=FIv6 } on-error={}
 :do { add address=2a0f:5800::/29 list=FIv6 } on-error={}
-:do { add address=2a0f:5e80::/29 list=FIv6 } on-error={}
 :do { add address=2a0f:8d40::/29 list=FIv6 } on-error={}
 :do { add address=2a0f:ab40::/32 list=FIv6 } on-error={}
 :do { add address=2a0f:c5c0::/29 list=FIv6 } on-error={}
@@ -667,7 +665,8 @@
 :do { add address=94.22.0.0/16 list=IP-FI } on-error={}
 :do { add address=94.101.0.0/21 list=IP-FI } on-error={}
 :do { add address=94.101.8.0/23 list=IP-FI } on-error={}
-:do { add address=94.101.12.0/22 list=IP-FI } on-error={}
+:do { add address=94.101.12.0/23 list=IP-FI } on-error={}
+:do { add address=94.101.14.0/24 list=IP-FI } on-error={}
 :do { add address=94.126.160.0/21 list=IP-FI } on-error={}
 :do { add address=94.154.13.0/24 list=IP-FI } on-error={}
 :do { add address=94.199.56.0/21 list=IP-FI } on-error={}

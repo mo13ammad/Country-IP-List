@@ -1,4 +1,4 @@
-# Last update: 2026-11-28 14:40:20 UTC
+# Last update: 2026-11-28 21:56:16 UTC
 # Country: SE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SE&v4_format=prefix
 
@@ -71,6 +71,9 @@
 :do { add address=2001:678:1280::/48 list=SEv6 } on-error={}
 :do { add address=2001:678:1324::/48 list=SEv6 } on-error={}
 :do { add address=2001:678:1400::/48 list=SEv6 } on-error={}
+:do { add address=2001:678:1428::/48 list=SEv6 } on-error={}
+:do { add address=2001:678:142c::/48 list=SEv6 } on-error={}
+:do { add address=2001:678:1430::/48 list=SEv6 } on-error={}
 :do { add address=2001:67c:1c::/48 list=SEv6 } on-error={}
 :do { add address=2001:67c:3c::/48 list=SEv6 } on-error={}
 :do { add address=2001:67c:d8::/48 list=SEv6 } on-error={}
@@ -433,7 +436,6 @@
 :do { add address=2a00:7800::/32 list=SEv6 } on-error={}
 :do { add address=2a00:8280::/32 list=SEv6 } on-error={}
 :do { add address=2a00:9620::/32 list=SEv6 } on-error={}
-:do { add address=2a00:96c0::/32 list=SEv6 } on-error={}
 :do { add address=2a00:9760::/32 list=SEv6 } on-error={}
 :do { add address=2a00:a140::/32 list=SEv6 } on-error={}
 :do { add address=2a00:a760::/32 list=SEv6 } on-error={}
@@ -942,7 +944,6 @@
 :do { add address=37.122.144.0/22 list=IP-SE } on-error={}
 :do { add address=37.123.128.0/18 list=IP-SE } on-error={}
 :do { add address=37.123.224.0/21 list=IP-SE } on-error={}
-:do { add address=37.139.152.0/21 list=IP-SE } on-error={}
 :do { add address=37.152.56.0/21 list=IP-SE } on-error={}
 :do { add address=37.153.138.0/23 list=IP-SE } on-error={}
 :do { add address=37.153.172.0/23 list=IP-SE } on-error={}
@@ -1320,7 +1321,6 @@
 :do { add address=85.197.128.0/18 list=IP-SE } on-error={}
 :do { add address=85.208.44.0/22 list=IP-SE } on-error={}
 :do { add address=85.208.80.0/22 list=IP-SE } on-error={}
-:do { add address=85.208.164.0/22 list=IP-SE } on-error={}
 :do { add address=85.224.0.0/13 list=IP-SE } on-error={}
 :do { add address=85.232.160.0/19 list=IP-SE } on-error={}
 :do { add address=85.235.0.0/19 list=IP-SE } on-error={}
@@ -2327,9 +2327,6 @@
 :do { add address=192.16.131.0/24 list=IP-SE } on-error={}
 :do { add address=192.16.132.0/24 list=IP-SE } on-error={}
 :do { add address=192.16.133.0/24 list=IP-SE } on-error={}
-:do { add address=192.16.134.0/24 list=IP-SE } on-error={}
-:do { add address=192.16.135.0/24 list=IP-SE } on-error={}
-:do { add address=192.16.136.0/24 list=IP-SE } on-error={}
 :do { add address=192.16.138.0/24 list=IP-SE } on-error={}
 :do { add address=192.16.139.0/24 list=IP-SE } on-error={}
 :do { add address=192.16.140.0/24 list=IP-SE } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2026-11-28 14:40:20 UTC
+# Last update: 2026-11-28 21:56:16 UTC
 # Country: US
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=US&v4_format=prefix
 
@@ -35497,6 +35497,7 @@
 :do { add address=156.9.160.0/22 list=IP-US } on-error={}
 :do { add address=156.9.164.0/22 list=IP-US } on-error={}
 :do { add address=156.9.172.0/22 list=IP-US } on-error={}
+:do { add address=156.9.176.0/22 list=IP-US } on-error={}
 :do { add address=156.9.180.0/22 list=IP-US } on-error={}
 :do { add address=156.9.184.0/22 list=IP-US } on-error={}
 :do { add address=156.9.192.0/22 list=IP-US } on-error={}
@@ -48876,6 +48877,7 @@
 :do { add address=192.132.246.0/24 list=IP-US } on-error={}
 :do { add address=192.132.254.0/24 list=IP-US } on-error={}
 :do { add address=192.132.255.0/24 list=IP-US } on-error={}
+:do { add address=192.133.0.0/23 list=IP-US } on-error={}
 :do { add address=192.133.3.0/24 list=IP-US } on-error={}
 :do { add address=192.133.4.0/24 list=IP-US } on-error={}
 :do { add address=192.133.5.0/24 list=IP-US } on-error={}
@@ -51988,6 +51990,7 @@
 :do { add address=192.195.205.0/24 list=IP-US } on-error={}
 :do { add address=192.195.206.0/24 list=IP-US } on-error={}
 :do { add address=192.195.207.0/24 list=IP-US } on-error={}
+:do { add address=192.195.210.0/24 list=IP-US } on-error={}
 :do { add address=192.195.211.0/24 list=IP-US } on-error={}
 :do { add address=192.195.212.0/24 list=IP-US } on-error={}
 :do { add address=192.195.213.0/24 list=IP-US } on-error={}
@@ -66315,6 +66318,7 @@
 :do { add address=199.246.106.0/24 list=IP-US } on-error={}
 :do { add address=199.246.120.0/22 list=IP-US } on-error={}
 :do { add address=199.246.124.0/22 list=IP-US } on-error={}
+:do { add address=199.246.140.0/22 list=IP-US } on-error={}
 :do { add address=199.246.144.0/22 list=IP-US } on-error={}
 :do { add address=199.246.255.0/24 list=IP-US } on-error={}
 :do { add address=199.247.0.0/19 list=IP-US } on-error={}

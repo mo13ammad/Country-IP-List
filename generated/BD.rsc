@@ -1,4 +1,4 @@
-# Last update: 2026-11-28 14:40:20 UTC
+# Last update: 2026-11-28 21:56:16 UTC
 # Country: BD
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BD&v4_format=prefix
 
@@ -769,7 +769,6 @@
 :do { add address=2001:df6:3c40::/48 list=BDv6 } on-error={}
 :do { add address=2001:df6:3d80::/48 list=BDv6 } on-error={}
 :do { add address=2001:df6:4280::/48 list=BDv6 } on-error={}
-:do { add address=2001:df6:4300::/48 list=BDv6 } on-error={}
 :do { add address=2001:df6:4340::/48 list=BDv6 } on-error={}
 :do { add address=2001:df6:4380::/48 list=BDv6 } on-error={}
 :do { add address=2001:df6:4440::/48 list=BDv6 } on-error={}
@@ -983,6 +982,7 @@
 :do { add address=2001:df7:f480::/48 list=BDv6 } on-error={}
 :do { add address=2001:df7:f780::/48 list=BDv6 } on-error={}
 :do { add address=2001:df7:fe80::/48 list=BDv6 } on-error={}
+:do { add address=2001:9480::/32 list=BDv6 } on-error={}
 :do { add address=2400:1020::/32 list=BDv6 } on-error={}
 :do { add address=2400:10c0::/32 list=BDv6 } on-error={}
 :do { add address=2400:1140::/32 list=BDv6 } on-error={}
@@ -1334,6 +1334,7 @@
 :do { add address=2402:8340::/32 list=BDv6 } on-error={}
 :do { add address=2402:8460::/32 list=BDv6 } on-error={}
 :do { add address=2402:84a0::/32 list=BDv6 } on-error={}
+:do { add address=2402:8520::/32 list=BDv6 } on-error={}
 :do { add address=2402:8640::/32 list=BDv6 } on-error={}
 :do { add address=2402:88c0::/32 list=BDv6 } on-error={}
 :do { add address=2402:9040::/32 list=BDv6 } on-error={}
@@ -3559,6 +3560,7 @@
 :do { add address=141.229.64.0/23 list=IP-BD } on-error={}
 :do { add address=141.229.76.0/23 list=IP-BD } on-error={}
 :do { add address=141.229.82.0/23 list=IP-BD } on-error={}
+:do { add address=141.229.90.0/23 list=IP-BD } on-error={}
 :do { add address=144.48.84.0/22 list=IP-BD } on-error={}
 :do { add address=144.48.96.0/22 list=IP-BD } on-error={}
 :do { add address=144.48.108.0/22 list=IP-BD } on-error={}

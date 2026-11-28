@@ -1,4 +1,4 @@
-# Last update: 2026-11-28 14:40:20 UTC
+# Last update: 2026-11-28 21:56:16 UTC
 # Country: CA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CA&v4_format=prefix
 
@@ -5944,6 +5944,7 @@
 :do { add address=198.134.244.0/24 list=IP-CA } on-error={}
 :do { add address=198.134.246.0/24 list=IP-CA } on-error={}
 :do { add address=198.135.72.0/24 list=IP-CA } on-error={}
+:do { add address=198.135.79.0/24 list=IP-CA } on-error={}
 :do { add address=198.135.116.0/24 list=IP-CA } on-error={}
 :do { add address=198.135.117.0/24 list=IP-CA } on-error={}
 :do { add address=198.135.126.0/24 list=IP-CA } on-error={}
