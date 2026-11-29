@@ -1,4 +1,4 @@
-# Last update: 2026-11-29 11:09:45 UTC
+# Last update: 2026-11-29 19:38:52 UTC
 # Country: AR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AR&v4_format=prefix
 
@@ -651,6 +651,7 @@
 :do { add address=2803:7440::/32 list=ARv6 } on-error={}
 :do { add address=2803:7460::/32 list=ARv6 } on-error={}
 :do { add address=2803:7480::/32 list=ARv6 } on-error={}
+:do { add address=2803:74b0::/32 list=ARv6 } on-error={}
 :do { add address=2803:7540::/32 list=ARv6 } on-error={}
 :do { add address=2803:7550::/32 list=ARv6 } on-error={}
 :do { add address=2803:7560::/32 list=ARv6 } on-error={}

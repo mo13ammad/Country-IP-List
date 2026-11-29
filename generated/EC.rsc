@@ -1,4 +1,4 @@
-# Last update: 2026-11-29 11:09:45 UTC
+# Last update: 2026-11-29 19:38:52 UTC
 # Country: EC
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=EC&v4_format=prefix
 
@@ -279,6 +279,7 @@
 :do { add address=2803:f0a0::/32 list=ECv6 } on-error={}
 :do { add address=2803:f1d0::/32 list=ECv6 } on-error={}
 :do { add address=2803:f2d0::/32 list=ECv6 } on-error={}
+:do { add address=2803:f4b0::/32 list=ECv6 } on-error={}
 :do { add address=2803:f510::/32 list=ECv6 } on-error={}
 :do { add address=2803:f6a0::/32 list=ECv6 } on-error={}
 :do { add address=2803:f760::/32 list=ECv6 } on-error={}

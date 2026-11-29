@@ -1,4 +1,4 @@
-# Last update: 2026-11-29 11:09:45 UTC
+# Last update: 2026-11-29 19:38:52 UTC
 # Country: BR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BR&v4_format=prefix
 
@@ -17892,7 +17892,8 @@
 :do { add address=186.196.80.0/20 list=IP-BR } on-error={}
 :do { add address=186.196.96.0/22 list=IP-BR } on-error={}
 :do { add address=186.196.100.0/22 list=IP-BR } on-error={}
-:do { add address=186.196.104.0/21 list=IP-BR } on-error={}
+:do { add address=186.196.104.0/22 list=IP-BR } on-error={}
+:do { add address=186.196.108.0/22 list=IP-BR } on-error={}
 :do { add address=186.196.112.0/24 list=IP-BR } on-error={}
 :do { add address=186.196.113.0/24 list=IP-BR } on-error={}
 :do { add address=186.196.114.0/24 list=IP-BR } on-error={}

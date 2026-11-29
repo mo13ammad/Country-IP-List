@@ -1,4 +1,4 @@
-# Last update: 2026-11-29 11:09:45 UTC
+# Last update: 2026-11-29 19:38:52 UTC
 # Country: HN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=HN&v4_format=prefix
 
@@ -96,6 +96,7 @@
 :do { add address=2803:acc0::/32 list=HNv6 } on-error={}
 :do { add address=2803:add0::/32 list=HNv6 } on-error={}
 :do { add address=2803:aec0::/32 list=HNv6 } on-error={}
+:do { add address=2803:b4b0::/32 list=HNv6 } on-error={}
 :do { add address=2803:b6e0::/32 list=HNv6 } on-error={}
 :do { add address=2803:b700::/32 list=HNv6 } on-error={}
 :do { add address=2803:bb50::/32 list=HNv6 } on-error={}
