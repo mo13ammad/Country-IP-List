@@ -1,4 +1,4 @@
-# Last update: 2026-11-29 02:44:29 UTC
+# Last update: 2026-11-29 11:09:45 UTC
 # Country: TR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TR&v4_format=prefix
 
