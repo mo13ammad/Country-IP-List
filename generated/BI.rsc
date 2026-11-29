@@ -1,4 +1,4 @@
-# Last update: 2026-11-28 21:56:16 UTC
+# Last update: 2026-11-29 02:44:29 UTC
 # Country: BI
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BI&v4_format=prefix
 

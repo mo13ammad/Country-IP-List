@@ -1,4 +1,4 @@
-# Last update: 2026-11-28 21:56:16 UTC
+# Last update: 2026-11-29 02:44:29 UTC
 # Country: CY
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CY&v4_format=prefix
 
