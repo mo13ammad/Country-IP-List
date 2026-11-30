@@ -1,4 +1,4 @@
-# Last update: 2026-11-30 10:44:02 UTC
+# Last update: 2026-11-30 23:47:16 UTC
 # Country: SZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SZ&v4_format=prefix
 
