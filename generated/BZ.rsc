@@ -1,4 +1,4 @@
-# Last update: 2026-11-30 23:47:16 UTC
+# Last update: 2026-12-01 12:43:54 UTC
 # Country: BZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BZ&v4_format=prefix
 
