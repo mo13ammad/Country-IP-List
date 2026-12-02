@@ -1,4 +1,4 @@
-# Last update: 2026-11-30 23:47:16 UTC
+# Last update: 2026-12-02 11:25:26 UTC
 # Country: AD
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AD&v4_format=prefix
 

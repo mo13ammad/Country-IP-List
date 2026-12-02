@@ -1,4 +1,4 @@
-# Last update: 2026-12-01 12:43:54 UTC
+# Last update: 2026-12-02 11:25:26 UTC
 # Country: DE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=DE&v4_format=prefix
 
@@ -13127,7 +13127,8 @@
 :do { add address=195.138.54.0/24 list=IP-DE } on-error={}
 :do { add address=195.138.55.0/24 list=IP-DE } on-error={}
 :do { add address=195.138.57.0/24 list=IP-DE } on-error={}
-:do { add address=195.138.58.0/23 list=IP-DE } on-error={}
+:do { add address=195.138.58.0/24 list=IP-DE } on-error={}
+:do { add address=195.138.59.0/24 list=IP-DE } on-error={}
 :do { add address=195.138.60.0/24 list=IP-DE } on-error={}
 :do { add address=195.138.61.0/24 list=IP-DE } on-error={}
 :do { add address=195.138.62.0/24 list=IP-DE } on-error={}
@@ -13382,7 +13383,18 @@
 :do { add address=195.250.57.0/24 list=IP-DE } on-error={}
 :do { add address=195.252.128.0/19 list=IP-DE } on-error={}
 :do { add address=195.252.160.0/19 list=IP-DE } on-error={}
-:do { add address=195.253.0.0/17 list=IP-DE } on-error={}
+:do { add address=195.253.0.0/21 list=IP-DE } on-error={}
+:do { add address=195.253.8.0/21 list=IP-DE } on-error={}
+:do { add address=195.253.16.0/22 list=IP-DE } on-error={}
+:do { add address=195.253.20.0/24 list=IP-DE } on-error={}
+:do { add address=195.253.21.0/24 list=IP-DE } on-error={}
+:do { add address=195.253.22.0/23 list=IP-DE } on-error={}
+:do { add address=195.253.24.0/22 list=IP-DE } on-error={}
+:do { add address=195.253.28.0/23 list=IP-DE } on-error={}
+:do { add address=195.253.30.0/24 list=IP-DE } on-error={}
+:do { add address=195.253.31.0/24 list=IP-DE } on-error={}
+:do { add address=195.253.32.0/19 list=IP-DE } on-error={}
+:do { add address=195.253.64.0/18 list=IP-DE } on-error={}
 :do { add address=195.253.128.0/18 list=IP-DE } on-error={}
 :do { add address=195.253.192.0/22 list=IP-DE } on-error={}
 :do { add address=195.253.196.0/24 list=IP-DE } on-error={}

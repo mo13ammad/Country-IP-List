@@ -1,4 +1,4 @@
-# Last update: 2026-12-01 12:43:54 UTC
+# Last update: 2026-12-02 11:25:26 UTC
 # Country: US
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=US&v4_format=prefix
 
@@ -79457,6 +79457,7 @@
 :do { add address=216.30.157.0/24 list=IP-US } on-error={}
 :do { add address=216.30.158.0/23 list=IP-US } on-error={}
 :do { add address=216.30.160.0/21 list=IP-US } on-error={}
+:do { add address=216.30.168.0/22 list=IP-US } on-error={}
 :do { add address=216.30.168.0/22 list=IP-US } on-error={}
 :do { add address=216.30.174.0/24 list=IP-US } on-error={}
 :do { add address=216.30.175.0/24 list=IP-US } on-error={}

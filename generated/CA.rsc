@@ -1,4 +1,4 @@
-# Last update: 2026-12-01 12:43:54 UTC
+# Last update: 2026-12-02 11:25:26 UTC
 # Country: CA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CA&v4_format=prefix
 
@@ -1620,6 +1620,7 @@
 :do { add address=24.245.224.0/20 list=IP-CA } on-error={}
 :do { add address=24.246.0.0/18 list=IP-CA } on-error={}
 :do { add address=24.246.64.0/19 list=IP-CA } on-error={}
+:do { add address=27.0.80.0/21 list=IP-CA } on-error={}
 :do { add address=31.207.2.0/23 list=IP-CA } on-error={}
 :do { add address=31.222.230.0/24 list=IP-CA } on-error={}
 :do { add address=37.143.128.0/22 list=IP-CA } on-error={}
@@ -3805,6 +3806,7 @@
 :do { add address=160.20.232.0/22 list=IP-CA } on-error={}
 :do { add address=160.32.192.0/19 list=IP-CA } on-error={}
 :do { add address=160.106.0.0/16 list=IP-CA } on-error={}
+:do { add address=160.222.168.0/21 list=IP-CA } on-error={}
 :do { add address=161.38.13.0/24 list=IP-CA } on-error={}
 :do { add address=161.38.14.0/24 list=IP-CA } on-error={}
 :do { add address=161.38.15.0/24 list=IP-CA } on-error={}
@@ -7554,6 +7556,7 @@
 :do { add address=199.255.216.0/21 list=IP-CA } on-error={}
 :do { add address=200.50.136.0/21 list=IP-CA } on-error={}
 :do { add address=202.37.170.0/24 list=IP-CA } on-error={}
+:do { add address=202.68.96.0/21 list=IP-CA } on-error={}
 :do { add address=202.73.7.0/24 list=IP-CA } on-error={}
 :do { add address=202.91.36.0/22 list=IP-CA } on-error={}
 :do { add address=202.130.217.0/24 list=IP-CA } on-error={}
@@ -10172,6 +10175,7 @@
 :do { add address=216.26.192.0/19 list=IP-CA } on-error={}
 :do { add address=216.36.128.0/18 list=IP-CA } on-error={}
 :do { add address=216.37.112.0/20 list=IP-CA } on-error={}
+:do { add address=216.38.96.0/21 list=IP-CA } on-error={}
 :do { add address=216.38.167.0/24 list=IP-CA } on-error={}
 :do { add address=216.38.232.0/22 list=IP-CA } on-error={}
 :do { add address=216.38.236.0/22 list=IP-CA } on-error={}

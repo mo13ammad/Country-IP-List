@@ -1,4 +1,4 @@
-# Last update: 2026-12-01 12:43:54 UTC
+# Last update: 2026-12-02 11:25:26 UTC
 # Country: FR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=FR&v4_format=prefix
 
@@ -2334,6 +2334,7 @@
 :do { add address=89.30.0.0/17 list=IP-FR } on-error={}
 :do { add address=89.31.144.0/21 list=IP-FR } on-error={}
 :do { add address=89.31.210.0/23 list=IP-FR } on-error={}
+:do { add address=89.32.206.0/24 list=IP-FR } on-error={}
 :do { add address=89.33.144.0/21 list=IP-FR } on-error={}
 :do { add address=89.35.96.0/21 list=IP-FR } on-error={}
 :do { add address=89.35.104.0/21 list=IP-FR } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2026-12-01 12:43:54 UTC
+# Last update: 2026-12-02 11:25:26 UTC
 # Country: GB
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GB&v4_format=prefix
 
@@ -775,7 +775,6 @@
 :do { add address=2a02:5680::/32 list=GBv6 } on-error={}
 :do { add address=2a02:56c0::/32 list=GBv6 } on-error={}
 :do { add address=2a02:56e0::/32 list=GBv6 } on-error={}
-:do { add address=2a02:5780::/32 list=GBv6 } on-error={}
 :do { add address=2a02:5860::/32 list=GBv6 } on-error={}
 :do { add address=2a02:59a0::/32 list=GBv6 } on-error={}
 :do { add address=2a02:5ba0::/32 list=GBv6 } on-error={}
@@ -906,7 +905,6 @@
 :do { add address=2a03:7600::/32 list=GBv6 } on-error={}
 :do { add address=2a03:76a0::/32 list=GBv6 } on-error={}
 :do { add address=2a03:76c0::/32 list=GBv6 } on-error={}
-:do { add address=2a03:7e00::/32 list=GBv6 } on-error={}
 :do { add address=2a03:7e80::/29 list=GBv6 } on-error={}
 :do { add address=2a03:7f80::/32 list=GBv6 } on-error={}
 :do { add address=2a03:80e0::/32 list=GBv6 } on-error={}
@@ -1114,8 +1112,6 @@
 :do { add address=2a05:4200::/29 list=GBv6 } on-error={}
 :do { add address=2a05:4340::/29 list=GBv6 } on-error={}
 :do { add address=2a05:4640::/29 list=GBv6 } on-error={}
-:do { add address=2a05:4b80::/29 list=GBv6 } on-error={}
-:do { add address=2a05:4bc0::/29 list=GBv6 } on-error={}
 :do { add address=2a05:5200::/29 list=GBv6 } on-error={}
 :do { add address=2a05:5240::/29 list=GBv6 } on-error={}
 :do { add address=2a05:5a40::/29 list=GBv6 } on-error={}
@@ -1413,7 +1409,6 @@
 :do { add address=2a0a:5940::/29 list=GBv6 } on-error={}
 :do { add address=2a0a:5a40::/29 list=GBv6 } on-error={}
 :do { add address=2a0a:6600::/29 list=GBv6 } on-error={}
-:do { add address=2a0a:6880::/29 list=GBv6 } on-error={}
 :do { add address=2a0a:6e40::/29 list=GBv6 } on-error={}
 :do { add address=2a0a:7100::/29 list=GBv6 } on-error={}
 :do { add address=2a0a:72c0::/32 list=GBv6 } on-error={}

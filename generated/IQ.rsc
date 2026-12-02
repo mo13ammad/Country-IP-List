@@ -1,4 +1,4 @@
-# Last update: 2026-12-01 12:43:54 UTC
+# Last update: 2026-12-02 11:25:26 UTC
 # Country: IQ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IQ&v4_format=prefix
 
@@ -122,6 +122,7 @@
 :do { add address=2a14:1680::/29 list=IQv6 } on-error={}
 :do { add address=2a14:1780::/29 list=IQv6 } on-error={}
 :do { add address=2a14:1940::/29 list=IQv6 } on-error={}
+:do { add address=2a14:1e80::/29 list=IQv6 } on-error={}
 :do { add address=2a14:2c80::/29 list=IQv6 } on-error={}
 :do { add address=2a14:3540::/32 list=IQv6 } on-error={}
 :do { add address=2a14:4200::/29 list=IQv6 } on-error={}
