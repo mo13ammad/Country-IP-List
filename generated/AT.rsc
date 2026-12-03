@@ -1,4 +1,4 @@
-# Last update: 2026-12-02 11:25:26 UTC
+# Last update: 2026-12-03 14:00:29 UTC
 # Country: AT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AT&v4_format=prefix
 
@@ -1280,6 +1280,7 @@
 :do { add address=130.0.64.0/22 list=IP-AT } on-error={}
 :do { add address=130.0.68.0/22 list=IP-AT } on-error={}
 :do { add address=131.130.0.0/16 list=IP-AT } on-error={}
+:do { add address=131.162.112.0/21 list=IP-AT } on-error={}
 :do { add address=134.255.210.0/23 list=IP-AT } on-error={}
 :do { add address=137.83.86.0/24 list=IP-AT } on-error={}
 :do { add address=137.208.0.0/16 list=IP-AT } on-error={}

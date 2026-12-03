@@ -1,4 +1,4 @@
-# Last update: 2026-12-02 11:25:26 UTC
+# Last update: 2026-12-03 14:00:29 UTC
 # Country: BR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BR&v4_format=prefix
 
@@ -8538,7 +8538,6 @@
 :do { add address=2804:9454::/32 list=BRv6 } on-error={}
 :do { add address=2804:9458::/32 list=BRv6 } on-error={}
 :do { add address=2804:945c::/32 list=BRv6 } on-error={}
-:do { add address=2804:9460::/32 list=BRv6 } on-error={}
 :do { add address=2804:9464::/32 list=BRv6 } on-error={}
 :do { add address=2804:9468::/32 list=BRv6 } on-error={}
 :do { add address=2804:946c::/32 list=BRv6 } on-error={}
@@ -8983,6 +8982,8 @@
 :do { add address=2804:9b4c::/32 list=BRv6 } on-error={}
 :do { add address=2804:9b50::/32 list=BRv6 } on-error={}
 :do { add address=2804:9b54::/32 list=BRv6 } on-error={}
+:do { add address=2804:9b58::/32 list=BRv6 } on-error={}
+:do { add address=2804:9b5c::/32 list=BRv6 } on-error={}
 :do { add address=2a00:aee0::/29 list=BRv6 } on-error={}
 :do { add address=2a06:b700::/29 list=BRv6 } on-error={}
 

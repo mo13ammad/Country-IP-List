@@ -1,4 +1,4 @@
-# Last update: 2026-12-02 11:25:26 UTC
+# Last update: 2026-12-03 14:00:29 UTC
 # Country: HK
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=HK&v4_format=prefix
 
@@ -736,6 +736,7 @@
 :do { add address=2407:3d80::/32 list=HKv6 } on-error={}
 :do { add address=2407:3fc0::/32 list=HKv6 } on-error={}
 :do { add address=2407:4340::/32 list=HKv6 } on-error={}
+:do { add address=2407:46c0::/32 list=HKv6 } on-error={}
 :do { add address=2407:4e40::/32 list=HKv6 } on-error={}
 :do { add address=2407:6480::/32 list=HKv6 } on-error={}
 :do { add address=2407:6880::/32 list=HKv6 } on-error={}
@@ -2396,6 +2397,7 @@
 :do { add address=103.164.182.0/23 list=IP-HK } on-error={}
 :do { add address=103.164.224.0/23 list=IP-HK } on-error={}
 :do { add address=103.165.16.0/23 list=IP-HK } on-error={}
+:do { add address=103.165.54.0/23 list=IP-HK } on-error={}
 :do { add address=103.165.80.0/23 list=IP-HK } on-error={}
 :do { add address=103.165.112.0/23 list=IP-HK } on-error={}
 :do { add address=103.166.86.0/23 list=IP-HK } on-error={}
@@ -4181,6 +4183,7 @@
 :do { add address=204.152.224.0/21 list=IP-HK } on-error={}
 :do { add address=205.177.0.0/16 list=IP-HK } on-error={}
 :do { add address=205.252.0.0/16 list=IP-HK } on-error={}
+:do { add address=206.44.192.0/19 list=IP-HK } on-error={}
 :do { add address=206.109.68.0/22 list=IP-HK } on-error={}
 :do { add address=206.109.72.0/22 list=IP-HK } on-error={}
 :do { add address=206.161.0.0/16 list=IP-HK } on-error={}

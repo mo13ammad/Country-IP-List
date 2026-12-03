@@ -1,4 +1,4 @@
-# Last update: 2026-12-02 11:25:26 UTC
+# Last update: 2026-12-03 14:00:29 UTC
 # Country: ZA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ZA&v4_format=prefix
 
@@ -259,7 +259,7 @@
 :do { add address=2c0f:5b00::/32 list=ZAv6 } on-error={}
 :do { add address=2c0f:5ca0::/32 list=ZAv6 } on-error={}
 :do { add address=2c0f:5d00::/32 list=ZAv6 } on-error={}
-:do { add address=2c0f:5e00::/32 list=ZAv6 } on-error={}
+:do { add address=2c0f:5e20::/32 list=ZAv6 } on-error={}
 :do { add address=2c0f:5f00::/32 list=ZAv6 } on-error={}
 :do { add address=2c0f:5f80::/32 list=ZAv6 } on-error={}
 :do { add address=2c0f:6000::/32 list=ZAv6 } on-error={}
@@ -1346,7 +1346,6 @@
 :do { add address=102.219.240.0/22 list=IP-ZA } on-error={}
 :do { add address=102.219.252.0/22 list=IP-ZA } on-error={}
 :do { add address=102.220.8.0/22 list=IP-ZA } on-error={}
-:do { add address=102.220.48.0/22 list=IP-ZA } on-error={}
 :do { add address=102.220.52.0/22 list=IP-ZA } on-error={}
 :do { add address=102.220.60.0/22 list=IP-ZA } on-error={}
 :do { add address=102.220.64.0/22 list=IP-ZA } on-error={}

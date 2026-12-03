@@ -1,4 +1,4 @@
-# Last update: 2026-12-02 11:25:26 UTC
+# Last update: 2026-12-03 14:00:29 UTC
 # Country: NL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=NL&v4_format=prefix
 
@@ -4516,7 +4516,8 @@
 :do { add address=145.10.0.0/16 list=IP-NL } on-error={}
 :do { add address=145.11.48.0/20 list=IP-NL } on-error={}
 :do { add address=145.11.128.0/20 list=IP-NL } on-error={}
-:do { add address=145.11.144.0/22 list=IP-NL } on-error={}
+:do { add address=145.11.145.0/24 list=IP-NL } on-error={}
+:do { add address=145.11.146.0/23 list=IP-NL } on-error={}
 :do { add address=145.11.152.0/21 list=IP-NL } on-error={}
 :do { add address=145.11.192.0/18 list=IP-NL } on-error={}
 :do { add address=145.12.0.0/16 list=IP-NL } on-error={}
@@ -4713,7 +4714,7 @@
 :do { add address=150.237.92.0/23 list=IP-NL } on-error={}
 :do { add address=150.237.94.0/24 list=IP-NL } on-error={}
 :do { add address=150.237.96.0/20 list=IP-NL } on-error={}
-:do { add address=150.237.112.0/22 list=IP-NL } on-error={}
+:do { add address=150.237.113.0/24 list=IP-NL } on-error={}
 :do { add address=150.237.120.0/24 list=IP-NL } on-error={}
 :do { add address=150.251.32.0/21 list=IP-NL } on-error={}
 :do { add address=150.251.44.0/23 list=IP-NL } on-error={}
@@ -4725,7 +4726,6 @@
 :do { add address=150.251.61.0/24 list=IP-NL } on-error={}
 :do { add address=150.251.62.0/23 list=IP-NL } on-error={}
 :do { add address=150.251.129.0/24 list=IP-NL } on-error={}
-:do { add address=150.251.131.0/24 list=IP-NL } on-error={}
 :do { add address=150.251.132.0/22 list=IP-NL } on-error={}
 :do { add address=150.251.136.0/21 list=IP-NL } on-error={}
 :do { add address=150.251.144.0/20 list=IP-NL } on-error={}
@@ -5401,6 +5401,7 @@
 :do { add address=185.80.246.0/23 list=IP-NL } on-error={}
 :do { add address=185.81.8.0/22 list=IP-NL } on-error={}
 :do { add address=185.82.72.0/22 list=IP-NL } on-error={}
+:do { add address=185.82.76.0/22 list=IP-NL } on-error={}
 :do { add address=185.82.88.0/22 list=IP-NL } on-error={}
 :do { add address=185.82.140.0/22 list=IP-NL } on-error={}
 :do { add address=185.82.152.0/23 list=IP-NL } on-error={}

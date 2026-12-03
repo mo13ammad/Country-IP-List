@@ -1,4 +1,4 @@
-# Last update: 2026-12-02 11:25:26 UTC
+# Last update: 2026-12-03 14:00:29 UTC
 # Country: KZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KZ&v4_format=prefix
 
@@ -21,7 +21,6 @@
 :do { add address=2a01:68c0::/29 list=KZv6 } on-error={}
 :do { add address=2a01:7640::/32 list=KZv6 } on-error={}
 :do { add address=2a01:8ce0::/32 list=KZv6 } on-error={}
-:do { add address=2a01:99e0::/32 list=KZv6 } on-error={}
 :do { add address=2a01:b0c0::/32 list=KZv6 } on-error={}
 :do { add address=2a02:4400::/32 list=KZv6 } on-error={}
 :do { add address=2a02:50c0::/29 list=KZv6 } on-error={}
@@ -96,6 +95,7 @@
 :do { add address=2a13:8280::/29 list=KZv6 } on-error={}
 :do { add address=2a13:9f40::/29 list=KZv6 } on-error={}
 :do { add address=2a13:c1c0::/29 list=KZv6 } on-error={}
+:do { add address=2a14:1f00::/29 list=KZv6 } on-error={}
 :do { add address=2a14:3e80::/29 list=KZv6 } on-error={}
 :do { add address=2a14:6d80::/29 list=KZv6 } on-error={}
 :do { add address=2a14:7c40::/32 list=KZv6 } on-error={}

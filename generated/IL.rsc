@@ -1,4 +1,4 @@
-# Last update: 2026-12-02 11:25:26 UTC
+# Last update: 2026-12-03 14:00:29 UTC
 # Country: IL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IL&v4_format=prefix
 
@@ -91,7 +91,6 @@
 :do { add address=2a0a:4b00::/29 list=ILv6 } on-error={}
 :do { add address=2a0a:5240::/29 list=ILv6 } on-error={}
 :do { add address=2a0a:6900::/29 list=ILv6 } on-error={}
-:do { add address=2a0a:7e40::/29 list=ILv6 } on-error={}
 :do { add address=2a0a:8200::/29 list=ILv6 } on-error={}
 :do { add address=2a0a:9480::/32 list=ILv6 } on-error={}
 :do { add address=2a0a:a140::/29 list=ILv6 } on-error={}
@@ -825,7 +824,6 @@
 :do { add address=185.194.240.0/22 list=IP-IL } on-error={}
 :do { add address=185.196.126.0/23 list=IP-IL } on-error={}
 :do { add address=185.197.182.0/24 list=IP-IL } on-error={}
-:do { add address=185.197.204.0/22 list=IP-IL } on-error={}
 :do { add address=185.213.252.0/22 list=IP-IL } on-error={}
 :do { add address=185.217.96.0/22 list=IP-IL } on-error={}
 :do { add address=185.220.204.0/22 list=IP-IL } on-error={}
@@ -1017,6 +1015,7 @@
 :do { add address=193.47.56.0/22 list=IP-IL } on-error={}
 :do { add address=193.47.165.0/24 list=IP-IL } on-error={}
 :do { add address=193.47.248.0/24 list=IP-IL } on-error={}
+:do { add address=193.84.67.0/24 list=IP-IL } on-error={}
 :do { add address=193.84.87.0/24 list=IP-IL } on-error={}
 :do { add address=193.93.96.0/22 list=IP-IL } on-error={}
 :do { add address=193.104.77.0/24 list=IP-IL } on-error={}

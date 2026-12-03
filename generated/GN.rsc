@@ -1,4 +1,4 @@
-# Last update: 2026-12-02 11:25:26 UTC
+# Last update: 2026-12-03 14:00:29 UTC
 # Country: GN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GN&v4_format=prefix
 
@@ -6,6 +6,7 @@
 /ipv6 firewall address-list
 :do { add address=2001:43f8:c60::/48 list=GNv6 } on-error={}
 :do { add address=2001:43f8:c61::/48 list=GNv6 } on-error={}
+:do { add address=2c0f:1e20::/32 list=GNv6 } on-error={}
 :do { add address=2c0f:2dc0::/32 list=GNv6 } on-error={}
 :do { add address=2c0f:3e00::/32 list=GNv6 } on-error={}
 :do { add address=2c0f:5300::/32 list=GNv6 } on-error={}
@@ -28,6 +29,7 @@
 :do { add address=41.242.88.0/22 list=IP-GN } on-error={}
 :do { add address=45.220.52.0/22 list=IP-GN } on-error={}
 :do { add address=102.176.160.0/20 list=IP-GN } on-error={}
+:do { add address=102.200.120.0/22 list=IP-GN } on-error={}
 :do { add address=102.205.74.0/24 list=IP-GN } on-error={}
 :do { add address=102.206.72.0/22 list=IP-GN } on-error={}
 :do { add address=102.208.222.0/24 list=IP-GN } on-error={}

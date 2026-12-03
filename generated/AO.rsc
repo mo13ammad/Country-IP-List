@@ -1,4 +1,4 @@
-# Last update: 2026-12-02 11:25:26 UTC
+# Last update: 2026-12-03 14:00:29 UTC
 # Country: AO
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AO&v4_format=prefix
 
@@ -14,6 +14,7 @@
 :do { add address=2001:43f8:a80::/48 list=AOv6 } on-error={}
 :do { add address=2001:43f8:dc0::/48 list=AOv6 } on-error={}
 :do { add address=2001:43f8:1100::/48 list=AOv6 } on-error={}
+:do { add address=2001:43fe:b800::/48 list=AOv6 } on-error={}
 :do { add address=2a07:6040::/29 list=AOv6 } on-error={}
 :do { add address=2c0f:300::/32 list=AOv6 } on-error={}
 :do { add address=2c0f:520::/32 list=AOv6 } on-error={}
@@ -70,12 +71,14 @@
 :do { add address=102.64.60.0/22 list=IP-AO } on-error={}
 :do { add address=102.130.64.0/21 list=IP-AO } on-error={}
 :do { add address=102.130.192.0/19 list=IP-AO } on-error={}
+:do { add address=102.200.126.0/24 list=IP-AO } on-error={}
 :do { add address=102.200.200.0/22 list=IP-AO } on-error={}
 :do { add address=102.201.52.0/22 list=IP-AO } on-error={}
 :do { add address=102.201.200.0/22 list=IP-AO } on-error={}
 :do { add address=102.201.212.0/22 list=IP-AO } on-error={}
 :do { add address=102.201.216.0/22 list=IP-AO } on-error={}
 :do { add address=102.201.220.0/22 list=IP-AO } on-error={}
+:do { add address=102.201.224.0/22 list=IP-AO } on-error={}
 :do { add address=102.202.0.0/22 list=IP-AO } on-error={}
 :do { add address=102.202.4.0/24 list=IP-AO } on-error={}
 :do { add address=102.202.244.0/22 list=IP-AO } on-error={}

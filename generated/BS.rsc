@@ -1,4 +1,4 @@
-# Last update: 2026-12-02 11:25:26 UTC
+# Last update: 2026-12-03 14:00:29 UTC
 # Country: BS
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BS&v4_format=prefix
 
@@ -36,6 +36,7 @@
 :do { add address=192.231.36.0/24 list=IP-BS } on-error={}
 :do { add address=204.236.64.0/18 list=IP-BS } on-error={}
 :do { add address=208.87.32.0/21 list=IP-BS } on-error={}
+:do { add address=209.95.160.0/19 list=IP-BS } on-error={}
 :do { add address=209.126.78.0/24 list=IP-BS } on-error={}
 :do { add address=216.137.0.0/20 list=IP-BS } on-error={}
 :do { add address=216.181.104.0/23 list=IP-BS } on-error={}

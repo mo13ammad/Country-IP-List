@@ -1,4 +1,4 @@
-# Last update: 2026-12-02 11:25:26 UTC
+# Last update: 2026-12-03 14:00:29 UTC
 # Country: KH
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KH&v4_format=prefix
 
@@ -92,7 +92,6 @@
 :do { add address=2406:19c0::/32 list=KHv6 } on-error={}
 :do { add address=2406:2740::/32 list=KHv6 } on-error={}
 :do { add address=2406:b100::/32 list=KHv6 } on-error={}
-:do { add address=2407:46c0::/32 list=KHv6 } on-error={}
 :do { add address=2407:5e00::/32 list=KHv6 } on-error={}
 :do { add address=2407:8180::/32 list=KHv6 } on-error={}
 :do { add address=2407:c180::/32 list=KHv6 } on-error={}
@@ -226,7 +225,6 @@
 :do { add address=103.154.20.0/23 list=IP-KH } on-error={}
 :do { add address=103.157.173.0/24 list=IP-KH } on-error={}
 :do { add address=103.164.52.0/23 list=IP-KH } on-error={}
-:do { add address=103.165.54.0/23 list=IP-KH } on-error={}
 :do { add address=103.166.94.0/24 list=IP-KH } on-error={}
 :do { add address=103.167.188.0/23 list=IP-KH } on-error={}
 :do { add address=103.172.250.0/23 list=IP-KH } on-error={}
