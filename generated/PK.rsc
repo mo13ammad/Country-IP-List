@@ -1,4 +1,4 @@
-# Last update: 2026-12-03 14:00:29 UTC
+# Last update: 2026-12-04 08:42:00 UTC
 # Country: PK
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PK&v4_format=prefix
 
@@ -287,7 +287,6 @@
 :do { add address=2402:4620::/32 list=PKv6 } on-error={}
 :do { add address=2402:4660::/32 list=PKv6 } on-error={}
 :do { add address=2402:48a0::/32 list=PKv6 } on-error={}
-:do { add address=2402:4960::/32 list=PKv6 } on-error={}
 :do { add address=2402:4ea0::/32 list=PKv6 } on-error={}
 :do { add address=2402:5a60::/32 list=PKv6 } on-error={}
 :do { add address=2402:5b60::/32 list=PKv6 } on-error={}

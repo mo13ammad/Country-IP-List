@@ -1,4 +1,4 @@
-# Last update: 2026-12-03 14:00:29 UTC
+# Last update: 2026-12-04 08:42:00 UTC
 # Country: IT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IT&v4_format=prefix
 
@@ -874,7 +874,6 @@
 :do { add address=2a0f:d80::/32 list=ITv6 } on-error={}
 :do { add address=2a0f:2a00::/29 list=ITv6 } on-error={}
 :do { add address=2a0f:2b00::/32 list=ITv6 } on-error={}
-:do { add address=2a0f:37c0::/29 list=ITv6 } on-error={}
 :do { add address=2a0f:3c00::/29 list=ITv6 } on-error={}
 :do { add address=2a0f:3c80::/29 list=ITv6 } on-error={}
 :do { add address=2a0f:43c0::/32 list=ITv6 } on-error={}

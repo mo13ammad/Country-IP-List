@@ -1,4 +1,4 @@
-# Last update: 2026-12-03 14:00:29 UTC
+# Last update: 2026-12-04 08:42:00 UTC
 # Country: EE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=EE&v4_format=prefix
 
@@ -347,6 +347,7 @@
 :do { add address=91.217.240.0/24 list=IP-EE } on-error={}
 :do { add address=91.223.243.0/24 list=IP-EE } on-error={}
 :do { add address=91.224.188.0/23 list=IP-EE } on-error={}
+:do { add address=91.227.77.0/24 list=IP-EE } on-error={}
 :do { add address=91.231.186.0/24 list=IP-EE } on-error={}
 :do { add address=91.234.233.0/24 list=IP-EE } on-error={}
 :do { add address=91.235.234.0/24 list=IP-EE } on-error={}

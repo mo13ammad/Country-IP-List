@@ -1,4 +1,4 @@
-# Last update: 2026-12-03 14:00:29 UTC
+# Last update: 2026-12-04 08:42:00 UTC
 # Country: ID
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ID&v4_format=prefix
 
@@ -8603,6 +8603,7 @@
 :do { add address=192.88.80.0/24 list=IP-ID } on-error={}
 :do { add address=192.88.101.0/24 list=IP-ID } on-error={}
 :do { add address=192.88.102.0/24 list=IP-ID } on-error={}
+:do { add address=192.88.119.0/24 list=IP-ID } on-error={}
 :do { add address=192.92.15.0/24 list=IP-ID } on-error={}
 :do { add address=192.94.238.0/24 list=IP-ID } on-error={}
 :do { add address=192.103.46.0/24 list=IP-ID } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2026-12-03 14:00:29 UTC
+# Last update: 2026-12-04 08:42:00 UTC
 # Country: RU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=RU&v4_format=prefix
 
@@ -1131,7 +1131,6 @@
 :do { add address=2a06:aa84::/31 list=RUv6 } on-error={}
 :do { add address=2a06:aa86::/32 list=RUv6 } on-error={}
 :do { add address=2a06:aa87::/32 list=RUv6 } on-error={}
-:do { add address=2a06:aac0::/29 list=RUv6 } on-error={}
 :do { add address=2a06:acc0::/29 list=RUv6 } on-error={}
 :do { add address=2a06:aec0::/29 list=RUv6 } on-error={}
 :do { add address=2a06:b400::/29 list=RUv6 } on-error={}
@@ -8017,6 +8016,7 @@
 :do { add address=111.88.216.0/21 list=IP-RU } on-error={}
 :do { add address=111.88.224.0/21 list=IP-RU } on-error={}
 :do { add address=111.88.240.0/20 list=IP-RU } on-error={}
+:do { add address=115.186.6.0/23 list=IP-RU } on-error={}
 :do { add address=128.0.24.0/21 list=IP-RU } on-error={}
 :do { add address=128.0.66.0/23 list=IP-RU } on-error={}
 :do { add address=128.0.80.0/20 list=IP-RU } on-error={}
@@ -8066,6 +8066,9 @@
 :do { add address=130.49.216.0/22 list=IP-RU } on-error={}
 :do { add address=130.49.220.0/22 list=IP-RU } on-error={}
 :do { add address=130.49.224.0/19 list=IP-RU } on-error={}
+:do { add address=130.78.192.0/20 list=IP-RU } on-error={}
+:do { add address=130.78.208.0/21 list=IP-RU } on-error={}
+:do { add address=130.78.248.0/21 list=IP-RU } on-error={}
 :do { add address=130.193.32.0/19 list=IP-RU } on-error={}
 :do { add address=130.193.64.0/21 list=IP-RU } on-error={}
 :do { add address=130.193.73.0/24 list=IP-RU } on-error={}
@@ -8136,6 +8139,7 @@
 :do { add address=139.100.232.0/21 list=IP-RU } on-error={}
 :do { add address=139.100.240.0/20 list=IP-RU } on-error={}
 :do { add address=140.225.112.0/20 list=IP-RU } on-error={}
+:do { add address=140.225.176.0/20 list=IP-RU } on-error={}
 :do { add address=141.0.176.0/21 list=IP-RU } on-error={}
 :do { add address=141.8.128.0/18 list=IP-RU } on-error={}
 :do { add address=141.8.192.0/21 list=IP-RU } on-error={}

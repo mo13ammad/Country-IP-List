@@ -1,4 +1,4 @@
-# Last update: 2026-12-03 14:00:29 UTC
+# Last update: 2026-12-04 08:42:00 UTC
 # Country: MX
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MX&v4_format=prefix
 
@@ -1704,7 +1704,6 @@
 :do { add address=200.76.0.0/18 list=IP-MX } on-error={}
 :do { add address=200.76.64.0/20 list=IP-MX } on-error={}
 :do { add address=200.76.80.0/20 list=IP-MX } on-error={}
-:do { add address=200.76.96.0/20 list=IP-MX } on-error={}
 :do { add address=200.76.116.0/24 list=IP-MX } on-error={}
 :do { add address=200.76.117.0/24 list=IP-MX } on-error={}
 :do { add address=200.76.118.0/24 list=IP-MX } on-error={}

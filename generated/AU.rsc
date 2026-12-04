@@ -1,4 +1,4 @@
-# Last update: 2026-12-03 14:00:29 UTC
+# Last update: 2026-12-04 08:42:00 UTC
 # Country: AU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AU&v4_format=prefix
 
@@ -2461,7 +2461,6 @@
 :do { add address=23.142.164.0/24 list=IP-AU } on-error={}
 :do { add address=24.233.128.0/20 list=IP-AU } on-error={}
 :do { add address=27.0.64.0/20 list=IP-AU } on-error={}
-:do { add address=27.0.80.0/21 list=IP-AU } on-error={}
 :do { add address=27.32.0.0/22 list=IP-AU } on-error={}
 :do { add address=27.32.4.0/23 list=IP-AU } on-error={}
 :do { add address=27.32.6.0/24 list=IP-AU } on-error={}
@@ -2812,6 +2811,7 @@
 :do { add address=27.122.112.0/20 list=IP-AU } on-error={}
 :do { add address=27.123.24.0/21 list=IP-AU } on-error={}
 :do { add address=27.123.226.0/24 list=IP-AU } on-error={}
+:do { add address=27.123.236.0/22 list=IP-AU } on-error={}
 :do { add address=27.124.96.0/20 list=IP-AU } on-error={}
 :do { add address=27.124.112.0/20 list=IP-AU } on-error={}
 :do { add address=27.125.208.0/20 list=IP-AU } on-error={}
@@ -6835,6 +6835,7 @@
 :do { add address=141.120.0.0/16 list=IP-AU } on-error={}
 :do { add address=141.132.0.0/16 list=IP-AU } on-error={}
 :do { add address=141.168.0.0/16 list=IP-AU } on-error={}
+:do { add address=141.229.118.0/23 list=IP-AU } on-error={}
 :do { add address=141.243.0.0/16 list=IP-AU } on-error={}
 :do { add address=143.92.0.0/19 list=IP-AU } on-error={}
 :do { add address=143.119.0.0/16 list=IP-AU } on-error={}
@@ -7060,7 +7061,6 @@
 :do { add address=160.222.148.0/22 list=IP-AU } on-error={}
 :do { add address=160.222.152.0/21 list=IP-AU } on-error={}
 :do { add address=160.222.160.0/21 list=IP-AU } on-error={}
-:do { add address=160.222.168.0/21 list=IP-AU } on-error={}
 :do { add address=160.222.176.0/20 list=IP-AU } on-error={}
 :do { add address=160.222.196.0/22 list=IP-AU } on-error={}
 :do { add address=160.222.200.0/21 list=IP-AU } on-error={}
@@ -8112,7 +8112,6 @@
 :do { add address=202.66.160.0/22 list=IP-AU } on-error={}
 :do { add address=202.67.64.0/18 list=IP-AU } on-error={}
 :do { add address=202.68.64.0/20 list=IP-AU } on-error={}
-:do { add address=202.68.96.0/21 list=IP-AU } on-error={}
 :do { add address=202.68.112.0/22 list=IP-AU } on-error={}
 :do { add address=202.68.116.0/22 list=IP-AU } on-error={}
 :do { add address=202.68.160.0/20 list=IP-AU } on-error={}

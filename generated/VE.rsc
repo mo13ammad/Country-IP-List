@@ -1,4 +1,4 @@
-# Last update: 2026-12-03 14:00:29 UTC
+# Last update: 2026-12-04 08:42:00 UTC
 # Country: VE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=VE&v4_format=prefix
 
@@ -253,6 +253,7 @@
 /ip firewall address-list remove [/ip firewall address-list find list=IP-VE]
 /ip firewall address-list
 :do { add address=2.152.34.0/23 list=IP-VE } on-error={}
+:do { add address=2.152.128.0/19 list=IP-VE } on-error={}
 :do { add address=2.152.251.0/24 list=IP-VE } on-error={}
 :do { add address=45.7.140.0/22 list=IP-VE } on-error={}
 :do { add address=45.68.88.0/22 list=IP-VE } on-error={}

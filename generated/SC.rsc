@@ -1,4 +1,4 @@
-# Last update: 2026-12-03 14:00:29 UTC
+# Last update: 2026-12-04 08:42:00 UTC
 # Country: SC
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SC&v4_format=prefix
 
@@ -1145,10 +1145,7 @@
 :do { add address=113.30.152.0/22 list=IP-SC } on-error={}
 :do { add address=116.206.104.0/22 list=IP-SC } on-error={}
 :do { add address=128.0.32.0/24 list=IP-SC } on-error={}
-:do { add address=130.78.192.0/20 list=IP-SC } on-error={}
-:do { add address=130.78.208.0/21 list=IP-SC } on-error={}
 :do { add address=130.78.224.0/20 list=IP-SC } on-error={}
-:do { add address=130.78.248.0/21 list=IP-SC } on-error={}
 :do { add address=130.185.152.0/21 list=IP-SC } on-error={}
 :do { add address=130.193.79.0/24 list=IP-SC } on-error={}
 :do { add address=130.255.169.0/24 list=IP-SC } on-error={}
@@ -1161,7 +1158,7 @@
 :do { add address=138.16.0.0/17 list=IP-SC } on-error={}
 :do { add address=138.16.138.0/23 list=IP-SC } on-error={}
 :do { add address=140.225.96.0/20 list=IP-SC } on-error={}
-:do { add address=140.225.160.0/19 list=IP-SC } on-error={}
+:do { add address=140.225.160.0/20 list=IP-SC } on-error={}
 :do { add address=141.133.0.0/17 list=IP-SC } on-error={}
 :do { add address=141.133.132.0/23 list=IP-SC } on-error={}
 :do { add address=141.133.140.0/23 list=IP-SC } on-error={}
