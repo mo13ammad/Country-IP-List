@@ -1,4 +1,4 @@
-# Last update: 2026-12-04 08:42:00 UTC
+# Last update: 2026-12-04 17:30:36 UTC
 # Country: UZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=UZ&v4_format=prefix
 
@@ -74,6 +74,7 @@
 :do { add address=62.164.154.0/23 list=IP-UZ } on-error={}
 :do { add address=62.209.128.0/19 list=IP-UZ } on-error={}
 :do { add address=77.83.56.0/23 list=IP-UZ } on-error={}
+:do { add address=79.108.120.0/22 list=IP-UZ } on-error={}
 :do { add address=80.80.208.0/20 list=IP-UZ } on-error={}
 :do { add address=81.85.48.0/22 list=IP-UZ } on-error={}
 :do { add address=81.95.224.0/20 list=IP-UZ } on-error={}

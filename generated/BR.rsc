@@ -1,4 +1,4 @@
-# Last update: 2026-12-04 08:42:00 UTC
+# Last update: 2026-12-04 17:30:36 UTC
 # Country: BR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BR&v4_format=prefix
 
@@ -35,6 +35,8 @@
 :do { add address=2001:12f8:c::/47 list=BRv6 } on-error={}
 :do { add address=2001:12fe::/32 list=BRv6 } on-error={}
 :do { add address=2001:12ff::/32 list=BRv6 } on-error={}
+:do { add address=2602:f245::/40 list=BRv6 } on-error={}
+:do { add address=2602:f246::/40 list=BRv6 } on-error={}
 :do { add address=2602:f266::/40 list=BRv6 } on-error={}
 :do { add address=2801:80::/48 list=BRv6 } on-error={}
 :do { add address=2801:80:10::/48 list=BRv6 } on-error={}
@@ -239,7 +241,6 @@
 :do { add address=2801:80:f10::/48 list=BRv6 } on-error={}
 :do { add address=2801:80:f20::/48 list=BRv6 } on-error={}
 :do { add address=2801:80:f30::/48 list=BRv6 } on-error={}
-:do { add address=2801:80:f70::/48 list=BRv6 } on-error={}
 :do { add address=2801:80:f80::/44 list=BRv6 } on-error={}
 :do { add address=2801:80:fa0::/44 list=BRv6 } on-error={}
 :do { add address=2801:80:fc0::/48 list=BRv6 } on-error={}
@@ -1323,7 +1324,6 @@
 :do { add address=2804:e68::/32 list=BRv6 } on-error={}
 :do { add address=2804:e6c::/32 list=BRv6 } on-error={}
 :do { add address=2804:e70::/32 list=BRv6 } on-error={}
-:do { add address=2804:e78::/32 list=BRv6 } on-error={}
 :do { add address=2804:e7c::/32 list=BRv6 } on-error={}
 :do { add address=2804:e80::/32 list=BRv6 } on-error={}
 :do { add address=2804:e84::/32 list=BRv6 } on-error={}
@@ -2445,7 +2445,6 @@
 :do { add address=2804:2484::/32 list=BRv6 } on-error={}
 :do { add address=2804:2488::/32 list=BRv6 } on-error={}
 :do { add address=2804:248c::/32 list=BRv6 } on-error={}
-:do { add address=2804:2490::/32 list=BRv6 } on-error={}
 :do { add address=2804:2494::/32 list=BRv6 } on-error={}
 :do { add address=2804:2498::/32 list=BRv6 } on-error={}
 :do { add address=2804:249c::/32 list=BRv6 } on-error={}
@@ -3875,7 +3874,6 @@
 :do { add address=2804:3f60::/32 list=BRv6 } on-error={}
 :do { add address=2804:3f64::/32 list=BRv6 } on-error={}
 :do { add address=2804:3f68::/32 list=BRv6 } on-error={}
-:do { add address=2804:3f70::/32 list=BRv6 } on-error={}
 :do { add address=2804:3f78::/32 list=BRv6 } on-error={}
 :do { add address=2804:3f7c::/32 list=BRv6 } on-error={}
 :do { add address=2804:3f80::/32 list=BRv6 } on-error={}
@@ -4603,7 +4601,6 @@
 :do { add address=2804:4cbc::/32 list=BRv6 } on-error={}
 :do { add address=2804:4cc0::/32 list=BRv6 } on-error={}
 :do { add address=2804:4cc4::/32 list=BRv6 } on-error={}
-:do { add address=2804:4cc8::/32 list=BRv6 } on-error={}
 :do { add address=2804:4ccc::/32 list=BRv6 } on-error={}
 :do { add address=2804:4cd0::/32 list=BRv6 } on-error={}
 :do { add address=2804:4cd8::/32 list=BRv6 } on-error={}
@@ -5235,7 +5232,6 @@
 :do { add address=2804:5830::/32 list=BRv6 } on-error={}
 :do { add address=2804:5834::/32 list=BRv6 } on-error={}
 :do { add address=2804:5838::/32 list=BRv6 } on-error={}
-:do { add address=2804:583c::/32 list=BRv6 } on-error={}
 :do { add address=2804:5840::/32 list=BRv6 } on-error={}
 :do { add address=2804:5844::/32 list=BRv6 } on-error={}
 :do { add address=2804:5848::/32 list=BRv6 } on-error={}
@@ -6561,7 +6557,6 @@
 :do { add address=2804:6ff4::/32 list=BRv6 } on-error={}
 :do { add address=2804:6ffc::/32 list=BRv6 } on-error={}
 :do { add address=2804:7000::/32 list=BRv6 } on-error={}
-:do { add address=2804:7004::/32 list=BRv6 } on-error={}
 :do { add address=2804:7008::/32 list=BRv6 } on-error={}
 :do { add address=2804:700c::/32 list=BRv6 } on-error={}
 :do { add address=2804:7010::/32 list=BRv6 } on-error={}
@@ -7250,7 +7245,6 @@
 :do { add address=2804:7c28::/32 list=BRv6 } on-error={}
 :do { add address=2804:7c2c::/32 list=BRv6 } on-error={}
 :do { add address=2804:7c30::/32 list=BRv6 } on-error={}
-:do { add address=2804:7c34::/32 list=BRv6 } on-error={}
 :do { add address=2804:7c38::/32 list=BRv6 } on-error={}
 :do { add address=2804:7c3c::/32 list=BRv6 } on-error={}
 :do { add address=2804:7c40::/32 list=BRv6 } on-error={}
@@ -7791,7 +7785,6 @@
 :do { add address=2804:86d8::/32 list=BRv6 } on-error={}
 :do { add address=2804:86dc::/32 list=BRv6 } on-error={}
 :do { add address=2804:86e0::/32 list=BRv6 } on-error={}
-:do { add address=2804:86e4::/32 list=BRv6 } on-error={}
 :do { add address=2804:86e8::/32 list=BRv6 } on-error={}
 :do { add address=2804:86ec::/32 list=BRv6 } on-error={}
 :do { add address=2804:86f0::/32 list=BRv6 } on-error={}
@@ -7821,7 +7814,6 @@
 :do { add address=2804:8778::/32 list=BRv6 } on-error={}
 :do { add address=2804:877c::/32 list=BRv6 } on-error={}
 :do { add address=2804:8780::/32 list=BRv6 } on-error={}
-:do { add address=2804:8788::/32 list=BRv6 } on-error={}
 :do { add address=2804:878c::/32 list=BRv6 } on-error={}
 :do { add address=2804:8794::/32 list=BRv6 } on-error={}
 :do { add address=2804:8798::/32 list=BRv6 } on-error={}
@@ -8020,10 +8012,8 @@
 :do { add address=2804:8b64::/32 list=BRv6 } on-error={}
 :do { add address=2804:8b68::/32 list=BRv6 } on-error={}
 :do { add address=2804:8b6c::/32 list=BRv6 } on-error={}
-:do { add address=2804:8b74::/32 list=BRv6 } on-error={}
 :do { add address=2804:8b78::/32 list=BRv6 } on-error={}
 :do { add address=2804:8b7c::/32 list=BRv6 } on-error={}
-:do { add address=2804:8b80::/32 list=BRv6 } on-error={}
 :do { add address=2804:8b88::/32 list=BRv6 } on-error={}
 :do { add address=2804:8b8c::/32 list=BRv6 } on-error={}
 :do { add address=2804:8b90::/32 list=BRv6 } on-error={}
@@ -8032,7 +8022,6 @@
 :do { add address=2804:8bac::/32 list=BRv6 } on-error={}
 :do { add address=2804:8bb0::/32 list=BRv6 } on-error={}
 :do { add address=2804:8bb4::/32 list=BRv6 } on-error={}
-:do { add address=2804:8bb8::/32 list=BRv6 } on-error={}
 :do { add address=2804:8bbc::/32 list=BRv6 } on-error={}
 :do { add address=2804:8bc0::/32 list=BRv6 } on-error={}
 :do { add address=2804:8bc4::/32 list=BRv6 } on-error={}
@@ -8255,7 +8244,6 @@
 :do { add address=2804:8f84::/32 list=BRv6 } on-error={}
 :do { add address=2804:8f88::/32 list=BRv6 } on-error={}
 :do { add address=2804:8f8c::/32 list=BRv6 } on-error={}
-:do { add address=2804:8f90::/32 list=BRv6 } on-error={}
 :do { add address=2804:8f94::/32 list=BRv6 } on-error={}
 :do { add address=2804:8f98::/32 list=BRv6 } on-error={}
 :do { add address=2804:8f9c::/32 list=BRv6 } on-error={}
@@ -8493,7 +8481,6 @@
 :do { add address=2804:939c::/32 list=BRv6 } on-error={}
 :do { add address=2804:93a0::/32 list=BRv6 } on-error={}
 :do { add address=2804:93a4::/32 list=BRv6 } on-error={}
-:do { add address=2804:93ac::/32 list=BRv6 } on-error={}
 :do { add address=2804:93b0::/32 list=BRv6 } on-error={}
 :do { add address=2804:93b4::/32 list=BRv6 } on-error={}
 :do { add address=2804:93b8::/32 list=BRv6 } on-error={}
@@ -8986,12 +8973,19 @@
 :do { add address=2804:9b5c::/32 list=BRv6 } on-error={}
 :do { add address=2804:9b60::/32 list=BRv6 } on-error={}
 :do { add address=2804:9b64::/32 list=BRv6 } on-error={}
+:do { add address=2804:9b68::/32 list=BRv6 } on-error={}
+:do { add address=2804:9b6c::/32 list=BRv6 } on-error={}
+:do { add address=2804:9b70::/32 list=BRv6 } on-error={}
+:do { add address=2804:9b74::/32 list=BRv6 } on-error={}
+:do { add address=2804:9b78::/32 list=BRv6 } on-error={}
 :do { add address=2a00:aee0::/29 list=BRv6 } on-error={}
 :do { add address=2a06:b700::/29 list=BRv6 } on-error={}
 
 /ip firewall address-list remove [/ip firewall address-list find list=IP-BR]
 /ip firewall address-list
 :do { add address=23.167.244.0/24 list=IP-BR } on-error={}
+:do { add address=23.168.164.0/24 list=IP-BR } on-error={}
+:do { add address=23.168.188.0/24 list=IP-BR } on-error={}
 :do { add address=24.152.0.0/22 list=IP-BR } on-error={}
 :do { add address=24.152.4.0/22 list=IP-BR } on-error={}
 :do { add address=24.152.8.0/22 list=IP-BR } on-error={}
@@ -11542,7 +11536,6 @@
 :do { add address=45.234.248.0/22 list=IP-BR } on-error={}
 :do { add address=45.234.252.0/22 list=IP-BR } on-error={}
 :do { add address=45.235.0.0/22 list=IP-BR } on-error={}
-:do { add address=45.235.4.0/22 list=IP-BR } on-error={}
 :do { add address=45.235.8.0/22 list=IP-BR } on-error={}
 :do { add address=45.235.16.0/22 list=IP-BR } on-error={}
 :do { add address=45.235.20.0/22 list=IP-BR } on-error={}
@@ -17227,7 +17220,6 @@
 :do { add address=179.97.48.0/20 list=IP-BR } on-error={}
 :do { add address=179.97.64.0/21 list=IP-BR } on-error={}
 :do { add address=179.97.72.0/21 list=IP-BR } on-error={}
-:do { add address=179.97.80.0/21 list=IP-BR } on-error={}
 :do { add address=179.97.88.0/21 list=IP-BR } on-error={}
 :do { add address=179.97.96.0/20 list=IP-BR } on-error={}
 :do { add address=179.97.112.0/21 list=IP-BR } on-error={}
@@ -19778,7 +19770,6 @@
 :do { add address=190.109.76.0/22 list=IP-BR } on-error={}
 :do { add address=190.109.80.0/22 list=IP-BR } on-error={}
 :do { add address=190.109.84.0/22 list=IP-BR } on-error={}
-:do { add address=190.109.88.0/22 list=IP-BR } on-error={}
 :do { add address=190.109.92.0/22 list=IP-BR } on-error={}
 :do { add address=190.109.96.0/22 list=IP-BR } on-error={}
 :do { add address=190.109.100.0/22 list=IP-BR } on-error={}
@@ -20205,7 +20196,10 @@
 :do { add address=191.241.56.0/22 list=IP-BR } on-error={}
 :do { add address=191.241.60.0/23 list=IP-BR } on-error={}
 :do { add address=191.241.64.0/20 list=IP-BR } on-error={}
-:do { add address=191.241.80.0/21 list=IP-BR } on-error={}
+:do { add address=191.241.80.0/24 list=IP-BR } on-error={}
+:do { add address=191.241.81.0/24 list=IP-BR } on-error={}
+:do { add address=191.241.82.0/23 list=IP-BR } on-error={}
+:do { add address=191.241.84.0/22 list=IP-BR } on-error={}
 :do { add address=191.241.88.0/21 list=IP-BR } on-error={}
 :do { add address=191.241.96.0/19 list=IP-BR } on-error={}
 :do { add address=191.241.128.0/21 list=IP-BR } on-error={}
@@ -20497,7 +20491,6 @@
 :do { add address=200.4.116.0/22 list=IP-BR } on-error={}
 :do { add address=200.4.120.0/22 list=IP-BR } on-error={}
 :do { add address=200.4.124.0/22 list=IP-BR } on-error={}
-:do { add address=200.5.9.0/24 list=IP-BR } on-error={}
 :do { add address=200.5.32.0/22 list=IP-BR } on-error={}
 :do { add address=200.5.36.0/22 list=IP-BR } on-error={}
 :do { add address=200.6.35.0/24 list=IP-BR } on-error={}

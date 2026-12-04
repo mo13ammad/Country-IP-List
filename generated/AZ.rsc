@@ -1,4 +1,4 @@
-# Last update: 2026-12-04 08:42:00 UTC
+# Last update: 2026-12-04 17:30:36 UTC
 # Country: AZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AZ&v4_format=prefix
 
@@ -273,7 +273,12 @@
 :do { add address=185.233.180.0/22 list=IP-AZ } on-error={}
 :do { add address=188.64.8.0/21 list=IP-AZ } on-error={}
 :do { add address=188.65.162.0/24 list=IP-AZ } on-error={}
-:do { add address=188.72.128.0/18 list=IP-AZ } on-error={}
+:do { add address=188.72.128.0/20 list=IP-AZ } on-error={}
+:do { add address=188.72.144.0/21 list=IP-AZ } on-error={}
+:do { add address=188.72.152.0/21 list=IP-AZ } on-error={}
+:do { add address=188.72.160.0/21 list=IP-AZ } on-error={}
+:do { add address=188.72.168.0/21 list=IP-AZ } on-error={}
+:do { add address=188.72.176.0/20 list=IP-AZ } on-error={}
 :do { add address=188.213.212.0/24 list=IP-AZ } on-error={}
 :do { add address=188.227.208.0/20 list=IP-AZ } on-error={}
 :do { add address=188.253.128.0/17 list=IP-AZ } on-error={}

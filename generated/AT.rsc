@@ -1,4 +1,4 @@
-# Last update: 2026-12-04 08:42:00 UTC
+# Last update: 2026-12-04 17:30:36 UTC
 # Country: AT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AT&v4_format=prefix
 
@@ -43,6 +43,7 @@
 :do { add address=2001:678:1248::/48 list=ATv6 } on-error={}
 :do { add address=2001:678:133c::/48 list=ATv6 } on-error={}
 :do { add address=2001:678:1404::/48 list=ATv6 } on-error={}
+:do { add address=2001:678:1438::/48 list=ATv6 } on-error={}
 :do { add address=2001:67c:4c::/48 list=ATv6 } on-error={}
 :do { add address=2001:67c:98::/48 list=ATv6 } on-error={}
 :do { add address=2001:67c:ac::/48 list=ATv6 } on-error={}

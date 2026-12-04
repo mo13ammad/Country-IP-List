@@ -1,4 +1,4 @@
-# Last update: 2026-12-04 08:42:00 UTC
+# Last update: 2026-12-04 17:30:36 UTC
 # Country: FI
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=FI&v4_format=prefix
 
@@ -734,6 +734,7 @@
 :do { add address=143.51.0.0/17 list=IP-FI } on-error={}
 :do { add address=143.51.128.0/17 list=IP-FI } on-error={}
 :do { add address=144.4.0.0/16 list=IP-FI } on-error={}
+:do { add address=145.225.64.0/18 list=IP-FI } on-error={}
 :do { add address=145.247.0.0/16 list=IP-FI } on-error={}
 :do { add address=146.19.200.0/24 list=IP-FI } on-error={}
 :do { add address=146.66.24.0/21 list=IP-FI } on-error={}

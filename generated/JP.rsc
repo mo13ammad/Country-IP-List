@@ -1,4 +1,4 @@
-# Last update: 2026-12-04 08:42:00 UTC
+# Last update: 2026-12-04 17:30:36 UTC
 # Country: JP
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=JP&v4_format=prefix
 
@@ -2039,7 +2039,6 @@
 :do { add address=103.212.76.0/22 list=IP-JP } on-error={}
 :do { add address=103.212.188.0/22 list=IP-JP } on-error={}
 :do { add address=103.213.248.0/22 list=IP-JP } on-error={}
-:do { add address=103.214.72.0/22 list=IP-JP } on-error={}
 :do { add address=103.214.152.0/22 list=IP-JP } on-error={}
 :do { add address=103.214.168.0/23 list=IP-JP } on-error={}
 :do { add address=103.215.56.0/22 list=IP-JP } on-error={}

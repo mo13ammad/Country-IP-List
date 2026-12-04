@@ -1,4 +1,4 @@
-# Last update: 2026-12-04 08:42:00 UTC
+# Last update: 2026-12-04 17:30:36 UTC
 # Country: CM
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CM&v4_format=prefix
 
@@ -15,7 +15,6 @@
 :do { add address=2001:43ff:8000::/44 list=CMv6 } on-error={}
 :do { add address=2001:43ff:b000::/48 list=CMv6 } on-error={}
 :do { add address=2c0f:a20::/32 list=CMv6 } on-error={}
-:do { add address=2c0f:3100::/32 list=CMv6 } on-error={}
 :do { add address=2c0f:3640::/32 list=CMv6 } on-error={}
 :do { add address=2c0f:3d40::/32 list=CMv6 } on-error={}
 :do { add address=2c0f:4e00::/32 list=CMv6 } on-error={}
