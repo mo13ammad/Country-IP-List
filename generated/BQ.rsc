@@ -1,4 +1,4 @@
-# Last update: 2026-12-05 00:18:45 UTC
+# Last update: 2026-12-05 08:35:21 UTC
 # Country: BQ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BQ&v4_format=prefix
 
