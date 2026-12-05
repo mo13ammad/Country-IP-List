@@ -1,4 +1,4 @@
-# Last update: 2026-12-05 08:35:21 UTC
+# Last update: 2026-12-05 17:34:51 UTC
 # Country: SO
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SO&v4_format=prefix
 

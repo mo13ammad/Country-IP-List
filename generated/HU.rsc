@@ -1,4 +1,4 @@
-# Last update: 2026-12-05 08:35:21 UTC
+# Last update: 2026-12-05 17:34:51 UTC
 # Country: HU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=HU&v4_format=prefix
 
@@ -169,6 +169,7 @@
 :do { add address=2a13:7240::/29 list=HUv6 } on-error={}
 :do { add address=2a13:9e00::/32 list=HUv6 } on-error={}
 :do { add address=2a14:1440::/29 list=HUv6 } on-error={}
+:do { add address=2a14:2280::/29 list=HUv6 } on-error={}
 :do { add address=2a14:2f40::/29 list=HUv6 } on-error={}
 :do { add address=2a14:4d80::/29 list=HUv6 } on-error={}
 :do { add address=2a14:6940::/32 list=HUv6 } on-error={}

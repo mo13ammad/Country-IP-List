@@ -1,4 +1,4 @@
-# Last update: 2026-12-05 08:35:21 UTC
+# Last update: 2026-12-05 17:34:51 UTC
 # Country: DE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=DE&v4_format=prefix
 
@@ -9177,7 +9177,6 @@
 :do { add address=185.213.96.0/22 list=IP-DE } on-error={}
 :do { add address=185.213.128.0/22 list=IP-DE } on-error={}
 :do { add address=185.213.148.0/22 list=IP-DE } on-error={}
-:do { add address=185.213.236.0/22 list=IP-DE } on-error={}
 :do { add address=185.214.96.0/22 list=IP-DE } on-error={}
 :do { add address=185.214.120.0/22 list=IP-DE } on-error={}
 :do { add address=185.214.124.0/22 list=IP-DE } on-error={}

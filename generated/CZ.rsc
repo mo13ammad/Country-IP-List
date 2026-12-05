@@ -1,4 +1,4 @@
-# Last update: 2026-12-05 08:35:21 UTC
+# Last update: 2026-12-05 17:34:51 UTC
 # Country: CZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CZ&v4_format=prefix
 
@@ -1491,6 +1491,7 @@
 :do { add address=149.255.64.0/19 list=IP-CZ } on-error={}
 :do { add address=150.237.92.0/23 list=IP-CZ } on-error={}
 :do { add address=150.251.48.0/24 list=IP-CZ } on-error={}
+:do { add address=150.251.59.0/24 list=IP-CZ } on-error={}
 :do { add address=151.237.224.0/21 list=IP-CZ } on-error={}
 :do { add address=151.249.104.0/21 list=IP-CZ } on-error={}
 :do { add address=151.249.128.0/17 list=IP-CZ } on-error={}

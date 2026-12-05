@@ -1,4 +1,4 @@
-# Last update: 2026-12-05 08:35:21 UTC
+# Last update: 2026-12-05 17:34:51 UTC
 # Country: TW
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TW&v4_format=prefix
 
@@ -187,6 +187,8 @@
 :do { add address=2402:74e0::/32 list=TWv6 } on-error={}
 :do { add address=2402:7500::/32 list=TWv6 } on-error={}
 :do { add address=2402:7de0::/32 list=TWv6 } on-error={}
+:do { add address=2402:85e0::/32 list=TWv6 } on-error={}
+:do { add address=2402:8620::/32 list=TWv6 } on-error={}
 :do { add address=2402:9c00::/32 list=TWv6 } on-error={}
 :do { add address=2402:b600::/32 list=TWv6 } on-error={}
 :do { add address=2403:11c0::/32 list=TWv6 } on-error={}
@@ -919,6 +921,9 @@
 :do { add address=140.135.0.0/16 list=IP-TW } on-error={}
 :do { add address=140.136.0.0/15 list=IP-TW } on-error={}
 :do { add address=140.138.0.0/16 list=IP-TW } on-error={}
+:do { add address=141.229.132.0/23 list=IP-TW } on-error={}
+:do { add address=141.229.134.0/23 list=IP-TW } on-error={}
+:do { add address=141.229.138.0/23 list=IP-TW } on-error={}
 :do { add address=144.79.66.0/23 list=IP-TW } on-error={}
 :do { add address=144.79.236.0/23 list=IP-TW } on-error={}
 :do { add address=150.107.56.0/22 list=IP-TW } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2026-12-05 08:35:21 UTC
+# Last update: 2026-12-05 17:34:51 UTC
 # Country: CO
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CO&v4_format=prefix
 
@@ -701,6 +701,7 @@
 :do { add address=2803:cc00::/32 list=COv6 } on-error={}
 :do { add address=2803:cc30::/32 list=COv6 } on-error={}
 :do { add address=2803:cc50::/32 list=COv6 } on-error={}
+:do { add address=2803:ccb0::/32 list=COv6 } on-error={}
 :do { add address=2803:cd90::/32 list=COv6 } on-error={}
 :do { add address=2803:cda0::/32 list=COv6 } on-error={}
 :do { add address=2803:cfd0::/32 list=COv6 } on-error={}
@@ -780,6 +781,8 @@
 /ip firewall address-list
 :do { add address=2.152.8.0/21 list=IP-CO } on-error={}
 :do { add address=2.152.33.0/24 list=IP-CO } on-error={}
+:do { add address=2.152.44.0/24 list=IP-CO } on-error={}
+:do { add address=2.152.209.0/24 list=IP-CO } on-error={}
 :do { add address=2.152.224.0/20 list=IP-CO } on-error={}
 :do { add address=2.152.240.0/22 list=IP-CO } on-error={}
 :do { add address=2.152.244.0/23 list=IP-CO } on-error={}
