@@ -1,4 +1,4 @@
-# Last update: 2026-12-05 17:34:51 UTC
+# Last update: 2026-12-05 23:33:20 UTC
 # Country: CN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CN&v4_format=prefix
 
