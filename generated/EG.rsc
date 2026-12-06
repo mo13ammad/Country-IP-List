@@ -1,4 +1,4 @@
-# Last update: 2026-12-06 04:38:26 UTC
+# Last update: 2026-12-06 14:02:44 UTC
 # Country: EG
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=EG&v4_format=prefix
 
