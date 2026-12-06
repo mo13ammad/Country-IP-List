@@ -1,4 +1,4 @@
-# Last update: 2026-12-06 14:02:44 UTC
+# Last update: 2026-12-06 22:08:20 UTC
 # Country: TT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TT&v4_format=prefix
 
@@ -50,7 +50,9 @@
 :do { add address=181.188.0.0/17 list=IP-TT } on-error={}
 :do { add address=186.44.0.0/15 list=IP-TT } on-error={}
 :do { add address=186.96.208.0/20 list=IP-TT } on-error={}
-:do { add address=186.195.248.0/22 list=IP-TT } on-error={}
+:do { add address=186.195.248.0/24 list=IP-TT } on-error={}
+:do { add address=186.195.249.0/24 list=IP-TT } on-error={}
+:do { add address=186.195.250.0/23 list=IP-TT } on-error={}
 :do { add address=190.6.224.0/20 list=IP-TT } on-error={}
 :do { add address=190.58.0.0/16 list=IP-TT } on-error={}
 :do { add address=190.59.0.0/16 list=IP-TT } on-error={}

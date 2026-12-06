@@ -1,4 +1,4 @@
-# Last update: 2026-12-06 14:02:44 UTC
+# Last update: 2026-12-06 22:08:20 UTC
 # Country: US
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=US&v4_format=prefix
 
@@ -916,6 +916,7 @@
 :do { add address=2602:806:4000::/44 list=USv6 } on-error={}
 :do { add address=2602:806:5000::/44 list=USv6 } on-error={}
 :do { add address=2602:806:6000::/40 list=USv6 } on-error={}
+:do { add address=2602:806:7000::/44 list=USv6 } on-error={}
 :do { add address=2602:806:8000::/44 list=USv6 } on-error={}
 :do { add address=2602:806:9000::/44 list=USv6 } on-error={}
 :do { add address=2602:806:a000::/40 list=USv6 } on-error={}
@@ -1224,6 +1225,9 @@
 :do { add address=2602:81f:d000::/44 list=USv6 } on-error={}
 :do { add address=2602:81f:e000::/44 list=USv6 } on-error={}
 :do { add address=2602:81f:f000::/44 list=USv6 } on-error={}
+:do { add address=2602:f231::/40 list=USv6 } on-error={}
+:do { add address=2602:f232::/36 list=USv6 } on-error={}
+:do { add address=2602:f233::/40 list=USv6 } on-error={}
 :do { add address=2602:f234::/40 list=USv6 } on-error={}
 :do { add address=2602:f235::/40 list=USv6 } on-error={}
 :do { add address=2602:f236::/40 list=USv6 } on-error={}

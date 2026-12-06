@@ -1,4 +1,4 @@
-# Last update: 2026-12-06 14:02:44 UTC
+# Last update: 2026-12-06 22:08:20 UTC
 # Country: CA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CA&v4_format=prefix
 
@@ -929,6 +929,7 @@
 :do { add address=2620:2:4000::/48 list=CAv6 } on-error={}
 :do { add address=2620:3:2000::/48 list=CAv6 } on-error={}
 :do { add address=2620:3:a000::/48 list=CAv6 } on-error={}
+:do { add address=2620:3:c000::/48 list=CAv6 } on-error={}
 :do { add address=2620:6::/48 list=CAv6 } on-error={}
 :do { add address=2620:8::/41 list=CAv6 } on-error={}
 :do { add address=2620:a::/44 list=CAv6 } on-error={}

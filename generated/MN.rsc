@@ -1,4 +1,4 @@
-# Last update: 2026-12-06 14:02:44 UTC
+# Last update: 2026-12-06 22:08:20 UTC
 # Country: MN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MN&v4_format=prefix
 
@@ -186,7 +186,6 @@
 :do { add address=202.133.76.0/23 list=IP-MN } on-error={}
 :do { add address=202.170.64.0/21 list=IP-MN } on-error={}
 :do { add address=202.170.72.0/23 list=IP-MN } on-error={}
-:do { add address=202.170.74.0/24 list=IP-MN } on-error={}
 :do { add address=202.170.76.0/22 list=IP-MN } on-error={}
 :do { add address=202.179.0.0/19 list=IP-MN } on-error={}
 :do { add address=202.180.216.0/21 list=IP-MN } on-error={}
