@@ -1,4 +1,4 @@
-# Last update: 2026-12-08 03:52:22 UTC
+# Last update: 2026-12-08 14:59:28 UTC
 # Country: RE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=RE&v4_format=prefix
 
