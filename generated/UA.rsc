@@ -1,4 +1,4 @@
-# Last update: 2026-12-08 14:59:28 UTC
+# Last update: 2026-12-09 01:10:44 UTC
 # Country: UA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=UA&v4_format=prefix
 
@@ -3021,6 +3021,7 @@
 :do { add address=194.146.188.0/22 list=IP-UA } on-error={}
 :do { add address=194.146.196.0/22 list=IP-UA } on-error={}
 :do { add address=194.146.228.0/22 list=IP-UA } on-error={}
+:do { add address=194.147.40.0/24 list=IP-UA } on-error={}
 :do { add address=194.147.217.0/24 list=IP-UA } on-error={}
 :do { add address=194.149.92.0/24 list=IP-UA } on-error={}
 :do { add address=194.150.73.0/24 list=IP-UA } on-error={}
@@ -3504,7 +3505,9 @@
 :do { add address=213.109.224.0/20 list=IP-UA } on-error={}
 :do { add address=213.110.96.0/20 list=IP-UA } on-error={}
 :do { add address=213.110.112.0/21 list=IP-UA } on-error={}
-:do { add address=213.110.120.0/22 list=IP-UA } on-error={}
+:do { add address=213.110.120.0/23 list=IP-UA } on-error={}
+:do { add address=213.110.122.0/24 list=IP-UA } on-error={}
+:do { add address=213.110.123.0/24 list=IP-UA } on-error={}
 :do { add address=213.110.124.0/24 list=IP-UA } on-error={}
 :do { add address=213.110.125.0/24 list=IP-UA } on-error={}
 :do { add address=213.110.126.0/24 list=IP-UA } on-error={}

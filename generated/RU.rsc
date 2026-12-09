@@ -1,4 +1,4 @@
-# Last update: 2026-12-08 14:59:28 UTC
+# Last update: 2026-12-09 01:10:44 UTC
 # Country: RU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=RU&v4_format=prefix
 
@@ -470,7 +470,6 @@
 :do { add address=2a00:a300::/32 list=RUv6 } on-error={}
 :do { add address=2a00:a5e0::/32 list=RUv6 } on-error={}
 :do { add address=2a00:a8c0::/32 list=RUv6 } on-error={}
-:do { add address=2a00:a960::/32 list=RUv6 } on-error={}
 :do { add address=2a00:aae0::/32 list=RUv6 } on-error={}
 :do { add address=2a00:ab00::/29 list=RUv6 } on-error={}
 :do { add address=2a00:ac60::/32 list=RUv6 } on-error={}

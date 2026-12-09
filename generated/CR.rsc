@@ -1,4 +1,4 @@
-# Last update: 2026-12-08 14:59:28 UTC
+# Last update: 2026-12-09 01:10:44 UTC
 # Country: CR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CR&v4_format=prefix
 
@@ -137,6 +137,7 @@
 :do { add address=45.232.116.0/22 list=IP-CR } on-error={}
 :do { add address=45.239.64.0/22 list=IP-CR } on-error={}
 :do { add address=65.38.100.0/24 list=IP-CR } on-error={}
+:do { add address=66.179.172.0/23 list=IP-CR } on-error={}
 :do { add address=128.201.144.0/22 list=IP-CR } on-error={}
 :do { add address=131.0.72.0/22 list=IP-CR } on-error={}
 :do { add address=131.108.36.0/22 list=IP-CR } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2026-12-08 14:59:28 UTC
+# Last update: 2026-12-09 01:10:44 UTC
 # Country: US
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=US&v4_format=prefix
 
@@ -10670,7 +10670,6 @@
 :do { add address=2a09:f700::/29 list=USv6 } on-error={}
 :do { add address=2a09:f800::/29 list=USv6 } on-error={}
 :do { add address=2a09:fe40::/29 list=USv6 } on-error={}
-:do { add address=2a0a:40::/29 list=USv6 } on-error={}
 :do { add address=2a0a:a00::/32 list=USv6 } on-error={}
 :do { add address=2a0a:d00::/29 list=USv6 } on-error={}
 :do { add address=2a0a:1040::/29 list=USv6 } on-error={}
@@ -42745,8 +42744,6 @@
 :do { add address=185.188.76.0/22 list=IP-US } on-error={}
 :do { add address=185.189.72.0/24 list=IP-US } on-error={}
 :do { add address=185.189.108.0/22 list=IP-US } on-error={}
-:do { add address=185.190.17.0/24 list=IP-US } on-error={}
-:do { add address=185.190.18.0/24 list=IP-US } on-error={}
 :do { add address=185.190.45.0/24 list=IP-US } on-error={}
 :do { add address=185.190.56.0/22 list=IP-US } on-error={}
 :do { add address=185.190.224.0/22 list=IP-US } on-error={}
