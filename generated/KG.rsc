@@ -1,4 +1,4 @@
-# Last update: 2026-12-09 13:51:35 UTC
+# Last update: 2026-12-10 04:45:52 UTC
 # Country: KG
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KG&v4_format=prefix
 
@@ -89,7 +89,8 @@
 :do { add address=109.201.160.0/19 list=IP-KG } on-error={}
 :do { add address=131.222.133.0/24 list=IP-KG } on-error={}
 :do { add address=139.28.28.0/22 list=IP-KG } on-error={}
-:do { add address=141.133.154.0/23 list=IP-KG } on-error={}
+:do { add address=141.133.154.0/24 list=IP-KG } on-error={}
+:do { add address=141.133.155.0/24 list=IP-KG } on-error={}
 :do { add address=146.19.220.0/24 list=IP-KG } on-error={}
 :do { add address=158.181.0.0/19 list=IP-KG } on-error={}
 :do { add address=158.181.128.0/17 list=IP-KG } on-error={}

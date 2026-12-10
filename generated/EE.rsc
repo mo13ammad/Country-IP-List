@@ -1,4 +1,4 @@
-# Last update: 2026-12-09 13:51:35 UTC
+# Last update: 2026-12-10 04:45:52 UTC
 # Country: EE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=EE&v4_format=prefix
 
@@ -73,8 +73,8 @@
 :do { add address=2a05:1cc0::/29 list=EEv6 } on-error={}
 :do { add address=2a05:4080::/29 list=EEv6 } on-error={}
 :do { add address=2a05:4280::/29 list=EEv6 } on-error={}
-:do { add address=2a05:cfc0::/29 list=EEv6 } on-error={}
 :do { add address=2a06:9c0::/29 list=EEv6 } on-error={}
+:do { add address=2a06:4700::/29 list=EEv6 } on-error={}
 :do { add address=2a06:6b00::/29 list=EEv6 } on-error={}
 :do { add address=2a06:a980::/29 list=EEv6 } on-error={}
 :do { add address=2a06:dd01::/32 list=EEv6 } on-error={}
@@ -446,6 +446,7 @@
 :do { add address=185.18.160.0/22 list=IP-EE } on-error={}
 :do { add address=185.20.56.0/22 list=IP-EE } on-error={}
 :do { add address=185.20.100.0/22 list=IP-EE } on-error={}
+:do { add address=185.28.119.0/24 list=IP-EE } on-error={}
 :do { add address=185.28.120.0/22 list=IP-EE } on-error={}
 :do { add address=185.31.9.0/24 list=IP-EE } on-error={}
 :do { add address=185.31.92.0/22 list=IP-EE } on-error={}

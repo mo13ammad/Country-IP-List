@@ -1,4 +1,4 @@
-# Last update: 2026-12-09 13:51:35 UTC
+# Last update: 2026-12-10 04:45:52 UTC
 # Country: BR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BR&v4_format=prefix
 
@@ -7246,6 +7246,7 @@
 :do { add address=2804:7c28::/32 list=BRv6 } on-error={}
 :do { add address=2804:7c2c::/32 list=BRv6 } on-error={}
 :do { add address=2804:7c30::/32 list=BRv6 } on-error={}
+:do { add address=2804:7c34::/32 list=BRv6 } on-error={}
 :do { add address=2804:7c38::/32 list=BRv6 } on-error={}
 :do { add address=2804:7c3c::/32 list=BRv6 } on-error={}
 :do { add address=2804:7c40::/32 list=BRv6 } on-error={}
@@ -10553,6 +10554,7 @@
 :do { add address=45.182.252.0/22 list=IP-BR } on-error={}
 :do { add address=45.183.0.0/22 list=IP-BR } on-error={}
 :do { add address=45.183.8.0/22 list=IP-BR } on-error={}
+:do { add address=45.183.12.0/22 list=IP-BR } on-error={}
 :do { add address=45.183.16.0/22 list=IP-BR } on-error={}
 :do { add address=45.183.20.0/22 list=IP-BR } on-error={}
 :do { add address=45.183.24.0/22 list=IP-BR } on-error={}
@@ -17225,6 +17227,7 @@
 :do { add address=179.97.48.0/20 list=IP-BR } on-error={}
 :do { add address=179.97.64.0/21 list=IP-BR } on-error={}
 :do { add address=179.97.72.0/21 list=IP-BR } on-error={}
+:do { add address=179.97.80.0/21 list=IP-BR } on-error={}
 :do { add address=179.97.88.0/21 list=IP-BR } on-error={}
 :do { add address=179.97.96.0/20 list=IP-BR } on-error={}
 :do { add address=179.97.112.0/21 list=IP-BR } on-error={}
@@ -21282,6 +21285,9 @@
 :do { add address=200.202.32.0/19 list=IP-BR } on-error={}
 :do { add address=200.202.68.0/22 list=IP-BR } on-error={}
 :do { add address=200.202.76.0/22 list=IP-BR } on-error={}
+:do { add address=200.202.80.0/22 list=IP-BR } on-error={}
+:do { add address=200.202.88.0/22 list=IP-BR } on-error={}
+:do { add address=200.202.92.0/22 list=IP-BR } on-error={}
 :do { add address=200.202.96.0/20 list=IP-BR } on-error={}
 :do { add address=200.202.112.0/20 list=IP-BR } on-error={}
 :do { add address=200.202.128.0/18 list=IP-BR } on-error={}
