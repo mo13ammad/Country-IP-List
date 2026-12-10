@@ -1,4 +1,4 @@
-# Last update: 2026-12-10 04:45:52 UTC
+# Last update: 2026-12-10 20:24:04 UTC
 # Country: DK
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=DK&v4_format=prefix
 
@@ -1017,6 +1017,7 @@
 :do { add address=185.56.100.0/22 list=IP-DK } on-error={}
 :do { add address=185.56.140.0/22 list=IP-DK } on-error={}
 :do { add address=185.56.164.0/22 list=IP-DK } on-error={}
+:do { add address=185.57.26.0/24 list=IP-DK } on-error={}
 :do { add address=185.58.60.0/22 list=IP-DK } on-error={}
 :do { add address=185.58.212.0/22 list=IP-DK } on-error={}
 :do { add address=185.59.104.0/22 list=IP-DK } on-error={}

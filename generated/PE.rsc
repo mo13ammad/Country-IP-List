@@ -1,4 +1,4 @@
-# Last update: 2026-12-10 04:45:52 UTC
+# Last update: 2026-12-10 20:24:04 UTC
 # Country: PE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PE&v4_format=prefix
 
@@ -68,7 +68,6 @@
 :do { add address=2803:34b0::/32 list=PEv6 } on-error={}
 :do { add address=2803:34e0::/32 list=PEv6 } on-error={}
 :do { add address=2803:3530::/32 list=PEv6 } on-error={}
-:do { add address=2803:3580::/32 list=PEv6 } on-error={}
 :do { add address=2803:3750::/32 list=PEv6 } on-error={}
 :do { add address=2803:3790::/32 list=PEv6 } on-error={}
 :do { add address=2803:38d0::/32 list=PEv6 } on-error={}
@@ -119,7 +118,6 @@
 :do { add address=2803:6790::/32 list=PEv6 } on-error={}
 :do { add address=2803:6910::/32 list=PEv6 } on-error={}
 :do { add address=2803:6ae0::/32 list=PEv6 } on-error={}
-:do { add address=2803:6d50::/32 list=PEv6 } on-error={}
 :do { add address=2803:7180::/32 list=PEv6 } on-error={}
 :do { add address=2803:71e0::/32 list=PEv6 } on-error={}
 :do { add address=2803:7410::/32 list=PEv6 } on-error={}
@@ -308,7 +306,6 @@
 :do { add address=138.36.147.0/24 list=IP-PE } on-error={}
 :do { add address=138.59.64.0/22 list=IP-PE } on-error={}
 :do { add address=138.117.160.0/22 list=IP-PE } on-error={}
-:do { add address=138.185.116.0/22 list=IP-PE } on-error={}
 :do { add address=138.186.76.0/22 list=IP-PE } on-error={}
 :do { add address=138.204.12.0/22 list=IP-PE } on-error={}
 :do { add address=138.204.168.0/22 list=IP-PE } on-error={}
@@ -498,7 +495,6 @@
 :do { add address=201.131.67.0/24 list=IP-PE } on-error={}
 :do { add address=201.131.121.0/24 list=IP-PE } on-error={}
 :do { add address=201.131.220.0/22 list=IP-PE } on-error={}
-:do { add address=201.150.60.0/22 list=IP-PE } on-error={}
 :do { add address=201.158.52.0/22 list=IP-PE } on-error={}
 :do { add address=201.230.0.0/17 list=IP-PE } on-error={}
 :do { add address=201.230.128.0/17 list=IP-PE } on-error={}
