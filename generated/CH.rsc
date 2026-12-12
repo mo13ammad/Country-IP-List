@@ -1,4 +1,4 @@
-# Last update: 2026-12-12 03:50:23 UTC
+# Last update: 2026-12-12 19:03:19 UTC
 # Country: CH
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CH&v4_format=prefix
 

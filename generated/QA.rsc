@@ -1,4 +1,4 @@
-# Last update: 2026-12-12 03:50:23 UTC
+# Last update: 2026-12-12 19:03:19 UTC
 # Country: QA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=QA&v4_format=prefix
 
@@ -49,6 +49,7 @@
 :do { add address=86.62.192.0/18 list=IP-QA } on-error={}
 :do { add address=87.61.192.0/19 list=IP-QA } on-error={}
 :do { add address=89.211.0.0/16 list=IP-QA } on-error={}
+:do { add address=89.213.144.0/23 list=IP-QA } on-error={}
 :do { add address=91.228.176.0/24 list=IP-QA } on-error={}
 :do { add address=92.42.103.0/24 list=IP-QA } on-error={}
 :do { add address=94.125.224.0/21 list=IP-QA } on-error={}

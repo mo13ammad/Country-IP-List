@@ -1,4 +1,4 @@
-# Last update: 2026-12-12 03:50:23 UTC
+# Last update: 2026-12-12 19:03:19 UTC
 # Country: UA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=UA&v4_format=prefix
 
@@ -90,6 +90,7 @@
 :do { add address=2001:678:1398::/48 list=UAv6 } on-error={}
 :do { add address=2001:678:13dc::/48 list=UAv6 } on-error={}
 :do { add address=2001:678:1418::/48 list=UAv6 } on-error={}
+:do { add address=2001:678:146c::/48 list=UAv6 } on-error={}
 :do { add address=2001:67c:28::/48 list=UAv6 } on-error={}
 :do { add address=2001:67c:f8::/48 list=UAv6 } on-error={}
 :do { add address=2001:67c:108::/48 list=UAv6 } on-error={}
@@ -231,7 +232,6 @@
 :do { add address=2a00:7d00::/32 list=UAv6 } on-error={}
 :do { add address=2a00:7e00::/32 list=UAv6 } on-error={}
 :do { add address=2a00:9880::/32 list=UAv6 } on-error={}
-:do { add address=2a00:aca0::/32 list=UAv6 } on-error={}
 :do { add address=2a00:b480::/32 list=UAv6 } on-error={}
 :do { add address=2a00:b8a0::/32 list=UAv6 } on-error={}
 :do { add address=2a00:bb60::/32 list=UAv6 } on-error={}

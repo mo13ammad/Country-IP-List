@@ -1,4 +1,4 @@
-# Last update: 2026-12-12 03:50:23 UTC
+# Last update: 2026-12-12 19:03:19 UTC
 # Country: AR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AR&v4_format=prefix
 
@@ -612,6 +612,7 @@
 :do { add address=2803:6c60::/32 list=ARv6 } on-error={}
 :do { add address=2803:6c80::/32 list=ARv6 } on-error={}
 :do { add address=2803:6ca0::/32 list=ARv6 } on-error={}
+:do { add address=2803:6cb0::/32 list=ARv6 } on-error={}
 :do { add address=2803:6ce0::/32 list=ARv6 } on-error={}
 :do { add address=2803:6d00::/32 list=ARv6 } on-error={}
 :do { add address=2803:6d20::/32 list=ARv6 } on-error={}
@@ -2953,7 +2954,10 @@
 :do { add address=200.107.224.0/21 list=IP-AR } on-error={}
 :do { add address=200.108.64.0/20 list=IP-AR } on-error={}
 :do { add address=200.108.80.0/20 list=IP-AR } on-error={}
-:do { add address=200.108.112.0/21 list=IP-AR } on-error={}
+:do { add address=200.108.112.0/23 list=IP-AR } on-error={}
+:do { add address=200.108.114.0/24 list=IP-AR } on-error={}
+:do { add address=200.108.115.0/24 list=IP-AR } on-error={}
+:do { add address=200.108.116.0/22 list=IP-AR } on-error={}
 :do { add address=200.108.120.0/21 list=IP-AR } on-error={}
 :do { add address=200.108.144.0/20 list=IP-AR } on-error={}
 :do { add address=200.108.191.0/24 list=IP-AR } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2026-12-12 03:50:23 UTC
+# Last update: 2026-12-12 19:03:19 UTC
 # Country: RS
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=RS&v4_format=prefix
 
@@ -71,7 +71,6 @@
 :do { add address=2a06:8300::/29 list=RSv6 } on-error={}
 :do { add address=2a06:9400::/29 list=RSv6 } on-error={}
 :do { add address=2a07:6400::/29 list=RSv6 } on-error={}
-:do { add address=2a07:b200::/31 list=RSv6 } on-error={}
 :do { add address=2a07:de80::/29 list=RSv6 } on-error={}
 :do { add address=2a07:eac0::/31 list=RSv6 } on-error={}
 :do { add address=2a09:ab00::/29 list=RSv6 } on-error={}

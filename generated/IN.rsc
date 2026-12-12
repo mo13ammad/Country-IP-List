@@ -1,4 +1,4 @@
-# Last update: 2026-12-12 03:50:23 UTC
+# Last update: 2026-12-12 19:03:19 UTC
 # Country: IN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IN&v4_format=prefix
 
@@ -11493,6 +11493,7 @@
 :do { add address=192.146.189.0/24 list=IP-IN } on-error={}
 :do { add address=192.150.16.0/24 list=IP-IN } on-error={}
 :do { add address=192.150.96.0/24 list=IP-IN } on-error={}
+:do { add address=192.151.129.0/24 list=IP-IN } on-error={}
 :do { add address=192.156.152.0/24 list=IP-IN } on-error={}
 :do { add address=192.172.245.0/24 list=IP-IN } on-error={}
 :do { add address=192.188.90.0/24 list=IP-IN } on-error={}
