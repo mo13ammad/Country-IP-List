@@ -1,4 +1,4 @@
-# Last update: 2026-12-11 10:42:13 UTC
+# Last update: 2026-12-12 03:50:23 UTC
 # Country: FR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=FR&v4_format=prefix
 
@@ -2052,6 +2052,7 @@
 :do { add address=79.98.96.0/21 list=IP-FR } on-error={}
 :do { add address=79.99.32.0/21 list=IP-FR } on-error={}
 :do { add address=79.99.160.0/21 list=IP-FR } on-error={}
+:do { add address=79.108.64.0/19 list=IP-FR } on-error={}
 :do { add address=79.108.144.0/21 list=IP-FR } on-error={}
 :do { add address=79.108.226.0/24 list=IP-FR } on-error={}
 :do { add address=79.110.56.0/22 list=IP-FR } on-error={}
@@ -2097,6 +2098,7 @@
 :do { add address=80.173.48.0/20 list=IP-FR } on-error={}
 :do { add address=80.185.0.0/16 list=IP-FR } on-error={}
 :do { add address=80.214.0.0/15 list=IP-FR } on-error={}
+:do { add address=80.224.150.0/24 list=IP-FR } on-error={}
 :do { add address=80.236.0.0/17 list=IP-FR } on-error={}
 :do { add address=80.240.107.0/24 list=IP-FR } on-error={}
 :do { add address=80.240.160.0/20 list=IP-FR } on-error={}
@@ -2244,6 +2246,7 @@
 :do { add address=85.119.168.0/21 list=IP-FR } on-error={}
 :do { add address=85.137.183.0/24 list=IP-FR } on-error={}
 :do { add address=85.137.232.0/22 list=IP-FR } on-error={}
+:do { add address=85.155.4.0/23 list=IP-FR } on-error={}
 :do { add address=85.158.8.0/22 list=IP-FR } on-error={}
 :do { add address=85.158.16.0/21 list=IP-FR } on-error={}
 :do { add address=85.158.112.0/21 list=IP-FR } on-error={}

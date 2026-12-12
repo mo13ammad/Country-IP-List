@@ -1,4 +1,4 @@
-# Last update: 2026-12-11 10:42:13 UTC
+# Last update: 2026-12-12 03:50:23 UTC
 # Country: IM
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IM&v4_format=prefix
 
@@ -53,6 +53,7 @@
 :do { add address=87.254.64.0/19 list=IP-IM } on-error={}
 :do { add address=89.40.171.0/24 list=IP-IM } on-error={}
 :do { add address=89.107.0.0/21 list=IP-IM } on-error={}
+:do { add address=89.124.1.0/24 list=IP-IM } on-error={}
 :do { add address=91.199.83.0/24 list=IP-IM } on-error={}
 :do { add address=91.206.144.0/23 list=IP-IM } on-error={}
 :do { add address=91.211.96.0/22 list=IP-IM } on-error={}

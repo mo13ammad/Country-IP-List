@@ -1,4 +1,4 @@
-# Last update: 2026-12-11 10:42:13 UTC
+# Last update: 2026-12-12 03:50:23 UTC
 # Country: GB
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GB&v4_format=prefix
 
@@ -1557,7 +1557,6 @@
 :do { add address=2a0c:4380::/29 list=GBv6 } on-error={}
 :do { add address=2a0c:4980::/29 list=GBv6 } on-error={}
 :do { add address=2a0c:49c0::/29 list=GBv6 } on-error={}
-:do { add address=2a0c:4b00::/29 list=GBv6 } on-error={}
 :do { add address=2a0c:4ec0::/29 list=GBv6 } on-error={}
 :do { add address=2a0c:4f40::/29 list=GBv6 } on-error={}
 :do { add address=2a0c:5400::/29 list=GBv6 } on-error={}
@@ -1803,7 +1802,6 @@
 :do { add address=2a10:4a40::/29 list=GBv6 } on-error={}
 :do { add address=2a10:4dc0::/29 list=GBv6 } on-error={}
 :do { add address=2a10:5440::/29 list=GBv6 } on-error={}
-:do { add address=2a10:55c0::/29 list=GBv6 } on-error={}
 :do { add address=2a10:6440::/29 list=GBv6 } on-error={}
 :do { add address=2a10:6740::/29 list=GBv6 } on-error={}
 :do { add address=2a10:6940::/29 list=GBv6 } on-error={}
@@ -5681,7 +5679,8 @@
 :do { add address=136.148.148.0/22 list=IP-GB } on-error={}
 :do { add address=136.148.152.0/21 list=IP-GB } on-error={}
 :do { add address=136.148.164.0/22 list=IP-GB } on-error={}
-:do { add address=136.148.168.0/21 list=IP-GB } on-error={}
+:do { add address=136.148.168.0/22 list=IP-GB } on-error={}
+:do { add address=136.148.172.0/22 list=IP-GB } on-error={}
 :do { add address=136.148.177.0/24 list=IP-GB } on-error={}
 :do { add address=136.148.178.0/23 list=IP-GB } on-error={}
 :do { add address=136.148.180.0/22 list=IP-GB } on-error={}
@@ -8202,6 +8201,7 @@
 :do { add address=188.208.52.0/23 list=IP-GB } on-error={}
 :do { add address=188.208.54.0/23 list=IP-GB } on-error={}
 :do { add address=188.208.109.0/24 list=IP-GB } on-error={}
+:do { add address=188.208.134.0/24 list=IP-GB } on-error={}
 :do { add address=188.208.220.0/22 list=IP-GB } on-error={}
 :do { add address=188.209.120.0/23 list=IP-GB } on-error={}
 :do { add address=188.209.122.0/23 list=IP-GB } on-error={}
@@ -8550,7 +8550,6 @@
 :do { add address=192.149.238.0/24 list=IP-GB } on-error={}
 :do { add address=192.150.89.0/24 list=IP-GB } on-error={}
 :do { add address=192.150.92.0/24 list=IP-GB } on-error={}
-:do { add address=192.150.106.0/24 list=IP-GB } on-error={}
 :do { add address=192.150.140.0/24 list=IP-GB } on-error={}
 :do { add address=192.150.177.0/24 list=IP-GB } on-error={}
 :do { add address=192.150.178.0/24 list=IP-GB } on-error={}

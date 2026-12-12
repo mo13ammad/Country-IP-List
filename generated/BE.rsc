@@ -1,4 +1,4 @@
-# Last update: 2026-12-11 10:42:13 UTC
+# Last update: 2026-12-12 03:50:23 UTC
 # Country: BE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BE&v4_format=prefix
 
@@ -219,7 +219,6 @@
 :do { add address=2a06:efc0::/29 list=BEv6 } on-error={}
 :do { add address=2a06:fd00::/29 list=BEv6 } on-error={}
 :do { add address=2a06:fec0::/29 list=BEv6 } on-error={}
-:do { add address=2a07:d40::/29 list=BEv6 } on-error={}
 :do { add address=2a07:26c0::/29 list=BEv6 } on-error={}
 :do { add address=2a07:3140::/29 list=BEv6 } on-error={}
 :do { add address=2a07:37c0::/29 list=BEv6 } on-error={}
@@ -330,6 +329,7 @@
 :do { add address=2a14:480::/29 list=BEv6 } on-error={}
 :do { add address=2a14:1380::/32 list=BEv6 } on-error={}
 :do { add address=2a14:1900::/29 list=BEv6 } on-error={}
+:do { add address=2a14:2400::/29 list=BEv6 } on-error={}
 :do { add address=2a14:2900::/32 list=BEv6 } on-error={}
 :do { add address=2a14:3f40::/32 list=BEv6 } on-error={}
 :do { add address=2a14:6180::/29 list=BEv6 } on-error={}
@@ -693,6 +693,7 @@
 :do { add address=143.129.0.0/16 list=IP-BE } on-error={}
 :do { add address=143.169.0.0/16 list=IP-BE } on-error={}
 :do { add address=144.248.0.0/16 list=IP-BE } on-error={}
+:do { add address=145.11.142.0/23 list=IP-BE } on-error={}
 :do { add address=145.60.0.0/16 list=IP-BE } on-error={}
 :do { add address=146.103.192.0/18 list=IP-BE } on-error={}
 :do { add address=146.175.0.0/16 list=IP-BE } on-error={}

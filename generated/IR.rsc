@@ -1,4 +1,4 @@
-# Last update: 2026-12-11 10:42:13 UTC
+# Last update: 2026-12-12 03:50:23 UTC
 # Country: IR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IR&v4_format=prefix
 
@@ -534,6 +534,7 @@
 :do { add address=2a14:1dc0::/29 list=IRv6 } on-error={}
 :do { add address=2a14:2200::/29 list=IRv6 } on-error={}
 :do { add address=2a14:2340::/29 list=IRv6 } on-error={}
+:do { add address=2a14:2380::/29 list=IRv6 } on-error={}
 :do { add address=2a14:23c0::/29 list=IRv6 } on-error={}
 :do { add address=2a14:2740::/29 list=IRv6 } on-error={}
 :do { add address=2a14:2880::/29 list=IRv6 } on-error={}
