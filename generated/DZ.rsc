@@ -1,4 +1,4 @@
-# Last update: 2026-12-12 19:03:19 UTC
+# Last update: 2026-12-13 08:16:34 UTC
 # Country: DZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=DZ&v4_format=prefix
 
