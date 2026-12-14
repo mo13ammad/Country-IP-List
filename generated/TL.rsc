@@ -1,4 +1,4 @@
-# Last update: 2026-12-14 00:16:29 UTC
+# Last update: 2026-12-14 14:59:59 UTC
 # Country: TL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TL&v4_format=prefix
 

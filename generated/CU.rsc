@@ -1,4 +1,4 @@
-# Last update: 2026-12-14 00:16:29 UTC
+# Last update: 2026-12-14 14:59:59 UTC
 # Country: CU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CU&v4_format=prefix
 
