@@ -1,4 +1,4 @@
-# Last update: 2026-12-14 14:59:59 UTC
+# Last update: 2026-12-15 11:51:27 UTC
 # Country: PR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PR&v4_format=prefix
 
