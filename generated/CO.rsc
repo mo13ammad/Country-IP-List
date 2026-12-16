@@ -1,4 +1,4 @@
-# Last update: 2026-12-16 16:26:01 UTC
+# Last update: 2026-12-16 23:16:47 UTC
 # Country: CO
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CO&v4_format=prefix
 
@@ -505,6 +505,7 @@
 :do { add address=2803:3a50::/32 list=COv6 } on-error={}
 :do { add address=2803:3ad0::/32 list=COv6 } on-error={}
 :do { add address=2803:3b90::/32 list=COv6 } on-error={}
+:do { add address=2803:3cb0::/32 list=COv6 } on-error={}
 :do { add address=2803:3d60::/32 list=COv6 } on-error={}
 :do { add address=2803:3dc0::/32 list=COv6 } on-error={}
 :do { add address=2803:3e80::/32 list=COv6 } on-error={}
@@ -630,6 +631,7 @@
 :do { add address=2803:9a50::/32 list=COv6 } on-error={}
 :do { add address=2803:9a80::/32 list=COv6 } on-error={}
 :do { add address=2803:9bd0::/32 list=COv6 } on-error={}
+:do { add address=2803:9cb0::/32 list=COv6 } on-error={}
 :do { add address=2803:9ed0::/32 list=COv6 } on-error={}
 :do { add address=2803:9f10::/32 list=COv6 } on-error={}
 :do { add address=2803:9f90::/32 list=COv6 } on-error={}
@@ -1050,7 +1052,7 @@
 :do { add address=181.225.80.0/20 list=IP-CO } on-error={}
 :do { add address=181.225.96.0/20 list=IP-CO } on-error={}
 :do { add address=181.225.188.0/22 list=IP-CO } on-error={}
-:do { add address=181.232.0.0/17 list=IP-CO } on-error={}
+:do { add address=181.232.64.0/18 list=IP-CO } on-error={}
 :do { add address=181.233.60.0/24 list=IP-CO } on-error={}
 :do { add address=181.233.144.0/23 list=IP-CO } on-error={}
 :do { add address=181.233.146.0/24 list=IP-CO } on-error={}

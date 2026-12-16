@@ -1,4 +1,4 @@
-# Last update: 2026-12-16 16:26:01 UTC
+# Last update: 2026-12-16 23:16:47 UTC
 # Country: IN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IN&v4_format=prefix
 
@@ -56,6 +56,7 @@
 :do { add address=2001:df0:760::/48 list=INv6 } on-error={}
 :do { add address=2001:df0:7a0::/48 list=INv6 } on-error={}
 :do { add address=2001:df0:8c0::/48 list=INv6 } on-error={}
+:do { add address=2001:df0:9e0::/48 list=INv6 } on-error={}
 :do { add address=2001:df0:ac0::/48 list=INv6 } on-error={}
 :do { add address=2001:df0:bc0::/48 list=INv6 } on-error={}
 :do { add address=2001:df0:d00::/48 list=INv6 } on-error={}
@@ -11498,6 +11499,7 @@
 :do { add address=192.150.96.0/24 list=IP-IN } on-error={}
 :do { add address=192.151.129.0/24 list=IP-IN } on-error={}
 :do { add address=192.156.152.0/24 list=IP-IN } on-error={}
+:do { add address=192.156.208.0/24 list=IP-IN } on-error={}
 :do { add address=192.172.245.0/24 list=IP-IN } on-error={}
 :do { add address=192.188.90.0/24 list=IP-IN } on-error={}
 :do { add address=192.203.156.0/23 list=IP-IN } on-error={}

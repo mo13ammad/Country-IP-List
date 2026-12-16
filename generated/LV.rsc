@@ -1,4 +1,4 @@
-# Last update: 2026-12-16 16:26:01 UTC
+# Last update: 2026-12-16 23:16:47 UTC
 # Country: LV
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=LV&v4_format=prefix
 
