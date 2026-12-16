@@ -1,4 +1,4 @@
-# Last update: 2026-12-16 05:19:56 UTC
+# Last update: 2026-12-16 16:26:01 UTC
 # Country: VE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=VE&v4_format=prefix
 
@@ -109,6 +109,7 @@
 :do { add address=2803:5a30::/32 list=VEv6 } on-error={}
 :do { add address=2803:5ac0::/32 list=VEv6 } on-error={}
 :do { add address=2803:5c50::/32 list=VEv6 } on-error={}
+:do { add address=2803:5cb0::/32 list=VEv6 } on-error={}
 :do { add address=2803:5d50::/32 list=VEv6 } on-error={}
 :do { add address=2803:5dd0::/32 list=VEv6 } on-error={}
 :do { add address=2803:5e30::/32 list=VEv6 } on-error={}
@@ -190,6 +191,7 @@
 :do { add address=2803:b8d0::/32 list=VEv6 } on-error={}
 :do { add address=2803:b950::/32 list=VEv6 } on-error={}
 :do { add address=2803:bb80::/32 list=VEv6 } on-error={}
+:do { add address=2803:bcb0::/32 list=VEv6 } on-error={}
 :do { add address=2803:bfe0::/32 list=VEv6 } on-error={}
 :do { add address=2803:c000::/32 list=VEv6 } on-error={}
 :do { add address=2803:c090::/32 list=VEv6 } on-error={}

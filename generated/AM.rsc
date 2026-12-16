@@ -1,4 +1,4 @@
-# Last update: 2026-12-16 05:19:56 UTC
+# Last update: 2026-12-16 16:26:01 UTC
 # Country: AM
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AM&v4_format=prefix
 
@@ -177,7 +177,7 @@
 :do { add address=132.243.188.0/24 list=IP-AM } on-error={}
 :do { add address=137.44.168.0/21 list=IP-AM } on-error={}
 :do { add address=137.44.176.0/20 list=IP-AM } on-error={}
-:do { add address=137.44.192.0/19 list=IP-AM } on-error={}
+:do { add address=137.44.216.0/21 list=IP-AM } on-error={}
 :do { add address=137.44.224.0/22 list=IP-AM } on-error={}
 :do { add address=141.136.64.0/19 list=IP-AM } on-error={}
 :do { add address=146.19.140.0/24 list=IP-AM } on-error={}

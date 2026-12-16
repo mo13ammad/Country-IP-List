@@ -1,4 +1,4 @@
-# Last update: 2026-12-16 05:19:56 UTC
+# Last update: 2026-12-16 16:26:01 UTC
 # Country: AR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AR&v4_format=prefix
 
@@ -133,6 +133,7 @@
 :do { add address=2801:16:8800::/48 list=ARv6 } on-error={}
 :do { add address=2801:16:c000::/48 list=ARv6 } on-error={}
 :do { add address=2801:16:d000::/48 list=ARv6 } on-error={}
+:do { add address=2801:16:e000::/48 list=ARv6 } on-error={}
 :do { add address=2801:17:6000::/48 list=ARv6 } on-error={}
 :do { add address=2801:17:e000::/48 list=ARv6 } on-error={}
 :do { add address=2801:18:4800::/48 list=ARv6 } on-error={}
@@ -305,6 +306,7 @@
 :do { add address=2803:1be0::/32 list=ARv6 } on-error={}
 :do { add address=2803:1c60::/32 list=ARv6 } on-error={}
 :do { add address=2803:1c80::/32 list=ARv6 } on-error={}
+:do { add address=2803:1cb0::/32 list=ARv6 } on-error={}
 :do { add address=2803:1ce0::/32 list=ARv6 } on-error={}
 :do { add address=2803:1d00::/32 list=ARv6 } on-error={}
 :do { add address=2803:1d60::/32 list=ARv6 } on-error={}
@@ -1168,6 +1170,7 @@
 :do { add address=2803:fc40::/32 list=ARv6 } on-error={}
 :do { add address=2803:fc60::/32 list=ARv6 } on-error={}
 :do { add address=2803:fc80::/32 list=ARv6 } on-error={}
+:do { add address=2803:fcb0::/32 list=ARv6 } on-error={}
 :do { add address=2803:fce0::/32 list=ARv6 } on-error={}
 :do { add address=2803:fd50::/32 list=ARv6 } on-error={}
 :do { add address=2803:fe20::/32 list=ARv6 } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2026-12-16 05:19:56 UTC
+# Last update: 2026-12-16 16:26:01 UTC
 # Country: LT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=LT&v4_format=prefix
 
@@ -139,7 +139,7 @@
 :do { add address=2a0a:c280::/29 list=LTv6 } on-error={}
 :do { add address=2a0a:eb00::/29 list=LTv6 } on-error={}
 :do { add address=2a0b:c00::/32 list=LTv6 } on-error={}
-:do { add address=2a0b:1d40::/32 list=LTv6 } on-error={}
+:do { add address=2a0b:1d40::/29 list=LTv6 } on-error={}
 :do { add address=2a0b:22c0::/29 list=LTv6 } on-error={}
 :do { add address=2a0b:2e40::/29 list=LTv6 } on-error={}
 :do { add address=2a0b:3e00::/29 list=LTv6 } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2026-12-16 05:19:56 UTC
+# Last update: 2026-12-16 16:26:01 UTC
 # Country: ME
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ME&v4_format=prefix
 
@@ -7,7 +7,6 @@
 :do { add address=2001:678:408::/48 list=MEv6 } on-error={}
 :do { add address=2001:67c:f94::/48 list=MEv6 } on-error={}
 :do { add address=2001:7f8:22::/48 list=MEv6 } on-error={}
-:do { add address=2a00:1e6c::/30 list=MEv6 } on-error={}
 :do { add address=2a00:8700::/29 list=MEv6 } on-error={}
 :do { add address=2a00:fe80::/29 list=MEv6 } on-error={}
 :do { add address=2a01:5160::/32 list=MEv6 } on-error={}

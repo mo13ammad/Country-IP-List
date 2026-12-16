@@ -1,4 +1,4 @@
-# Last update: 2026-12-16 05:19:56 UTC
+# Last update: 2026-12-16 16:26:01 UTC
 # Country: GB
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GB&v4_format=prefix
 
@@ -3540,6 +3540,7 @@
 :do { add address=80.95.192.0/20 list=IP-GB } on-error={}
 :do { add address=80.168.0.0/16 list=IP-GB } on-error={}
 :do { add address=80.169.0.0/16 list=IP-GB } on-error={}
+:do { add address=80.173.112.0/22 list=IP-GB } on-error={}
 :do { add address=80.175.0.0/16 list=IP-GB } on-error={}
 :do { add address=80.176.0.0/15 list=IP-GB } on-error={}
 :do { add address=80.189.0.0/16 list=IP-GB } on-error={}
@@ -5562,6 +5563,7 @@
 :do { add address=130.43.176.0/20 list=IP-GB } on-error={}
 :do { add address=130.78.112.0/21 list=IP-GB } on-error={}
 :do { add address=130.78.178.0/24 list=IP-GB } on-error={}
+:do { add address=130.78.181.0/24 list=IP-GB } on-error={}
 :do { add address=130.78.216.0/22 list=IP-GB } on-error={}
 :do { add address=130.88.0.0/16 list=IP-GB } on-error={}
 :do { add address=130.107.0.0/16 list=IP-GB } on-error={}
