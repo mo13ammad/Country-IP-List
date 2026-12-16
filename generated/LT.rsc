@@ -1,4 +1,4 @@
-# Last update: 2026-12-15 11:51:27 UTC
+# Last update: 2026-12-16 05:19:56 UTC
 # Country: LT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=LT&v4_format=prefix
 
@@ -1180,6 +1180,7 @@
 :do { add address=103.144.160.0/23 list=IP-LT } on-error={}
 :do { add address=103.149.130.0/23 list=IP-LT } on-error={}
 :do { add address=103.172.116.0/23 list=IP-LT } on-error={}
+:do { add address=103.176.152.0/23 list=IP-LT } on-error={}
 :do { add address=103.190.58.0/23 list=IP-LT } on-error={}
 :do { add address=103.196.8.0/22 list=IP-LT } on-error={}
 :do { add address=103.199.184.0/22 list=IP-LT } on-error={}

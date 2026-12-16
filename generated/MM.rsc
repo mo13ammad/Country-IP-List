@@ -1,4 +1,4 @@
-# Last update: 2026-12-15 11:51:27 UTC
+# Last update: 2026-12-16 05:19:56 UTC
 # Country: MM
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MM&v4_format=prefix
 

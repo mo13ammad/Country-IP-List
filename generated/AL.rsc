@@ -1,4 +1,4 @@
-# Last update: 2026-12-15 11:51:27 UTC
+# Last update: 2026-12-16 05:19:56 UTC
 # Country: AL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AL&v4_format=prefix
 
@@ -102,6 +102,7 @@
 :do { add address=2a13:d940::/29 list=ALv6 } on-error={}
 :do { add address=2a14:1800::/29 list=ALv6 } on-error={}
 :do { add address=2a14:3400::/29 list=ALv6 } on-error={}
+:do { add address=2a14:3dc0::/29 list=ALv6 } on-error={}
 :do { add address=2a14:5580::/29 list=ALv6 } on-error={}
 :do { add address=2a14:7100::/29 list=ALv6 } on-error={}
 :do { add address=2a14:a700::/29 list=ALv6 } on-error={}

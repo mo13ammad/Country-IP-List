@@ -1,4 +1,4 @@
-# Last update: 2026-12-15 11:51:27 UTC
+# Last update: 2026-12-16 05:19:56 UTC
 # Country: BG
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BG&v4_format=prefix
 
@@ -1172,7 +1172,6 @@
 :do { add address=93.123.110.0/24 list=IP-BG } on-error={}
 :do { add address=93.123.112.0/24 list=IP-BG } on-error={}
 :do { add address=93.123.114.0/23 list=IP-BG } on-error={}
-:do { add address=93.123.116.0/24 list=IP-BG } on-error={}
 :do { add address=93.123.118.0/24 list=IP-BG } on-error={}
 :do { add address=93.123.120.0/21 list=IP-BG } on-error={}
 :do { add address=93.152.128.0/18 list=IP-BG } on-error={}

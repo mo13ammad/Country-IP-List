@@ -1,4 +1,4 @@
-# Last update: 2026-12-15 11:51:27 UTC
+# Last update: 2026-12-16 05:19:56 UTC
 # Country: NL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=NL&v4_format=prefix
 
@@ -693,7 +693,10 @@
 :do { add address=2a03:3620::/32 list=NLv6 } on-error={}
 :do { add address=2a03:3780::/32 list=NLv6 } on-error={}
 :do { add address=2a03:38a0::/32 list=NLv6 } on-error={}
-:do { add address=2a03:3a60::/29 list=NLv6 } on-error={}
+:do { add address=2a03:3a60::/32 list=NLv6 } on-error={}
+:do { add address=2a03:3a61::/32 list=NLv6 } on-error={}
+:do { add address=2a03:3a62::/31 list=NLv6 } on-error={}
+:do { add address=2a03:3a64::/30 list=NLv6 } on-error={}
 :do { add address=2a03:3b00::/32 list=NLv6 } on-error={}
 :do { add address=2a03:3c00::/32 list=NLv6 } on-error={}
 :do { add address=2a03:3f20::/32 list=NLv6 } on-error={}
@@ -1015,7 +1018,6 @@
 :do { add address=2a07:9fc0::/29 list=NLv6 } on-error={}
 :do { add address=2a07:a140::/29 list=NLv6 } on-error={}
 :do { add address=2a07:a380::/29 list=NLv6 } on-error={}
-:do { add address=2a07:a540::/29 list=NLv6 } on-error={}
 :do { add address=2a07:a740::/29 list=NLv6 } on-error={}
 :do { add address=2a07:ae00::/29 list=NLv6 } on-error={}
 :do { add address=2a07:ae80::/29 list=NLv6 } on-error={}
@@ -1922,7 +1924,6 @@
 :do { add address=2a13:f940::/29 list=NLv6 } on-error={}
 :do { add address=2a13:fc40::/29 list=NLv6 } on-error={}
 :do { add address=2a13:fe40::/29 list=NLv6 } on-error={}
-:do { add address=2a14:900::/29 list=NLv6 } on-error={}
 :do { add address=2a14:12c0::/32 list=NLv6 } on-error={}
 :do { add address=2a14:14c0::/29 list=NLv6 } on-error={}
 :do { add address=2a14:1ec0::/29 list=NLv6 } on-error={}
@@ -1940,7 +1941,9 @@
 :do { add address=2a14:3780::/29 list=NLv6 } on-error={}
 :do { add address=2a14:3880::/29 list=NLv6 } on-error={}
 :do { add address=2a14:38c0::/29 list=NLv6 } on-error={}
+:do { add address=2a14:3a80::/29 list=NLv6 } on-error={}
 :do { add address=2a14:3ac0::/29 list=NLv6 } on-error={}
+:do { add address=2a14:3c80::/29 list=NLv6 } on-error={}
 :do { add address=2a14:4000::/29 list=NLv6 } on-error={}
 :do { add address=2a14:4d40::/29 list=NLv6 } on-error={}
 :do { add address=2a14:59c0::/29 list=NLv6 } on-error={}
@@ -4570,7 +4573,7 @@
 :do { add address=145.9.0.0/16 list=IP-NL } on-error={}
 :do { add address=145.10.0.0/16 list=IP-NL } on-error={}
 :do { add address=145.11.48.0/20 list=IP-NL } on-error={}
-:do { add address=145.11.128.0/21 list=IP-NL } on-error={}
+:do { add address=145.11.132.0/22 list=IP-NL } on-error={}
 :do { add address=145.11.137.0/24 list=IP-NL } on-error={}
 :do { add address=145.11.138.0/23 list=IP-NL } on-error={}
 :do { add address=145.11.145.0/24 list=IP-NL } on-error={}
@@ -4940,6 +4943,7 @@
 :do { add address=173.243.96.0/20 list=IP-NL } on-error={}
 :do { add address=175.110.112.0/20 list=IP-NL } on-error={}
 :do { add address=176.22.128.0/19 list=IP-NL } on-error={}
+:do { add address=176.52.192.0/21 list=IP-NL } on-error={}
 :do { add address=176.56.44.0/22 list=IP-NL } on-error={}
 :do { add address=176.56.224.0/20 list=IP-NL } on-error={}
 :do { add address=176.57.68.0/22 list=IP-NL } on-error={}
@@ -5827,7 +5831,6 @@
 :do { add address=185.156.160.0/22 list=IP-NL } on-error={}
 :do { add address=185.156.208.0/22 list=IP-NL } on-error={}
 :do { add address=185.157.60.0/22 list=IP-NL } on-error={}
-:do { add address=185.157.64.0/22 list=IP-NL } on-error={}
 :do { add address=185.157.144.0/22 list=IP-NL } on-error={}
 :do { add address=185.158.144.0/22 list=IP-NL } on-error={}
 :do { add address=185.158.164.0/22 list=IP-NL } on-error={}
@@ -7610,6 +7613,7 @@
 :do { add address=194.145.244.0/22 list=IP-NL } on-error={}
 :do { add address=194.146.44.0/23 list=IP-NL } on-error={}
 :do { add address=194.146.48.0/23 list=IP-NL } on-error={}
+:do { add address=194.147.41.0/24 list=IP-NL } on-error={}
 :do { add address=194.147.214.0/24 list=IP-NL } on-error={}
 :do { add address=194.147.221.0/24 list=IP-NL } on-error={}
 :do { add address=194.149.80.0/21 list=IP-NL } on-error={}

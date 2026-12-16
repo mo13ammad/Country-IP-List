@@ -1,4 +1,4 @@
-# Last update: 2026-12-15 11:51:27 UTC
+# Last update: 2026-12-16 05:19:56 UTC
 # Country: IQ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IQ&v4_format=prefix
 
@@ -124,6 +124,7 @@
 :do { add address=2a14:2c80::/29 list=IQv6 } on-error={}
 :do { add address=2a14:3540::/32 list=IQv6 } on-error={}
 :do { add address=2a14:4200::/29 list=IQv6 } on-error={}
+:do { add address=2a14:4400::/29 list=IQv6 } on-error={}
 
 /ip firewall address-list remove [/ip firewall address-list find list=IP-IQ]
 /ip firewall address-list
