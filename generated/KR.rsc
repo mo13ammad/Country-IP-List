@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 10:40:00 UTC
+# Last update: 2026-12-17 16:59:38 UTC
 # Country: KR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KR&v4_format=prefix
 
@@ -69,6 +69,7 @@
 :do { add address=2001:dcc::/32 list=KRv6 } on-error={}
 :do { add address=2001:dd8:17::/48 list=KRv6 } on-error={}
 :do { add address=2001:de8:e000::/48 list=KRv6 } on-error={}
+:do { add address=2001:df0:a60::/48 list=KRv6 } on-error={}
 :do { add address=2001:df0:32c0::/48 list=KRv6 } on-error={}
 :do { add address=2001:df0:e540::/48 list=KRv6 } on-error={}
 :do { add address=2001:df1:6c80::/48 list=KRv6 } on-error={}
@@ -1322,6 +1323,7 @@
 :do { add address=141.223.0.0/16 list=IP-KR } on-error={}
 :do { add address=141.229.86.0/23 list=IP-KR } on-error={}
 :do { add address=141.229.88.0/23 list=IP-KR } on-error={}
+:do { add address=141.229.198.0/23 list=IP-KR } on-error={}
 :do { add address=143.248.0.0/16 list=IP-KR } on-error={}
 :do { add address=144.48.40.0/22 list=IP-KR } on-error={}
 :do { add address=144.48.44.0/22 list=IP-KR } on-error={}

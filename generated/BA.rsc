@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 10:40:00 UTC
+# Last update: 2026-12-17 16:59:38 UTC
 # Country: BA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BA&v4_format=prefix
 

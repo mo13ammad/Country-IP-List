@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 10:40:00 UTC
+# Last update: 2026-12-17 16:59:38 UTC
 # Country: AL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AL&v4_format=prefix
 
@@ -222,6 +222,7 @@
 :do { add address=146.0.16.0/21 list=IP-AL } on-error={}
 :do { add address=147.78.160.0/22 list=IP-AL } on-error={}
 :do { add address=149.245.214.0/23 list=IP-AL } on-error={}
+:do { add address=149.245.230.0/23 list=IP-AL } on-error={}
 :do { add address=151.123.186.0/23 list=IP-AL } on-error={}
 :do { add address=153.56.250.0/24 list=IP-AL } on-error={}
 :do { add address=157.173.38.0/23 list=IP-AL } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 10:40:00 UTC
+# Last update: 2026-12-17 16:59:38 UTC
 # Country: GB
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GB&v4_format=prefix
 
@@ -324,7 +324,6 @@
 :do { add address=2001:4d48::/29 list=GBv6 } on-error={}
 :do { add address=2001:4dc0::/32 list=GBv6 } on-error={}
 :do { add address=2001:5000::/21 list=GBv6 } on-error={}
-:do { add address=2400:33e0::/32 list=GBv6 } on-error={}
 :do { add address=2400:3d20::/32 list=GBv6 } on-error={}
 :do { add address=2400:4ee0::/32 list=GBv6 } on-error={}
 :do { add address=2400:83c0::/32 list=GBv6 } on-error={}
@@ -1332,7 +1331,6 @@
 :do { add address=2a09:1580::/29 list=GBv6 } on-error={}
 :do { add address=2a09:1740::/29 list=GBv6 } on-error={}
 :do { add address=2a09:1880::/29 list=GBv6 } on-error={}
-:do { add address=2a09:19c0::/32 list=GBv6 } on-error={}
 :do { add address=2a09:1dc0::/29 list=GBv6 } on-error={}
 :do { add address=2a09:1f40::/29 list=GBv6 } on-error={}
 :do { add address=2a09:2180::/29 list=GBv6 } on-error={}
@@ -1765,7 +1763,6 @@
 :do { add address=2a0f:9400::/29 list=GBv6 } on-error={}
 :do { add address=2a0f:9440::/29 list=GBv6 } on-error={}
 :do { add address=2a0f:9700::/29 list=GBv6 } on-error={}
-:do { add address=2a0f:9d80::/32 list=GBv6 } on-error={}
 :do { add address=2a0f:a040::/29 list=GBv6 } on-error={}
 :do { add address=2a0f:a0c0::/29 list=GBv6 } on-error={}
 :do { add address=2a0f:a340::/29 list=GBv6 } on-error={}
@@ -2530,6 +2527,7 @@
 :do { add address=45.15.192.0/22 list=IP-GB } on-error={}
 :do { add address=45.43.64.0/19 list=IP-GB } on-error={}
 :do { add address=45.43.128.0/18 list=IP-GB } on-error={}
+:do { add address=45.62.56.0/21 list=IP-GB } on-error={}
 :do { add address=45.65.44.0/22 list=IP-GB } on-error={}
 :do { add address=45.65.96.0/22 list=IP-GB } on-error={}
 :do { add address=45.66.36.0/22 list=IP-GB } on-error={}
@@ -5293,7 +5291,6 @@
 :do { add address=103.153.50.0/23 list=IP-GB } on-error={}
 :do { add address=103.167.134.0/23 list=IP-GB } on-error={}
 :do { add address=103.170.154.0/23 list=IP-GB } on-error={}
-:do { add address=103.176.152.0/23 list=IP-GB } on-error={}
 :do { add address=103.176.196.0/23 list=IP-GB } on-error={}
 :do { add address=103.177.196.0/23 list=IP-GB } on-error={}
 :do { add address=103.179.202.0/23 list=IP-GB } on-error={}
@@ -5602,6 +5599,7 @@
 :do { add address=132.185.0.0/16 list=IP-GB } on-error={}
 :do { add address=132.196.0.0/16 list=IP-GB } on-error={}
 :do { add address=132.220.0.0/16 list=IP-GB } on-error={}
+:do { add address=132.243.32.0/21 list=IP-GB } on-error={}
 :do { add address=132.243.160.0/20 list=IP-GB } on-error={}
 :do { add address=132.244.0.0/16 list=IP-GB } on-error={}
 :do { add address=134.0.16.0/21 list=IP-GB } on-error={}
@@ -5960,7 +5958,6 @@
 :do { add address=149.170.208.0/20 list=IP-GB } on-error={}
 :do { add address=149.170.229.0/24 list=IP-GB } on-error={}
 :do { add address=149.170.230.0/23 list=IP-GB } on-error={}
-:do { add address=149.170.232.0/21 list=IP-GB } on-error={}
 :do { add address=149.170.240.0/20 list=IP-GB } on-error={}
 :do { add address=149.175.0.0/16 list=IP-GB } on-error={}
 :do { add address=149.177.128.0/17 list=IP-GB } on-error={}
@@ -6046,6 +6043,7 @@
 :do { add address=152.236.0.0/16 list=IP-GB } on-error={}
 :do { add address=153.56.154.0/24 list=IP-GB } on-error={}
 :do { add address=153.56.170.0/24 list=IP-GB } on-error={}
+:do { add address=153.79.0.0/21 list=IP-GB } on-error={}
 :do { add address=153.79.168.0/21 list=IP-GB } on-error={}
 :do { add address=153.92.43.0/24 list=IP-GB } on-error={}
 :do { add address=153.92.44.0/23 list=IP-GB } on-error={}
@@ -10564,6 +10562,7 @@
 :do { add address=199.255.143.0/24 list=IP-GB } on-error={}
 :do { add address=200.162.144.0/20 list=IP-GB } on-error={}
 :do { add address=201.7.32.0/19 list=IP-GB } on-error={}
+:do { add address=201.8.40.0/21 list=IP-GB } on-error={}
 :do { add address=201.51.64.0/18 list=IP-GB } on-error={}
 :do { add address=201.58.0.0/18 list=IP-GB } on-error={}
 :do { add address=202.22.160.0/20 list=IP-GB } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 10:40:00 UTC
+# Last update: 2026-12-17 16:59:38 UTC
 # Country: GR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GR&v4_format=prefix
 
@@ -414,6 +414,7 @@
 :do { add address=185.226.64.0/22 list=IP-GR } on-error={}
 :do { add address=185.229.132.0/24 list=IP-GR } on-error={}
 :do { add address=185.232.240.0/22 list=IP-GR } on-error={}
+:do { add address=185.234.16.0/22 list=IP-GR } on-error={}
 :do { add address=185.236.140.0/24 list=IP-GR } on-error={}
 :do { add address=185.237.216.0/23 list=IP-GR } on-error={}
 :do { add address=185.243.2.0/24 list=IP-GR } on-error={}

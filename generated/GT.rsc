@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 10:40:00 UTC
+# Last update: 2026-12-17 16:59:38 UTC
 # Country: GT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GT&v4_format=prefix
 
@@ -181,6 +181,7 @@
 :do { add address=190.115.0.0/20 list=IP-GT } on-error={}
 :do { add address=190.121.192.0/20 list=IP-GT } on-error={}
 :do { add address=190.122.184.0/22 list=IP-GT } on-error={}
+:do { add address=190.123.160.0/20 list=IP-GT } on-error={}
 :do { add address=190.143.128.0/18 list=IP-GT } on-error={}
 :do { add address=190.143.192.0/19 list=IP-GT } on-error={}
 :do { add address=190.143.224.0/20 list=IP-GT } on-error={}

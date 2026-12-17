@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 10:40:00 UTC
+# Last update: 2026-12-17 16:59:38 UTC
 # Country: CH
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CH&v4_format=prefix
 
@@ -422,7 +422,7 @@
 :do { add address=2a03:2600::/32 list=CHv6 } on-error={}
 :do { add address=2a03:2960::/32 list=CHv6 } on-error={}
 :do { add address=2a03:36c0::/32 list=CHv6 } on-error={}
-:do { add address=2a03:4380::/32 list=CHv6 } on-error={}
+:do { add address=2a03:4380::/29 list=CHv6 } on-error={}
 :do { add address=2a03:49e0::/32 list=CHv6 } on-error={}
 :do { add address=2a03:4ae0::/32 list=CHv6 } on-error={}
 :do { add address=2a03:5100::/29 list=CHv6 } on-error={}
@@ -1762,6 +1762,7 @@
 :do { add address=149.126.8.0/23 list=IP-CH } on-error={}
 :do { add address=149.126.48.0/21 list=IP-CH } on-error={}
 :do { add address=149.133.0.0/16 list=IP-CH } on-error={}
+:do { add address=149.170.232.0/21 list=IP-CH } on-error={}
 :do { add address=149.245.240.0/23 list=IP-CH } on-error={}
 :do { add address=150.205.0.0/16 list=IP-CH } on-error={}
 :do { add address=150.213.0.0/16 list=IP-CH } on-error={}
@@ -1922,6 +1923,7 @@
 :do { add address=178.250.132.0/23 list=IP-CH } on-error={}
 :do { add address=178.250.134.0/23 list=IP-CH } on-error={}
 :do { add address=178.251.124.0/22 list=IP-CH } on-error={}
+:do { add address=179.197.0.0/18 list=IP-CH } on-error={}
 :do { add address=179.237.64.0/18 list=IP-CH } on-error={}
 :do { add address=185.0.30.0/24 list=IP-CH } on-error={}
 :do { add address=185.0.31.0/24 list=IP-CH } on-error={}
@@ -2459,7 +2461,6 @@
 :do { add address=185.231.240.0/22 list=IP-CH } on-error={}
 :do { add address=185.232.117.0/24 list=IP-CH } on-error={}
 :do { add address=185.233.68.0/22 list=IP-CH } on-error={}
-:do { add address=185.234.16.0/22 list=IP-CH } on-error={}
 :do { add address=185.234.196.0/22 list=IP-CH } on-error={}
 :do { add address=185.235.145.0/24 list=IP-CH } on-error={}
 :do { add address=185.235.156.0/22 list=IP-CH } on-error={}

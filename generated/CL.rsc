@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 10:40:00 UTC
+# Last update: 2026-12-17 16:59:38 UTC
 # Country: CL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CL&v4_format=prefix
 
@@ -345,6 +345,7 @@
 
 /ip firewall address-list remove [/ip firewall address-list find list=IP-CL]
 /ip firewall address-list
+:do { add address=2.152.77.0/24 list=IP-CL } on-error={}
 :do { add address=45.4.0.0/22 list=IP-CL } on-error={}
 :do { add address=45.4.168.0/22 list=IP-CL } on-error={}
 :do { add address=45.5.120.0/22 list=IP-CL } on-error={}

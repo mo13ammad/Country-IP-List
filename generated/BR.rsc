@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 10:40:00 UTC
+# Last update: 2026-12-17 16:59:38 UTC
 # Country: BR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BR&v4_format=prefix
 
@@ -4595,6 +4595,7 @@
 :do { add address=2804:4cbc::/32 list=BRv6 } on-error={}
 :do { add address=2804:4cc0::/32 list=BRv6 } on-error={}
 :do { add address=2804:4cc4::/32 list=BRv6 } on-error={}
+:do { add address=2804:4cc8::/32 list=BRv6 } on-error={}
 :do { add address=2804:4ccc::/32 list=BRv6 } on-error={}
 :do { add address=2804:4cd0::/32 list=BRv6 } on-error={}
 :do { add address=2804:4cd8::/32 list=BRv6 } on-error={}
@@ -8971,6 +8972,9 @@
 :do { add address=2804:9b90::/32 list=BRv6 } on-error={}
 :do { add address=2804:9b94::/32 list=BRv6 } on-error={}
 :do { add address=2804:9b98::/32 list=BRv6 } on-error={}
+:do { add address=2804:9b9c::/32 list=BRv6 } on-error={}
+:do { add address=2804:9ba0::/32 list=BRv6 } on-error={}
+:do { add address=2804:9ba4::/32 list=BRv6 } on-error={}
 :do { add address=2a00:aee0::/29 list=BRv6 } on-error={}
 :do { add address=2a06:b700::/29 list=BRv6 } on-error={}
 
@@ -11528,6 +11532,7 @@
 :do { add address=45.234.248.0/22 list=IP-BR } on-error={}
 :do { add address=45.234.252.0/22 list=IP-BR } on-error={}
 :do { add address=45.235.0.0/22 list=IP-BR } on-error={}
+:do { add address=45.235.4.0/22 list=IP-BR } on-error={}
 :do { add address=45.235.8.0/22 list=IP-BR } on-error={}
 :do { add address=45.235.16.0/22 list=IP-BR } on-error={}
 :do { add address=45.235.20.0/22 list=IP-BR } on-error={}

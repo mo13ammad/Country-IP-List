@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 10:40:00 UTC
+# Last update: 2026-12-17 16:59:38 UTC
 # Country: IS
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IS&v4_format=prefix
 
@@ -108,6 +108,7 @@
 :do { add address=83.173.0.0/18 list=IP-IS } on-error={}
 :do { add address=84.243.185.0/24 list=IP-IS } on-error={}
 :do { add address=84.243.186.0/24 list=IP-IS } on-error={}
+:do { add address=84.243.191.0/24 list=IP-IS } on-error={}
 :do { add address=85.116.64.0/19 list=IP-IS } on-error={}
 :do { add address=85.137.128.0/19 list=IP-IS } on-error={}
 :do { add address=85.155.8.0/24 list=IP-IS } on-error={}

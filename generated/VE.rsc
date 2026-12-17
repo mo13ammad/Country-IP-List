@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 10:40:00 UTC
+# Last update: 2026-12-17 16:59:38 UTC
 # Country: VE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=VE&v4_format=prefix
 
@@ -410,7 +410,6 @@
 :do { add address=190.121.224.0/20 list=IP-VE } on-error={}
 :do { add address=190.122.216.0/21 list=IP-VE } on-error={}
 :do { add address=190.123.66.0/23 list=IP-VE } on-error={}
-:do { add address=190.123.160.0/20 list=IP-VE } on-error={}
 :do { add address=190.123.176.0/20 list=IP-VE } on-error={}
 :do { add address=190.124.28.0/22 list=IP-VE } on-error={}
 :do { add address=190.142.0.0/16 list=IP-VE } on-error={}

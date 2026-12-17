@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 10:40:00 UTC
+# Last update: 2026-12-17 16:59:38 UTC
 # Country: SI
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SI&v4_format=prefix
 
@@ -490,6 +490,7 @@
 :do { add address=192.109.196.0/24 list=IP-SI } on-error={}
 :do { add address=192.109.203.0/24 list=IP-SI } on-error={}
 :do { add address=192.109.208.0/24 list=IP-SI } on-error={}
+:do { add address=192.119.172.0/22 list=IP-SI } on-error={}
 :do { add address=192.160.15.0/24 list=IP-SI } on-error={}
 :do { add address=192.207.46.0/24 list=IP-SI } on-error={}
 :do { add address=193.0.244.0/24 list=IP-SI } on-error={}
