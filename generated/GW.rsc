@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 16:59:38 UTC
+# Last update: 2026-12-17 20:57:40 UTC
 # Country: GW
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GW&v4_format=prefix
 
