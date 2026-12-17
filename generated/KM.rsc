@@ -1,4 +1,4 @@
-# Last update: 2026-12-16 23:16:47 UTC
+# Last update: 2026-12-17 03:45:08 UTC
 # Country: KM
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KM&v4_format=prefix
 

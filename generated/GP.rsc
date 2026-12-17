@@ -1,4 +1,4 @@
-# Last update: 2026-12-16 16:26:01 UTC
+# Last update: 2026-12-17 03:45:08 UTC
 # Country: GP
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GP&v4_format=prefix
 
