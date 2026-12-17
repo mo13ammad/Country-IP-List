@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 03:45:08 UTC
+# Last update: 2026-12-17 10:40:00 UTC
 # Country: LR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=LR&v4_format=prefix
 
