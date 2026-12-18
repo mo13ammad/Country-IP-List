@@ -1,4 +1,4 @@
-# Last update: 2026-12-18 12:04:02 UTC
+# Last update: 2026-12-18 17:55:33 UTC
 # Country: GB
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GB&v4_format=prefix
 
@@ -3304,7 +3304,6 @@
 :do { add address=77.87.144.0/21 list=IP-GB } on-error={}
 :do { add address=77.89.128.0/18 list=IP-GB } on-error={}
 :do { add address=77.91.248.0/21 list=IP-GB } on-error={}
-:do { add address=77.92.64.0/19 list=IP-GB } on-error={}
 :do { add address=77.93.128.0/19 list=IP-GB } on-error={}
 :do { add address=77.95.32.0/21 list=IP-GB } on-error={}
 :do { add address=77.95.112.0/24 list=IP-GB } on-error={}
@@ -5691,7 +5690,6 @@
 :do { add address=136.148.148.0/22 list=IP-GB } on-error={}
 :do { add address=136.148.152.0/21 list=IP-GB } on-error={}
 :do { add address=136.148.164.0/22 list=IP-GB } on-error={}
-:do { add address=136.148.168.0/22 list=IP-GB } on-error={}
 :do { add address=136.148.177.0/24 list=IP-GB } on-error={}
 :do { add address=136.148.178.0/23 list=IP-GB } on-error={}
 :do { add address=136.148.180.0/22 list=IP-GB } on-error={}
@@ -5951,7 +5949,6 @@
 :do { add address=149.170.147.0/24 list=IP-GB } on-error={}
 :do { add address=149.170.149.0/24 list=IP-GB } on-error={}
 :do { add address=149.170.150.0/24 list=IP-GB } on-error={}
-:do { add address=149.170.152.0/21 list=IP-GB } on-error={}
 :do { add address=149.170.160.0/20 list=IP-GB } on-error={}
 :do { add address=149.170.184.0/21 list=IP-GB } on-error={}
 :do { add address=149.170.192.0/21 list=IP-GB } on-error={}
@@ -6104,7 +6101,7 @@
 :do { add address=157.173.34.0/23 list=IP-GB } on-error={}
 :do { add address=157.173.40.0/21 list=IP-GB } on-error={}
 :do { add address=157.173.48.0/20 list=IP-GB } on-error={}
-:do { add address=157.173.64.0/22 list=IP-GB } on-error={}
+:do { add address=157.173.66.0/23 list=IP-GB } on-error={}
 :do { add address=157.173.224.0/19 list=IP-GB } on-error={}
 :do { add address=157.176.0.0/16 list=IP-GB } on-error={}
 :do { add address=157.203.0.0/16 list=IP-GB } on-error={}

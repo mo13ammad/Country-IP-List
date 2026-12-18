@@ -1,4 +1,4 @@
-# Last update: 2026-12-18 12:04:02 UTC
+# Last update: 2026-12-18 17:55:33 UTC
 # Country: TR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TR&v4_format=prefix
 
@@ -710,7 +710,8 @@
 :do { add address=5.181.18.0/24 list=IP-TR } on-error={}
 :do { add address=5.181.19.0/24 list=IP-TR } on-error={}
 :do { add address=5.181.212.0/22 list=IP-TR } on-error={}
-:do { add address=5.182.244.0/23 list=IP-TR } on-error={}
+:do { add address=5.182.244.0/24 list=IP-TR } on-error={}
+:do { add address=5.182.245.0/24 list=IP-TR } on-error={}
 :do { add address=5.182.246.0/24 list=IP-TR } on-error={}
 :do { add address=5.182.247.0/24 list=IP-TR } on-error={}
 :do { add address=5.183.160.0/24 list=IP-TR } on-error={}
@@ -1186,7 +1187,9 @@
 :do { add address=89.150.36.0/24 list=IP-TR } on-error={}
 :do { add address=89.150.38.0/24 list=IP-TR } on-error={}
 :do { add address=89.187.93.0/24 list=IP-TR } on-error={}
-:do { add address=89.200.216.0/22 list=IP-TR } on-error={}
+:do { add address=89.200.216.0/23 list=IP-TR } on-error={}
+:do { add address=89.200.218.0/24 list=IP-TR } on-error={}
+:do { add address=89.200.219.0/24 list=IP-TR } on-error={}
 :do { add address=89.207.12.0/22 list=IP-TR } on-error={}
 :do { add address=89.252.128.0/19 list=IP-TR } on-error={}
 :do { add address=89.252.160.0/20 list=IP-TR } on-error={}

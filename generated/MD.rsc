@@ -1,4 +1,4 @@
-# Last update: 2026-12-18 12:04:02 UTC
+# Last update: 2026-12-18 17:55:33 UTC
 # Country: MD
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MD&v4_format=prefix
 
@@ -542,6 +542,7 @@
 :do { add address=195.216.248.0/24 list=IP-MD } on-error={}
 :do { add address=195.226.210.0/24 list=IP-MD } on-error={}
 :do { add address=206.15.48.0/20 list=IP-MD } on-error={}
+:do { add address=206.187.128.0/18 list=IP-MD } on-error={}
 :do { add address=212.0.192.0/19 list=IP-MD } on-error={}
 :do { add address=212.6.48.0/24 list=IP-MD } on-error={}
 :do { add address=212.28.64.0/19 list=IP-MD } on-error={}

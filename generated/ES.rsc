@@ -1,4 +1,4 @@
-# Last update: 2026-12-18 12:04:02 UTC
+# Last update: 2026-12-18 17:55:33 UTC
 # Country: ES
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ES&v4_format=prefix
 
@@ -36,7 +36,6 @@
 :do { add address=2001:67c:f20::/48 list=ESv6 } on-error={}
 :do { add address=2001:67c:1148::/48 list=ESv6 } on-error={}
 :do { add address=2001:67c:11b4::/48 list=ESv6 } on-error={}
-:do { add address=2001:67c:11e0::/48 list=ESv6 } on-error={}
 :do { add address=2001:67c:137c::/48 list=ESv6 } on-error={}
 :do { add address=2001:67c:1714::/48 list=ESv6 } on-error={}
 :do { add address=2001:67c:195c::/48 list=ESv6 } on-error={}

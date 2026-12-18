@@ -1,4 +1,4 @@
-# Last update: 2026-12-18 12:04:02 UTC
+# Last update: 2026-12-18 17:55:33 UTC
 # Country: SE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SE&v4_format=prefix
 
@@ -75,6 +75,7 @@
 :do { add address=2001:678:1428::/48 list=SEv6 } on-error={}
 :do { add address=2001:678:142c::/48 list=SEv6 } on-error={}
 :do { add address=2001:678:1430::/48 list=SEv6 } on-error={}
+:do { add address=2001:678:1488::/48 list=SEv6 } on-error={}
 :do { add address=2001:67c:1c::/48 list=SEv6 } on-error={}
 :do { add address=2001:67c:3c::/48 list=SEv6 } on-error={}
 :do { add address=2001:67c:d8::/48 list=SEv6 } on-error={}

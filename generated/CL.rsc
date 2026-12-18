@@ -1,4 +1,4 @@
-# Last update: 2026-12-18 12:04:02 UTC
+# Last update: 2026-12-18 17:55:33 UTC
 # Country: CL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CL&v4_format=prefix
 
@@ -150,6 +150,7 @@
 :do { add address=2803:41c0::/32 list=CLv6 } on-error={}
 :do { add address=2803:4200::/32 list=CLv6 } on-error={}
 :do { add address=2803:42a0::/32 list=CLv6 } on-error={}
+:do { add address=2803:42b0::/32 list=CLv6 } on-error={}
 :do { add address=2803:43a0::/32 list=CLv6 } on-error={}
 :do { add address=2803:43c0::/32 list=CLv6 } on-error={}
 :do { add address=2803:43e0::/32 list=CLv6 } on-error={}

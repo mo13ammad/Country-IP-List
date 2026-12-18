@@ -1,4 +1,4 @@
-# Last update: 2026-12-18 12:04:02 UTC
+# Last update: 2026-12-18 17:55:33 UTC
 # Country: SK
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SK&v4_format=prefix
 
@@ -105,7 +105,6 @@
 :do { add address=2a07:7d40::/29 list=SKv6 } on-error={}
 :do { add address=2a07:83c0::/29 list=SKv6 } on-error={}
 :do { add address=2a07:9140::/29 list=SKv6 } on-error={}
-:do { add address=2a07:9e40::/29 list=SKv6 } on-error={}
 :do { add address=2a07:c380::/29 list=SKv6 } on-error={}
 :do { add address=2a07:db40::/29 list=SKv6 } on-error={}
 :do { add address=2a09:6c0::/29 list=SKv6 } on-error={}
@@ -420,7 +419,6 @@
 :do { add address=185.152.112.0/22 list=IP-SK } on-error={}
 :do { add address=185.152.196.0/22 list=IP-SK } on-error={}
 :do { add address=185.155.48.0/22 list=IP-SK } on-error={}
-:do { add address=185.156.128.0/22 list=IP-SK } on-error={}
 :do { add address=185.160.108.0/22 list=IP-SK } on-error={}
 :do { add address=185.161.172.0/22 list=IP-SK } on-error={}
 :do { add address=185.162.76.0/22 list=IP-SK } on-error={}
