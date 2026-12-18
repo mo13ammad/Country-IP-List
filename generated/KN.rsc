@@ -1,4 +1,4 @@
-# Last update: 2026-12-18 00:05:50 UTC
+# Last update: 2026-12-18 05:59:37 UTC
 # Country: KN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KN&v4_format=prefix
 

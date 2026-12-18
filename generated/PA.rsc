@@ -1,4 +1,4 @@
-# Last update: 2026-12-18 00:05:50 UTC
+# Last update: 2026-12-18 05:59:37 UTC
 # Country: PA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PA&v4_format=prefix
 
