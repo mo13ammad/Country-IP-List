@@ -1,4 +1,4 @@
-# Last update: 2026-12-18 17:55:33 UTC
+# Last update: 2026-12-18 21:24:09 UTC
 # Country: GE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GE&v4_format=prefix
 
