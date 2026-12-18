@@ -1,4 +1,4 @@
-# Last update: 2026-12-17 20:57:40 UTC
+# Last update: 2026-12-18 00:05:50 UTC
 # Country: AL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AL&v4_format=prefix
 
