@@ -1,4 +1,4 @@
-# Last update: 2026-12-19 00:56:40 UTC
+# Last update: 2026-12-19 05:51:14 UTC
 # Country: BB
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BB&v4_format=prefix
 
