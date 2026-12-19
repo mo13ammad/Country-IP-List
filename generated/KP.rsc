@@ -1,4 +1,4 @@
-# Last update: 2026-12-18 21:24:09 UTC
+# Last update: 2026-12-19 00:56:40 UTC
 # Country: KP
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KP&v4_format=prefix
 
