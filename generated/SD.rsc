@@ -1,4 +1,4 @@
-# Last update: 2026-12-19 19:59:13 UTC
+# Last update: 2026-12-19 22:47:01 UTC
 # Country: SD
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SD&v4_format=prefix
 
