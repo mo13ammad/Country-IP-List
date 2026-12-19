@@ -1,4 +1,4 @@
-# Last update: 2026-12-19 16:10:26 UTC
+# Last update: 2026-12-19 19:59:13 UTC
 # Country: KE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KE&v4_format=prefix
 
@@ -143,6 +143,7 @@
 :do { add address=2c0f:5ea0::/32 list=KEv6 } on-error={}
 :do { add address=2c0f:5f20::/32 list=KEv6 } on-error={}
 :do { add address=2c0f:5fc0::/32 list=KEv6 } on-error={}
+:do { add address=2c0f:6020::/32 list=KEv6 } on-error={}
 :do { add address=2c0f:6300::/32 list=KEv6 } on-error={}
 :do { add address=2c0f:64c0::/32 list=KEv6 } on-error={}
 :do { add address=2c0f:6980::/32 list=KEv6 } on-error={}
@@ -260,6 +261,7 @@
 :do { add address=102.200.8.0/22 list=IP-KE } on-error={}
 :do { add address=102.200.12.0/24 list=IP-KE } on-error={}
 :do { add address=102.200.14.0/24 list=IP-KE } on-error={}
+:do { add address=102.200.92.0/22 list=IP-KE } on-error={}
 :do { add address=102.200.108.0/22 list=IP-KE } on-error={}
 :do { add address=102.200.112.0/22 list=IP-KE } on-error={}
 :do { add address=102.200.116.0/22 list=IP-KE } on-error={}

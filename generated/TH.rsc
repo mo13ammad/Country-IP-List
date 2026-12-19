@@ -1,4 +1,4 @@
-# Last update: 2026-12-19 16:10:26 UTC
+# Last update: 2026-12-19 19:59:13 UTC
 # Country: TH
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TH&v4_format=prefix
 
@@ -242,6 +242,7 @@
 :do { add address=2602:f3f8::/40 list=THv6 } on-error={}
 :do { add address=2602:f41d::/40 list=THv6 } on-error={}
 :do { add address=2602:f42c::/40 list=THv6 } on-error={}
+:do { add address=2602:f5ab::/40 list=THv6 } on-error={}
 :do { add address=2602:f5f3::/40 list=THv6 } on-error={}
 :do { add address=2602:f63b::/40 list=THv6 } on-error={}
 :do { add address=2602:f671::/40 list=THv6 } on-error={}
@@ -271,6 +272,7 @@
 :do { add address=23.139.84.0/24 list=IP-TH } on-error={}
 :do { add address=23.140.40.0/24 list=IP-TH } on-error={}
 :do { add address=23.141.92.0/24 list=IP-TH } on-error={}
+:do { add address=23.143.140.0/24 list=IP-TH } on-error={}
 :do { add address=23.154.180.0/24 list=IP-TH } on-error={}
 :do { add address=23.155.20.0/24 list=IP-TH } on-error={}
 :do { add address=23.156.196.0/24 list=IP-TH } on-error={}
@@ -1410,6 +1412,7 @@
 :do { add address=203.209.0.0/18 list=IP-TH } on-error={}
 :do { add address=203.209.64.0/18 list=IP-TH } on-error={}
 :do { add address=203.209.191.0/24 list=IP-TH } on-error={}
+:do { add address=207.174.112.0/24 list=IP-TH } on-error={}
 :do { add address=209.15.96.0/19 list=IP-TH } on-error={}
 :do { add address=210.1.0.0/24 list=IP-TH } on-error={}
 :do { add address=210.1.1.0/24 list=IP-TH } on-error={}

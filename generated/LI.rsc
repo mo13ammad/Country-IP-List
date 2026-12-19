@@ -1,4 +1,4 @@
-# Last update: 2026-12-19 16:10:26 UTC
+# Last update: 2026-12-19 19:59:13 UTC
 # Country: LI
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=LI&v4_format=prefix
 
@@ -31,7 +31,6 @@
 :do { add address=2a10:d2c0::/32 list=LIv6 } on-error={}
 :do { add address=2a13:3480::/32 list=LIv6 } on-error={}
 :do { add address=2a13:7c40::/32 list=LIv6 } on-error={}
-:do { add address=2a13:8500::/29 list=LIv6 } on-error={}
 :do { add address=2a13:a880::/29 list=LIv6 } on-error={}
 
 /ip firewall address-list remove [/ip firewall address-list find list=IP-LI]
@@ -52,7 +51,6 @@
 :do { add address=88.82.96.0/19 list=IP-LI } on-error={}
 :do { add address=89.248.144.0/20 list=IP-LI } on-error={}
 :do { add address=91.207.130.0/23 list=IP-LI } on-error={}
-:do { add address=91.217.207.0/24 list=IP-LI } on-error={}
 :do { add address=91.232.229.0/24 list=IP-LI } on-error={}
 :do { add address=130.43.168.0/24 list=IP-LI } on-error={}
 :do { add address=149.255.176.0/21 list=IP-LI } on-error={}

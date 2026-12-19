@@ -1,4 +1,4 @@
-# Last update: 2026-12-19 16:10:26 UTC
+# Last update: 2026-12-19 19:59:13 UTC
 # Country: HU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=HU&v4_format=prefix
 
@@ -480,6 +480,7 @@
 :do { add address=89.186.116.0/23 list=IP-HU } on-error={}
 :do { add address=89.186.118.0/23 list=IP-HU } on-error={}
 :do { add address=89.186.120.0/21 list=IP-HU } on-error={}
+:do { add address=89.213.136.0/23 list=IP-HU } on-error={}
 :do { add address=89.223.128.0/17 list=IP-HU } on-error={}
 :do { add address=89.251.32.0/20 list=IP-HU } on-error={}
 :do { add address=91.82.0.0/21 list=IP-HU } on-error={}

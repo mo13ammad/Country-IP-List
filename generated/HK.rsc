@@ -1,4 +1,4 @@
-# Last update: 2026-12-19 16:10:26 UTC
+# Last update: 2026-12-19 19:59:13 UTC
 # Country: HK
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=HK&v4_format=prefix
 
@@ -762,6 +762,7 @@
 :do { add address=2407:e301::/32 list=HKv6 } on-error={}
 :do { add address=2407:ea00::/32 list=HKv6 } on-error={}
 :do { add address=2407:fa00::/32 list=HKv6 } on-error={}
+:do { add address=2602:f24e::/40 list=HKv6 } on-error={}
 :do { add address=2602:f5f1::/40 list=HKv6 } on-error={}
 :do { add address=2a01:9c0::/29 list=HKv6 } on-error={}
 :do { add address=2a01:4240::/29 list=HKv6 } on-error={}
@@ -1000,6 +1001,7 @@
 :do { add address=14.198.240.0/20 list=IP-HK } on-error={}
 :do { add address=14.199.0.0/16 list=IP-HK } on-error={}
 :do { add address=23.141.68.0/24 list=IP-HK } on-error={}
+:do { add address=23.168.116.0/24 list=IP-HK } on-error={}
 :do { add address=23.226.0.0/20 list=IP-HK } on-error={}
 :do { add address=27.0.92.0/22 list=IP-HK } on-error={}
 :do { add address=27.0.156.0/22 list=IP-HK } on-error={}
