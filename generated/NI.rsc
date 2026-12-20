@@ -1,4 +1,4 @@
-# Last update: 2026-12-20 01:30:35 UTC
+# Last update: 2026-12-20 13:53:14 UTC
 # Country: NI
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=NI&v4_format=prefix
 

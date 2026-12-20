@@ -1,4 +1,4 @@
-# Last update: 2026-12-20 07:16:57 UTC
+# Last update: 2026-12-20 13:53:14 UTC
 # Country: VC
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=VC&v4_format=prefix
 
