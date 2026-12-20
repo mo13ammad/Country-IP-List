@@ -1,4 +1,4 @@
-# Last update: 2026-12-20 13:53:14 UTC
+# Last update: 2026-12-20 18:00:54 UTC
 # Country: KH
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KH&v4_format=prefix
 
@@ -98,7 +98,8 @@
 
 /ip firewall address-list remove [/ip firewall address-list find list=IP-KH]
 /ip firewall address-list
-:do { add address=5.28.32.0/21 list=IP-KH } on-error={}
+:do { add address=5.28.32.0/22 list=IP-KH } on-error={}
+:do { add address=5.28.38.0/23 list=IP-KH } on-error={}
 :do { add address=27.0.88.0/22 list=IP-KH } on-error={}
 :do { add address=27.96.84.0/22 list=IP-KH } on-error={}
 :do { add address=27.109.112.0/22 list=IP-KH } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2026-12-20 13:53:14 UTC
+# Last update: 2026-12-20 18:00:54 UTC
 # Country: MM
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MM&v4_format=prefix
 
@@ -140,6 +140,7 @@
 
 /ip firewall address-list remove [/ip firewall address-list find list=IP-MM]
 /ip firewall address-list
+:do { add address=5.28.36.0/23 list=IP-MM } on-error={}
 :do { add address=27.109.116.0/22 list=IP-MM } on-error={}
 :do { add address=37.111.0.0/17 list=IP-MM } on-error={}
 :do { add address=42.156.32.0/22 list=IP-MM } on-error={}

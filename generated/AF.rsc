@@ -1,9 +1,10 @@
-# Last update: 2026-12-20 13:53:14 UTC
+# Last update: 2026-12-20 18:00:54 UTC
 # Country: AF
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AF&v4_format=prefix
 
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=AFv6]
 /ipv6 firewall address-list
+:do { add address=2001:df0:c20::/48 list=AFv6 } on-error={}
 :do { add address=2001:df0:d500::/48 list=AFv6 } on-error={}
 :do { add address=2001:df2:6380::/48 list=AFv6 } on-error={}
 :do { add address=2001:df2:7440::/48 list=AFv6 } on-error={}
@@ -147,6 +148,7 @@
 :do { add address=121.100.48.0/21 list=IP-AF } on-error={}
 :do { add address=125.213.192.0/19 list=IP-AF } on-error={}
 :do { add address=137.59.120.0/22 list=IP-AF } on-error={}
+:do { add address=141.229.220.0/23 list=IP-AF } on-error={}
 :do { add address=149.54.0.0/17 list=IP-AF } on-error={}
 :do { add address=152.36.192.0/19 list=IP-AF } on-error={}
 :do { add address=157.10.229.0/24 list=IP-AF } on-error={}
