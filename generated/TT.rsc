@@ -1,4 +1,4 @@
-# Last update: 2026-12-20 01:30:35 UTC
+# Last update: 2026-12-20 07:16:57 UTC
 # Country: TT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TT&v4_format=prefix
 
