@@ -1,4 +1,4 @@
-# Last update: 2026-12-21 06:35:00 UTC
+# Last update: 2026-12-21 16:24:24 UTC
 # Country: AI
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AI&v4_format=prefix
 

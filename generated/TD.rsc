@@ -1,4 +1,4 @@
-# Last update: 2026-12-21 06:35:00 UTC
+# Last update: 2026-12-21 16:24:24 UTC
 # Country: TD
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TD&v4_format=prefix
 
