@@ -1,4 +1,4 @@
-# Last update: 2026-12-21 16:24:24 UTC
+# Last update: 2026-12-21 23:20:34 UTC
 # Country: SG
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SG&v4_format=prefix
 
@@ -1543,6 +1543,7 @@
 :do { add address=140.184.32.0/19 list=IP-SG } on-error={}
 :do { add address=141.229.80.0/23 list=IP-SG } on-error={}
 :do { add address=141.229.122.0/23 list=IP-SG } on-error={}
+:do { add address=141.229.222.0/23 list=IP-SG } on-error={}
 :do { add address=142.70.0.0/16 list=IP-SG } on-error={}
 :do { add address=142.79.192.0/19 list=IP-SG } on-error={}
 :do { add address=142.91.96.0/21 list=IP-SG } on-error={}

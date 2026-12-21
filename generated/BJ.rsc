@@ -1,4 +1,4 @@
-# Last update: 2026-12-21 16:24:24 UTC
+# Last update: 2026-12-21 23:20:34 UTC
 # Country: BJ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BJ&v4_format=prefix
 
