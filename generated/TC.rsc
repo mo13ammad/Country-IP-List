@@ -1,4 +1,4 @@
-# Last update: 2026-12-20 21:59:14 UTC
+# Last update: 2026-12-21 00:54:47 UTC
 # Country: TC
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TC&v4_format=prefix
 
