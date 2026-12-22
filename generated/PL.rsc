@@ -1,4 +1,4 @@
-# Last update: 2026-12-22 12:15:20 UTC
+# Last update: 2026-12-22 19:43:06 UTC
 # Country: PL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PL&v4_format=prefix
 
@@ -1452,6 +1452,7 @@
 :do { add address=80.92.224.0/20 list=IP-PL } on-error={}
 :do { add address=80.94.16.0/20 list=IP-PL } on-error={}
 :do { add address=80.209.248.0/22 list=IP-PL } on-error={}
+:do { add address=80.224.171.0/24 list=IP-PL } on-error={}
 :do { add address=80.238.64.0/19 list=IP-PL } on-error={}
 :do { add address=80.238.96.0/19 list=IP-PL } on-error={}
 :do { add address=80.241.128.0/21 list=IP-PL } on-error={}
@@ -2936,6 +2937,7 @@
 :do { add address=159.205.0.0/16 list=IP-PL } on-error={}
 :do { add address=159.253.240.0/21 list=IP-PL } on-error={}
 :do { add address=159.255.176.0/20 list=IP-PL } on-error={}
+:do { add address=160.5.240.0/21 list=IP-PL } on-error={}
 :do { add address=162.27.160.0/23 list=IP-PL } on-error={}
 :do { add address=162.27.162.0/24 list=IP-PL } on-error={}
 :do { add address=164.37.192.0/18 list=IP-PL } on-error={}

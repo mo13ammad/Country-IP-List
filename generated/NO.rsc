@@ -1,4 +1,4 @@
-# Last update: 2026-12-22 12:15:20 UTC
+# Last update: 2026-12-22 19:43:06 UTC
 # Country: NO
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=NO&v4_format=prefix
 
@@ -540,6 +540,7 @@
 :do { add address=45.140.0.0/22 list=IP-NO } on-error={}
 :do { add address=45.141.218.0/24 list=IP-NO } on-error={}
 :do { add address=45.144.76.0/22 list=IP-NO } on-error={}
+:do { add address=45.146.72.0/24 list=IP-NO } on-error={}
 :do { add address=45.152.48.0/22 list=IP-NO } on-error={}
 :do { add address=45.153.104.0/22 list=IP-NO } on-error={}
 :do { add address=45.154.52.0/22 list=IP-NO } on-error={}

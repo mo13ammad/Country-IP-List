@@ -1,4 +1,4 @@
-# Last update: 2026-12-22 12:15:20 UTC
+# Last update: 2026-12-22 19:43:06 UTC
 # Country: KR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KR&v4_format=prefix
 
@@ -186,6 +186,7 @@
 :do { add address=2407:d100::/32 list=KRv6 } on-error={}
 :do { add address=2602:f5d1::/40 list=KRv6 } on-error={}
 :do { add address=2602:f71f::/36 list=KRv6 } on-error={}
+:do { add address=2607:eb40::/32 list=KRv6 } on-error={}
 :do { add address=2a0f:3ec0::/29 list=KRv6 } on-error={}
 
 /ip firewall address-list remove [/ip firewall address-list find list=IP-KR]
@@ -240,6 +241,7 @@
 :do { add address=14.192.80.0/20 list=IP-KR } on-error={}
 :do { add address=14.206.0.0/16 list=IP-KR } on-error={}
 :do { add address=23.133.68.0/24 list=IP-KR } on-error={}
+:do { add address=23.140.36.0/24 list=IP-KR } on-error={}
 :do { add address=23.142.12.0/24 list=IP-KR } on-error={}
 :do { add address=27.0.236.0/22 list=IP-KR } on-error={}
 :do { add address=27.1.0.0/16 list=IP-KR } on-error={}
@@ -1419,6 +1421,7 @@
 :do { add address=168.188.0.0/16 list=IP-KR } on-error={}
 :do { add address=168.219.0.0/16 list=IP-KR } on-error={}
 :do { add address=168.248.0.0/15 list=IP-KR } on-error={}
+:do { add address=169.128.224.0/22 list=IP-KR } on-error={}
 :do { add address=169.140.0.0/16 list=IP-KR } on-error={}
 :do { add address=169.208.0.0/12 list=IP-KR } on-error={}
 :do { add address=175.28.32.0/20 list=IP-KR } on-error={}

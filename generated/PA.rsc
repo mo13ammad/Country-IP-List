@@ -1,4 +1,4 @@
-# Last update: 2026-12-22 12:15:20 UTC
+# Last update: 2026-12-22 19:43:06 UTC
 # Country: PA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PA&v4_format=prefix
 
@@ -141,6 +141,7 @@
 :do { add address=153.53.0.0/16 list=IP-PA } on-error={}
 :do { add address=153.54.0.0/16 list=IP-PA } on-error={}
 :do { add address=160.20.246.0/24 list=IP-PA } on-error={}
+:do { add address=163.154.0.0/16 list=IP-PA } on-error={}
 :do { add address=164.163.8.0/22 list=IP-PA } on-error={}
 :do { add address=164.163.244.0/22 list=IP-PA } on-error={}
 :do { add address=167.150.153.0/24 list=IP-PA } on-error={}

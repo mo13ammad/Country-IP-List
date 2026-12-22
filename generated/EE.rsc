@@ -1,4 +1,4 @@
-# Last update: 2026-12-22 12:15:20 UTC
+# Last update: 2026-12-22 19:43:06 UTC
 # Country: EE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=EE&v4_format=prefix
 
@@ -168,6 +168,7 @@
 :do { add address=2a13:e5c0::/32 list=EEv6 } on-error={}
 :do { add address=2a13:ef40::/29 list=EEv6 } on-error={}
 :do { add address=2a13:f0c0::/29 list=EEv6 } on-error={}
+:do { add address=2a13:f580::/29 list=EEv6 } on-error={}
 :do { add address=2a14:280::/29 list=EEv6 } on-error={}
 :do { add address=2a14:1180::/29 list=EEv6 } on-error={}
 :do { add address=2a14:1580::/29 list=EEv6 } on-error={}
@@ -336,6 +337,7 @@
 :do { add address=91.200.164.0/22 list=IP-EE } on-error={}
 :do { add address=91.203.29.0/24 list=IP-EE } on-error={}
 :do { add address=91.205.96.0/22 list=IP-EE } on-error={}
+:do { add address=91.207.60.0/23 list=IP-EE } on-error={}
 :do { add address=91.208.15.0/24 list=IP-EE } on-error={}
 :do { add address=91.208.26.0/24 list=IP-EE } on-error={}
 :do { add address=91.209.21.0/24 list=IP-EE } on-error={}
@@ -345,7 +347,9 @@
 :do { add address=91.213.126.0/24 list=IP-EE } on-error={}
 :do { add address=91.216.3.0/24 list=IP-EE } on-error={}
 :do { add address=91.216.86.0/24 list=IP-EE } on-error={}
+:do { add address=91.216.155.0/24 list=IP-EE } on-error={}
 :do { add address=91.217.50.0/24 list=IP-EE } on-error={}
+:do { add address=91.217.90.0/23 list=IP-EE } on-error={}
 :do { add address=91.217.240.0/24 list=IP-EE } on-error={}
 :do { add address=91.223.243.0/24 list=IP-EE } on-error={}
 :do { add address=91.224.188.0/23 list=IP-EE } on-error={}
@@ -422,6 +426,7 @@
 :do { add address=171.22.244.0/22 list=IP-EE } on-error={}
 :do { add address=176.46.0.0/17 list=IP-EE } on-error={}
 :do { add address=176.56.128.0/21 list=IP-EE } on-error={}
+:do { add address=176.103.48.0/20 list=IP-EE } on-error={}
 :do { add address=176.105.233.0/24 list=IP-EE } on-error={}
 :do { add address=176.112.144.0/20 list=IP-EE } on-error={}
 :do { add address=176.118.4.0/22 list=IP-EE } on-error={}
@@ -584,6 +589,7 @@
 :do { add address=193.164.128.0/24 list=IP-EE } on-error={}
 :do { add address=193.200.16.0/23 list=IP-EE } on-error={}
 :do { add address=193.202.40.0/22 list=IP-EE } on-error={}
+:do { add address=193.203.48.0/22 list=IP-EE } on-error={}
 :do { add address=193.203.196.0/23 list=IP-EE } on-error={}
 :do { add address=193.221.204.0/22 list=IP-EE } on-error={}
 :do { add address=193.246.161.0/24 list=IP-EE } on-error={}

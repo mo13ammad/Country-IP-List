@@ -1,4 +1,4 @@
-# Last update: 2026-12-22 12:15:20 UTC
+# Last update: 2026-12-22 19:43:06 UTC
 # Country: ES
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ES&v4_format=prefix
 
@@ -922,7 +922,8 @@
 :do { add address=2.152.160.0/20 list=IP-ES } on-error={}
 :do { add address=2.152.182.0/23 list=IP-ES } on-error={}
 :do { add address=2.152.188.0/22 list=IP-ES } on-error={}
-:do { add address=2.152.192.0/21 list=IP-ES } on-error={}
+:do { add address=2.152.192.0/22 list=IP-ES } on-error={}
+:do { add address=2.152.196.0/22 list=IP-ES } on-error={}
 :do { add address=2.152.204.0/22 list=IP-ES } on-error={}
 :do { add address=2.152.208.0/24 list=IP-ES } on-error={}
 :do { add address=2.152.210.0/23 list=IP-ES } on-error={}
@@ -1533,11 +1534,9 @@
 :do { add address=80.224.148.0/23 list=IP-ES } on-error={}
 :do { add address=80.224.151.0/24 list=IP-ES } on-error={}
 :do { add address=80.224.152.0/22 list=IP-ES } on-error={}
-:do { add address=80.224.158.0/23 list=IP-ES } on-error={}
 :do { add address=80.224.160.0/21 list=IP-ES } on-error={}
 :do { add address=80.224.168.0/23 list=IP-ES } on-error={}
 :do { add address=80.224.170.0/24 list=IP-ES } on-error={}
-:do { add address=80.224.171.0/24 list=IP-ES } on-error={}
 :do { add address=80.224.172.0/22 list=IP-ES } on-error={}
 :do { add address=80.224.176.0/23 list=IP-ES } on-error={}
 :do { add address=80.224.184.0/22 list=IP-ES } on-error={}
