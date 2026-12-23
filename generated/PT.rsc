@@ -1,4 +1,4 @@
-# Last update: 2026-12-23 12:48:55 UTC
+# Last update: 2026-12-23 19:22:56 UTC
 # Country: PT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PT&v4_format=prefix
 
@@ -247,6 +247,7 @@
 :do { add address=130.185.80.0/21 list=IP-PT } on-error={}
 :do { add address=139.83.0.0/16 list=IP-PT } on-error={}
 :do { add address=144.64.0.0/16 list=IP-PT } on-error={}
+:do { add address=145.11.152.0/22 list=IP-PT } on-error={}
 :do { add address=146.19.95.0/24 list=IP-PT } on-error={}
 :do { add address=146.19.249.0/24 list=IP-PT } on-error={}
 :do { add address=146.193.0.0/16 list=IP-PT } on-error={}

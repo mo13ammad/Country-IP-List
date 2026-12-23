@@ -1,4 +1,4 @@
-# Last update: 2026-12-23 12:48:55 UTC
+# Last update: 2026-12-23 19:22:56 UTC
 # Country: AE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AE&v4_format=prefix
 
@@ -1237,6 +1237,7 @@
 :do { add address=103.145.20.0/23 list=IP-AE } on-error={}
 :do { add address=103.152.182.0/23 list=IP-AE } on-error={}
 :do { add address=103.164.96.0/24 list=IP-AE } on-error={}
+:do { add address=103.168.154.0/23 list=IP-AE } on-error={}
 :do { add address=103.224.22.0/23 list=IP-AE } on-error={}
 :do { add address=103.245.228.0/22 list=IP-AE } on-error={}
 :do { add address=103.249.132.0/22 list=IP-AE } on-error={}
@@ -1359,6 +1360,7 @@
 :do { add address=164.37.44.0/23 list=IP-AE } on-error={}
 :do { add address=167.17.32.0/19 list=IP-AE } on-error={}
 :do { add address=167.17.176.0/20 list=IP-AE } on-error={}
+:do { add address=167.67.0.0/16 list=IP-AE } on-error={}
 :do { add address=167.150.18.0/23 list=IP-AE } on-error={}
 :do { add address=167.160.20.0/24 list=IP-AE } on-error={}
 :do { add address=168.222.180.0/22 list=IP-AE } on-error={}

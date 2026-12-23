@@ -1,4 +1,4 @@
-# Last update: 2026-12-23 12:48:55 UTC
+# Last update: 2026-12-23 19:22:56 UTC
 # Country: HR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=HR&v4_format=prefix
 
@@ -22,7 +22,6 @@
 :do { add address=2a00:dd8::/32 list=HRv6 } on-error={}
 :do { add address=2a00:1bb8::/32 list=HRv6 } on-error={}
 :do { add address=2a00:7880::/32 list=HRv6 } on-error={}
-:do { add address=2a00:f5a0::/29 list=HRv6 } on-error={}
 :do { add address=2a01:7c40::/32 list=HRv6 } on-error={}
 :do { add address=2a01:a760::/32 list=HRv6 } on-error={}
 :do { add address=2a01:fa00::/29 list=HRv6 } on-error={}

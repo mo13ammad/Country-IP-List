@@ -1,4 +1,4 @@
-# Last update: 2026-12-23 12:48:55 UTC
+# Last update: 2026-12-23 19:22:56 UTC
 # Country: JE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=JE&v4_format=prefix
 
@@ -23,6 +23,7 @@
 :do { add address=31.186.112.0/21 list=IP-JE } on-error={}
 :do { add address=37.156.38.0/23 list=IP-JE } on-error={}
 :do { add address=46.254.248.0/21 list=IP-JE } on-error={}
+:do { add address=80.224.176.0/24 list=IP-JE } on-error={}
 :do { add address=81.20.176.0/20 list=IP-JE } on-error={}
 :do { add address=82.112.128.0/19 list=IP-JE } on-error={}
 :do { add address=83.137.248.0/21 list=IP-JE } on-error={}

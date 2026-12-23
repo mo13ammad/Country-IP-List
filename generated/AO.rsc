@@ -1,4 +1,4 @@
-# Last update: 2026-12-23 12:48:55 UTC
+# Last update: 2026-12-23 19:22:56 UTC
 # Country: AO
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AO&v4_format=prefix
 
@@ -22,6 +22,7 @@
 :do { add address=2c0f:16a0::/32 list=AOv6 } on-error={}
 :do { add address=2c0f:1a00::/32 list=AOv6 } on-error={}
 :do { add address=2c0f:1c80::/32 list=AOv6 } on-error={}
+:do { add address=2c0f:20a0::/32 list=AOv6 } on-error={}
 :do { add address=2c0f:2700::/32 list=AOv6 } on-error={}
 :do { add address=2c0f:2b80::/32 list=AOv6 } on-error={}
 :do { add address=2c0f:2bc0::/32 list=AOv6 } on-error={}

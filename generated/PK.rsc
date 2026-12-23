@@ -1,4 +1,4 @@
-# Last update: 2026-12-23 12:48:55 UTC
+# Last update: 2026-12-23 19:22:56 UTC
 # Country: PK
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PK&v4_format=prefix
 
@@ -10,6 +10,7 @@
 :do { add address=2001:df0:279::/48 list=PKv6 } on-error={}
 :do { add address=2001:df0:2cb::/48 list=PKv6 } on-error={}
 :do { add address=2001:df0:a20::/48 list=PKv6 } on-error={}
+:do { add address=2001:df0:ca0::/48 list=PKv6 } on-error={}
 :do { add address=2001:df0:16c0::/48 list=PKv6 } on-error={}
 :do { add address=2001:df0:2c80::/48 list=PKv6 } on-error={}
 :do { add address=2001:df0:2d40::/48 list=PKv6 } on-error={}
@@ -951,6 +952,7 @@
 :do { add address=141.229.152.0/23 list=IP-PK } on-error={}
 :do { add address=141.229.154.0/23 list=IP-PK } on-error={}
 :do { add address=141.229.196.0/23 list=IP-PK } on-error={}
+:do { add address=141.229.226.0/23 list=IP-PK } on-error={}
 :do { add address=144.48.0.0/22 list=IP-PK } on-error={}
 :do { add address=144.48.120.0/22 list=IP-PK } on-error={}
 :do { add address=144.48.128.0/21 list=IP-PK } on-error={}

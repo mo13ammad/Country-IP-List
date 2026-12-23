@@ -1,4 +1,4 @@
-# Last update: 2026-12-23 12:48:55 UTC
+# Last update: 2026-12-23 19:22:56 UTC
 # Country: UA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=UA&v4_format=prefix
 
@@ -625,6 +625,7 @@
 :do { add address=2a14:7280::/29 list=UAv6 } on-error={}
 :do { add address=2a14:7e00::/29 list=UAv6 } on-error={}
 :do { add address=2a14:9780::/29 list=UAv6 } on-error={}
+:do { add address=2a14:9e00::/29 list=UAv6 } on-error={}
 :do { add address=2a14:aa00::/32 list=UAv6 } on-error={}
 :do { add address=2a14:b080::/29 list=UAv6 } on-error={}
 :do { add address=2a14:fe00::/29 list=UAv6 } on-error={}
@@ -1188,7 +1189,6 @@
 :do { add address=91.200.72.0/24 list=IP-UA } on-error={}
 :do { add address=91.200.73.0/24 list=IP-UA } on-error={}
 :do { add address=91.200.74.0/24 list=IP-UA } on-error={}
-:do { add address=91.200.75.0/24 list=IP-UA } on-error={}
 :do { add address=91.200.80.0/22 list=IP-UA } on-error={}
 :do { add address=91.200.112.0/22 list=IP-UA } on-error={}
 :do { add address=91.200.124.0/22 list=IP-UA } on-error={}
@@ -1791,7 +1791,10 @@
 :do { add address=95.132.144.0/20 list=IP-UA } on-error={}
 :do { add address=95.132.160.0/19 list=IP-UA } on-error={}
 :do { add address=95.132.192.0/18 list=IP-UA } on-error={}
-:do { add address=95.133.0.0/18 list=IP-UA } on-error={}
+:do { add address=95.133.0.0/19 list=IP-UA } on-error={}
+:do { add address=95.133.36.0/22 list=IP-UA } on-error={}
+:do { add address=95.133.40.0/21 list=IP-UA } on-error={}
+:do { add address=95.133.48.0/20 list=IP-UA } on-error={}
 :do { add address=95.133.64.0/19 list=IP-UA } on-error={}
 :do { add address=95.133.144.0/22 list=IP-UA } on-error={}
 :do { add address=95.133.174.0/23 list=IP-UA } on-error={}
@@ -1903,7 +1906,6 @@
 :do { add address=176.98.0.0/19 list=IP-UA } on-error={}
 :do { add address=176.98.64.0/19 list=IP-UA } on-error={}
 :do { add address=176.100.0.0/19 list=IP-UA } on-error={}
-:do { add address=176.100.56.0/21 list=IP-UA } on-error={}
 :do { add address=176.101.192.0/19 list=IP-UA } on-error={}
 :do { add address=176.102.32.0/19 list=IP-UA } on-error={}
 :do { add address=176.102.192.0/19 list=IP-UA } on-error={}
