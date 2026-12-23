@@ -1,4 +1,4 @@
-# Last update: 2026-12-22 19:43:06 UTC
+# Last update: 2026-12-23 00:00:07 UTC
 # Country: VG
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=VG&v4_format=prefix
 
