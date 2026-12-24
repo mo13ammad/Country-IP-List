@@ -1,4 +1,4 @@
-# Last update: 2026-12-24 17:59:50 UTC
+# Last update: 2026-12-24 22:32:24 UTC
 # Country: BM
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BM&v4_format=prefix
 
