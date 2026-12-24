@@ -1,4 +1,4 @@
-# Last update: 2026-12-24 03:56:28 UTC
+# Last update: 2026-12-24 11:03:36 UTC
 # Country: TM
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TM&v4_format=prefix
 
