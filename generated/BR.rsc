@@ -1,4 +1,4 @@
-# Last update: 2026-12-24 11:03:36 UTC
+# Last update: 2026-12-24 17:59:50 UTC
 # Country: BR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BR&v4_format=prefix
 
@@ -812,6 +812,7 @@
 :do { add address=2804:458::/32 list=BRv6 } on-error={}
 :do { add address=2804:45c::/32 list=BRv6 } on-error={}
 :do { add address=2804:464::/32 list=BRv6 } on-error={}
+:do { add address=2804:46c::/32 list=BRv6 } on-error={}
 :do { add address=2804:470::/32 list=BRv6 } on-error={}
 :do { add address=2804:474::/32 list=BRv6 } on-error={}
 :do { add address=2804:478::/32 list=BRv6 } on-error={}
@@ -3074,6 +3075,7 @@
 :do { add address=2804:305c::/32 list=BRv6 } on-error={}
 :do { add address=2804:3060::/32 list=BRv6 } on-error={}
 :do { add address=2804:3064::/32 list=BRv6 } on-error={}
+:do { add address=2804:3068::/32 list=BRv6 } on-error={}
 :do { add address=2804:3074::/32 list=BRv6 } on-error={}
 :do { add address=2804:3078::/32 list=BRv6 } on-error={}
 :do { add address=2804:307c::/32 list=BRv6 } on-error={}
@@ -14114,6 +14116,7 @@
 :do { add address=168.232.20.0/22 list=IP-BR } on-error={}
 :do { add address=168.232.24.0/22 list=IP-BR } on-error={}
 :do { add address=168.232.40.0/22 list=IP-BR } on-error={}
+:do { add address=168.232.44.0/22 list=IP-BR } on-error={}
 :do { add address=168.232.52.0/22 list=IP-BR } on-error={}
 :do { add address=168.232.56.0/22 list=IP-BR } on-error={}
 :do { add address=168.232.60.0/22 list=IP-BR } on-error={}
@@ -15487,6 +15490,7 @@
 :do { add address=177.39.184.0/21 list=IP-BR } on-error={}
 :do { add address=177.39.192.0/22 list=IP-BR } on-error={}
 :do { add address=177.39.196.0/22 list=IP-BR } on-error={}
+:do { add address=177.39.200.0/22 list=IP-BR } on-error={}
 :do { add address=177.39.204.0/22 list=IP-BR } on-error={}
 :do { add address=177.39.208.0/21 list=IP-BR } on-error={}
 :do { add address=177.39.216.0/21 list=IP-BR } on-error={}
@@ -21437,6 +21441,7 @@
 :do { add address=200.194.182.0/23 list=IP-BR } on-error={}
 :do { add address=200.194.188.0/22 list=IP-BR } on-error={}
 :do { add address=200.194.192.0/19 list=IP-BR } on-error={}
+:do { add address=200.194.228.0/22 list=IP-BR } on-error={}
 :do { add address=200.194.232.0/21 list=IP-BR } on-error={}
 :do { add address=200.194.248.0/21 list=IP-BR } on-error={}
 :do { add address=200.195.0.0/17 list=IP-BR } on-error={}

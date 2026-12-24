@@ -1,4 +1,4 @@
-# Last update: 2026-12-24 11:03:36 UTC
+# Last update: 2026-12-24 17:59:50 UTC
 # Country: KW
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KW&v4_format=prefix
 
@@ -89,7 +89,6 @@
 :do { add address=94.29.128.0/17 list=IP-KW } on-error={}
 :do { add address=94.128.0.0/15 list=IP-KW } on-error={}
 :do { add address=94.187.160.0/19 list=IP-KW } on-error={}
-:do { add address=94.187.208.0/20 list=IP-KW } on-error={}
 :do { add address=94.187.224.0/19 list=IP-KW } on-error={}
 :do { add address=95.66.0.0/17 list=IP-KW } on-error={}
 :do { add address=109.71.188.0/23 list=IP-KW } on-error={}

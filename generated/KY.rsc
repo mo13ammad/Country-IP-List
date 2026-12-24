@@ -1,4 +1,4 @@
-# Last update: 2026-12-24 11:03:36 UTC
+# Last update: 2026-12-24 17:59:50 UTC
 # Country: KY
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KY&v4_format=prefix
 
@@ -44,6 +44,7 @@
 :do { add address=208.82.216.0/22 list=IP-KY } on-error={}
 :do { add address=208.157.144.0/21 list=IP-KY } on-error={}
 :do { add address=208.168.224.0/19 list=IP-KY } on-error={}
+:do { add address=208.169.64.0/19 list=IP-KY } on-error={}
 :do { add address=209.27.52.0/22 list=IP-KY } on-error={}
 :do { add address=209.27.60.0/22 list=IP-KY } on-error={}
 :do { add address=216.25.44.0/22 list=IP-KY } on-error={}

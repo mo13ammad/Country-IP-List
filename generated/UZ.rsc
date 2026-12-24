@@ -1,4 +1,4 @@
-# Last update: 2026-12-24 11:03:36 UTC
+# Last update: 2026-12-24 17:59:50 UTC
 # Country: UZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=UZ&v4_format=prefix
 
@@ -53,6 +53,7 @@
 :do { add address=2a13:f100::/29 list=UZv6 } on-error={}
 :do { add address=2a14:4a00::/29 list=UZv6 } on-error={}
 :do { add address=2a14:8a80::/29 list=UZv6 } on-error={}
+:do { add address=2a14:b780::/29 list=UZv6 } on-error={}
 
 /ip firewall address-list remove [/ip firewall address-list find list=IP-UZ]
 /ip firewall address-list

@@ -1,4 +1,4 @@
-# Last update: 2026-12-24 03:56:28 UTC
+# Last update: 2026-12-24 17:59:50 UTC
 # Country: MG
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MG&v4_format=prefix
 
