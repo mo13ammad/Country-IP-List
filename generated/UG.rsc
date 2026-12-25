@@ -1,4 +1,4 @@
-# Last update: 2026-12-25 09:38:57 UTC
+# Last update: 2026-12-25 16:55:42 UTC
 # Country: UG
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=UG&v4_format=prefix
 
@@ -18,6 +18,7 @@
 :do { add address=2001:43ff:2800::/48 list=UGv6 } on-error={}
 :do { add address=2c0f:3a0::/32 list=UGv6 } on-error={}
 :do { add address=2c0f:1dc0::/32 list=UGv6 } on-error={}
+:do { add address=2c0f:2120::/32 list=UGv6 } on-error={}
 :do { add address=2c0f:3d00::/32 list=UGv6 } on-error={}
 :do { add address=2c0f:4540::/32 list=UGv6 } on-error={}
 :do { add address=2c0f:4b00::/32 list=UGv6 } on-error={}
@@ -69,6 +70,7 @@
 :do { add address=102.134.140.0/22 list=IP-UG } on-error={}
 :do { add address=102.134.144.0/21 list=IP-UG } on-error={}
 :do { add address=102.164.120.0/24 list=IP-UG } on-error={}
+:do { add address=102.200.80.0/22 list=IP-UG } on-error={}
 :do { add address=102.200.127.0/24 list=IP-UG } on-error={}
 :do { add address=102.201.60.0/22 list=IP-UG } on-error={}
 :do { add address=102.201.172.0/22 list=IP-UG } on-error={}

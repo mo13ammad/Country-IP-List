@@ -1,4 +1,4 @@
-# Last update: 2026-12-25 09:38:57 UTC
+# Last update: 2026-12-25 16:55:42 UTC
 # Country: PH
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PH&v4_format=prefix
 
@@ -325,6 +325,7 @@
 :do { add address=2402:8760::/32 list=PHv6 } on-error={}
 :do { add address=2402:87e0::/32 list=PHv6 } on-error={}
 :do { add address=2402:88a0::/32 list=PHv6 } on-error={}
+:do { add address=2402:8ae0::/32 list=PHv6 } on-error={}
 :do { add address=2402:ba00::/32 list=PHv6 } on-error={}
 :do { add address=2402:fe00::/32 list=PHv6 } on-error={}
 :do { add address=2403:240::/32 list=PHv6 } on-error={}
@@ -916,6 +917,7 @@
 :do { add address=125.212.0.0/17 list=IP-PH } on-error={}
 :do { add address=125.253.128.0/22 list=IP-PH } on-error={}
 :do { add address=126.52.128.0/19 list=IP-PH } on-error={}
+:do { add address=126.52.224.0/19 list=IP-PH } on-error={}
 :do { add address=126.209.0.0/19 list=IP-PH } on-error={}
 :do { add address=126.209.32.0/20 list=IP-PH } on-error={}
 :do { add address=126.209.48.0/21 list=IP-PH } on-error={}
@@ -1135,6 +1137,7 @@
 :do { add address=192.227.2.0/23 list=IP-PH } on-error={}
 :do { add address=192.227.4.0/22 list=IP-PH } on-error={}
 :do { add address=192.227.8.0/21 list=IP-PH } on-error={}
+:do { add address=192.231.137.0/24 list=IP-PH } on-error={}
 :do { add address=198.15.18.0/24 list=IP-PH } on-error={}
 :do { add address=198.200.1.0/24 list=IP-PH } on-error={}
 :do { add address=198.200.2.0/23 list=IP-PH } on-error={}

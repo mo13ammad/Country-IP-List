@@ -1,4 +1,4 @@
-# Last update: 2026-12-25 09:38:57 UTC
+# Last update: 2026-12-25 16:55:42 UTC
 # Country: PE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PE&v4_format=prefix
 
@@ -54,6 +54,7 @@
 :do { add address=2803:1cd0::/32 list=PEv6 } on-error={}
 :do { add address=2803:1d30::/32 list=PEv6 } on-error={}
 :do { add address=2803:1ed0::/32 list=PEv6 } on-error={}
+:do { add address=2803:22b0::/32 list=PEv6 } on-error={}
 :do { add address=2803:2390::/32 list=PEv6 } on-error={}
 :do { add address=2803:2480::/32 list=PEv6 } on-error={}
 :do { add address=2803:24a0::/32 list=PEv6 } on-error={}
@@ -110,6 +111,7 @@
 :do { add address=2803:5f90::/32 list=PEv6 } on-error={}
 :do { add address=2803:6030::/32 list=PEv6 } on-error={}
 :do { add address=2803:61d0::/32 list=PEv6 } on-error={}
+:do { add address=2803:62b0::/32 list=PEv6 } on-error={}
 :do { add address=2803:63e0::/32 list=PEv6 } on-error={}
 :do { add address=2803:64e0::/32 list=PEv6 } on-error={}
 :do { add address=2803:6500::/32 list=PEv6 } on-error={}
@@ -206,6 +208,7 @@
 :do { add address=2803:de30::/32 list=PEv6 } on-error={}
 :do { add address=2803:e020::/32 list=PEv6 } on-error={}
 :do { add address=2803:e0d0::/32 list=PEv6 } on-error={}
+:do { add address=2803:e2b0::/32 list=PEv6 } on-error={}
 :do { add address=2803:e390::/32 list=PEv6 } on-error={}
 :do { add address=2803:e430::/32 list=PEv6 } on-error={}
 :do { add address=2803:e4d0::/32 list=PEv6 } on-error={}

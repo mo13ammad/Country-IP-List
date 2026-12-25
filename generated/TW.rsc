@@ -1,4 +1,4 @@
-# Last update: 2026-12-25 09:38:57 UTC
+# Last update: 2026-12-25 16:55:42 UTC
 # Country: TW
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TW&v4_format=prefix
 
@@ -689,7 +689,6 @@
 :do { add address=103.164.130.0/23 list=IP-TW } on-error={}
 :do { add address=103.166.81.0/24 list=IP-TW } on-error={}
 :do { add address=103.167.250.0/23 list=IP-TW } on-error={}
-:do { add address=103.168.154.0/23 list=IP-TW } on-error={}
 :do { add address=103.168.156.0/23 list=IP-TW } on-error={}
 :do { add address=103.169.46.0/23 list=IP-TW } on-error={}
 :do { add address=103.169.106.0/23 list=IP-TW } on-error={}

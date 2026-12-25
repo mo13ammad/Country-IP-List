@@ -1,4 +1,4 @@
-# Last update: 2026-12-25 09:38:57 UTC
+# Last update: 2026-12-25 16:55:42 UTC
 # Country: TR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TR&v4_format=prefix
 
@@ -1497,6 +1497,7 @@
 :do { add address=149.0.0.0/16 list=IP-TR } on-error={}
 :do { add address=149.3.171.0/24 list=IP-TR } on-error={}
 :do { add address=149.140.0.0/16 list=IP-TR } on-error={}
+:do { add address=149.245.228.0/23 list=IP-TR } on-error={}
 :do { add address=151.135.0.0/16 list=IP-TR } on-error={}
 :do { add address=151.237.237.0/24 list=IP-TR } on-error={}
 :do { add address=151.250.0.0/16 list=IP-TR } on-error={}

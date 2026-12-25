@@ -1,4 +1,4 @@
-# Last update: 2026-12-25 09:38:57 UTC
+# Last update: 2026-12-25 16:55:42 UTC
 # Country: CH
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CH&v4_format=prefix
 
@@ -46,6 +46,7 @@
 :do { add address=2001:678:12a4::/48 list=CHv6 } on-error={}
 :do { add address=2001:678:13ac::/48 list=CHv6 } on-error={}
 :do { add address=2001:678:1420::/48 list=CHv6 } on-error={}
+:do { add address=2001:678:14b4::/48 list=CHv6 } on-error={}
 :do { add address=2001:67c:8::/48 list=CHv6 } on-error={}
 :do { add address=2001:67c:88::/48 list=CHv6 } on-error={}
 :do { add address=2001:67c:94::/48 list=CHv6 } on-error={}

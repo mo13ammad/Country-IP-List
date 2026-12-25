@@ -1,4 +1,4 @@
-# Last update: 2026-12-25 09:38:57 UTC
+# Last update: 2026-12-25 16:55:42 UTC
 # Country: ID
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ID&v4_format=prefix
 
@@ -118,6 +118,7 @@
 :do { add address=2001:df0:ce0::/48 list=IDv6 } on-error={}
 :do { add address=2001:df0:d20::/48 list=IDv6 } on-error={}
 :do { add address=2001:df0:d60::/48 list=IDv6 } on-error={}
+:do { add address=2001:df0:de0::/48 list=IDv6 } on-error={}
 :do { add address=2001:df0:e00::/48 list=IDv6 } on-error={}
 :do { add address=2001:df0:e80::/48 list=IDv6 } on-error={}
 :do { add address=2001:df0:1080::/48 list=IDv6 } on-error={}
@@ -8703,6 +8704,7 @@
 :do { add address=192.203.193.0/24 list=IP-ID } on-error={}
 :do { add address=192.203.208.0/24 list=IP-ID } on-error={}
 :do { add address=192.203.209.0/24 list=IP-ID } on-error={}
+:do { add address=192.207.36.0/24 list=IP-ID } on-error={}
 :do { add address=192.207.254.0/24 list=IP-ID } on-error={}
 :do { add address=192.232.36.0/23 list=IP-ID } on-error={}
 :do { add address=192.232.38.0/23 list=IP-ID } on-error={}

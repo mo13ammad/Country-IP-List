@@ -1,4 +1,4 @@
-# Last update: 2026-12-25 09:38:57 UTC
+# Last update: 2026-12-25 16:55:42 UTC
 # Country: LY
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=LY&v4_format=prefix
 
@@ -14,6 +14,7 @@
 :do { add address=2c0f:3200::/32 list=LYv6 } on-error={}
 :do { add address=2c0f:3bc0::/32 list=LYv6 } on-error={}
 :do { add address=2c0f:54c0::/32 list=LYv6 } on-error={}
+:do { add address=2c0f:6120::/32 list=LYv6 } on-error={}
 :do { add address=2c0f:6a40::/32 list=LYv6 } on-error={}
 :do { add address=2c0f:6d80::/32 list=LYv6 } on-error={}
 :do { add address=2c0f:6e40::/32 list=LYv6 } on-error={}
@@ -37,6 +38,7 @@
 :do { add address=102.68.128.0/21 list=IP-LY } on-error={}
 :do { add address=102.69.0.0/17 list=IP-LY } on-error={}
 :do { add address=102.164.96.0/21 list=IP-LY } on-error={}
+:do { add address=102.200.76.0/22 list=IP-LY } on-error={}
 :do { add address=102.201.0.0/22 list=IP-LY } on-error={}
 :do { add address=102.201.44.0/22 list=IP-LY } on-error={}
 :do { add address=102.201.116.0/22 list=IP-LY } on-error={}
