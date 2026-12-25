@@ -1,4 +1,4 @@
-# Last update: 2026-12-25 02:50:03 UTC
+# Last update: 2026-12-25 09:38:57 UTC
 # Country: KZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KZ&v4_format=prefix
 
