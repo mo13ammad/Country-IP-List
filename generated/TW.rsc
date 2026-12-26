@@ -1,4 +1,4 @@
-# Last update: 2026-12-25 21:44:16 UTC
+# Last update: 2026-12-26 01:53:55 UTC
 # Country: TW
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TW&v4_format=prefix
 
