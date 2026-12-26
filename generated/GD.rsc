@@ -1,4 +1,4 @@
-# Last update: 2026-12-26 19:11:47 UTC
+# Last update: 2026-12-26 23:12:13 UTC
 # Country: GD
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GD&v4_format=prefix
 
