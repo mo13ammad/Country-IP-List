@@ -1,4 +1,4 @@
-# Last update: 2026-12-26 14:31:34 UTC
+# Last update: 2026-12-26 19:11:47 UTC
 # Country: NZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=NZ&v4_format=prefix
 
@@ -501,7 +501,6 @@
 :do { add address=45.113.8.0/22 list=IP-NZ } on-error={}
 :do { add address=45.117.36.0/22 list=IP-NZ } on-error={}
 :do { add address=45.118.188.0/22 list=IP-NZ } on-error={}
-:do { add address=45.119.100.0/22 list=IP-NZ } on-error={}
 :do { add address=45.120.116.0/22 list=IP-NZ } on-error={}
 :do { add address=45.123.208.0/22 list=IP-NZ } on-error={}
 :do { add address=45.125.168.0/22 list=IP-NZ } on-error={}
@@ -542,7 +541,6 @@
 :do { add address=103.5.28.0/24 list=IP-NZ } on-error={}
 :do { add address=103.5.71.0/24 list=IP-NZ } on-error={}
 :do { add address=103.5.72.0/22 list=IP-NZ } on-error={}
-:do { add address=103.5.80.0/22 list=IP-NZ } on-error={}
 :do { add address=103.5.108.0/22 list=IP-NZ } on-error={}
 :do { add address=103.5.156.0/22 list=IP-NZ } on-error={}
 :do { add address=103.5.224.0/22 list=IP-NZ } on-error={}
@@ -1369,8 +1367,6 @@
 :do { add address=202.14.168.0/24 list=IP-NZ } on-error={}
 :do { add address=202.14.216.0/24 list=IP-NZ } on-error={}
 :do { add address=202.14.217.0/24 list=IP-NZ } on-error={}
-:do { add address=202.14.252.0/23 list=IP-NZ } on-error={}
-:do { add address=202.14.254.0/24 list=IP-NZ } on-error={}
 :do { add address=202.20.0.0/21 list=IP-NZ } on-error={}
 :do { add address=202.20.32.0/20 list=IP-NZ } on-error={}
 :do { add address=202.20.48.0/20 list=IP-NZ } on-error={}
@@ -1503,7 +1499,6 @@
 :do { add address=202.36.182.0/24 list=IP-NZ } on-error={}
 :do { add address=202.36.183.0/24 list=IP-NZ } on-error={}
 :do { add address=202.36.185.0/24 list=IP-NZ } on-error={}
-:do { add address=202.36.192.0/22 list=IP-NZ } on-error={}
 :do { add address=202.36.197.0/24 list=IP-NZ } on-error={}
 :do { add address=202.36.199.0/24 list=IP-NZ } on-error={}
 :do { add address=202.36.202.0/24 list=IP-NZ } on-error={}
