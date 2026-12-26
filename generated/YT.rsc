@@ -1,4 +1,4 @@
-# Last update: 2026-12-26 07:55:24 UTC
+# Last update: 2026-12-26 14:31:34 UTC
 # Country: YT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=YT&v4_format=prefix
 
