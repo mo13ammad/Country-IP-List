@@ -1,4 +1,4 @@
-# Last update: 2026-12-27 03:10:21 UTC
+# Last update: 2026-12-27 10:47:03 UTC
 # Country: WF
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=WF&v4_format=prefix
 
