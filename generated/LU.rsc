@@ -1,4 +1,4 @@
-# Last update: 2026-12-27 17:10:00 UTC
+# Last update: 2026-12-27 21:38:52 UTC
 # Country: LU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=LU&v4_format=prefix
 
