@@ -1,4 +1,4 @@
-# Last update: 2026-12-27 21:38:52 UTC
+# Last update: 2026-12-28 08:57:19 UTC
 # Country: GF
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GF&v4_format=prefix
 
