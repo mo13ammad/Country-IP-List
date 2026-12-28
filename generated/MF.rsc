@@ -1,4 +1,4 @@
-# Last update: 2026-12-27 21:38:52 UTC
+# Last update: 2026-12-28 01:46:18 UTC
 # Country: MF
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MF&v4_format=prefix
 
