@@ -1,4 +1,4 @@
-# Last update: 2026-12-28 19:40:14 UTC
+# Last update: 2026-12-29 10:11:25 UTC
 # Country: AG
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=AG&v4_format=prefix
 
