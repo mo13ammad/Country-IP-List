@@ -1,4 +1,4 @@
-# Last update: 2026-12-29 10:11:25 UTC
+# Last update: 2026-12-29 18:22:35 UTC
 # Country: QA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=QA&v4_format=prefix
 
@@ -9,6 +9,7 @@
 :do { add address=2001:7f8:162::/48 list=QAv6 } on-error={}
 :do { add address=2001:7f8:163::/48 list=QAv6 } on-error={}
 :do { add address=2001:1a10::/29 list=QAv6 } on-error={}
+:do { add address=2001:3680::/32 list=QAv6 } on-error={}
 :do { add address=2a00:7be0::/32 list=QAv6 } on-error={}
 :do { add address=2a00:f0e0::/32 list=QAv6 } on-error={}
 :do { add address=2a02:4440::/32 list=QAv6 } on-error={}

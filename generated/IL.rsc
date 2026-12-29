@@ -1,4 +1,4 @@
-# Last update: 2026-12-29 10:11:25 UTC
+# Last update: 2026-12-29 18:22:35 UTC
 # Country: IL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IL&v4_format=prefix
 
@@ -394,7 +394,10 @@
 :do { add address=89.138.0.0/15 list=IP-IL } on-error={}
 :do { add address=89.208.0.0/21 list=IP-IL } on-error={}
 :do { add address=89.208.56.0/21 list=IP-IL } on-error={}
-:do { add address=89.208.128.0/21 list=IP-IL } on-error={}
+:do { add address=89.208.128.0/24 list=IP-IL } on-error={}
+:do { add address=89.208.129.0/24 list=IP-IL } on-error={}
+:do { add address=89.208.130.0/23 list=IP-IL } on-error={}
+:do { add address=89.208.132.0/22 list=IP-IL } on-error={}
 :do { add address=91.90.128.0/20 list=IP-IL } on-error={}
 :do { add address=91.90.163.0/24 list=IP-IL } on-error={}
 :do { add address=91.90.168.0/23 list=IP-IL } on-error={}

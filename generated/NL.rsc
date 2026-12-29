@@ -1,4 +1,4 @@
-# Last update: 2026-12-29 10:11:25 UTC
+# Last update: 2026-12-29 18:22:35 UTC
 # Country: NL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=NL&v4_format=prefix
 
@@ -4779,7 +4779,8 @@
 :do { add address=150.251.36.0/23 list=IP-NL } on-error={}
 :do { add address=150.251.38.0/24 list=IP-NL } on-error={}
 :do { add address=150.251.39.0/24 list=IP-NL } on-error={}
-:do { add address=150.251.44.0/23 list=IP-NL } on-error={}
+:do { add address=150.251.44.0/24 list=IP-NL } on-error={}
+:do { add address=150.251.45.0/24 list=IP-NL } on-error={}
 :do { add address=150.251.50.0/24 list=IP-NL } on-error={}
 :do { add address=150.251.52.0/22 list=IP-NL } on-error={}
 :do { add address=150.251.58.0/24 list=IP-NL } on-error={}
@@ -5477,7 +5478,6 @@
 :do { add address=185.82.140.0/22 list=IP-NL } on-error={}
 :do { add address=185.82.152.0/23 list=IP-NL } on-error={}
 :do { add address=185.82.155.0/24 list=IP-NL } on-error={}
-:do { add address=185.82.184.0/23 list=IP-NL } on-error={}
 :do { add address=185.82.186.0/23 list=IP-NL } on-error={}
 :do { add address=185.82.188.0/22 list=IP-NL } on-error={}
 :do { add address=185.82.192.0/22 list=IP-NL } on-error={}

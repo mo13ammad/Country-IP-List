@@ -1,4 +1,4 @@
-# Last update: 2026-12-29 10:11:25 UTC
+# Last update: 2026-12-29 18:22:35 UTC
 # Country: YE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=YE&v4_format=prefix
 
@@ -10,6 +10,7 @@
 :do { add address=2a05:7a40::/29 list=YEv6 } on-error={}
 :do { add address=2a05:7d80::/29 list=YEv6 } on-error={}
 :do { add address=2a07:fd40::/29 list=YEv6 } on-error={}
+:do { add address=2a14:f080::/29 list=YEv6 } on-error={}
 
 /ip firewall address-list remove [/ip firewall address-list find list=IP-YE]
 /ip firewall address-list
