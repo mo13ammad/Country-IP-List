@@ -1,4 +1,4 @@
-# Last update: 2026-12-28 19:40:14 UTC
+# Last update: 2026-12-29 02:39:54 UTC
 # Country: IR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IR&v4_format=prefix
 
