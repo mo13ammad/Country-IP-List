@@ -1,4 +1,4 @@
-# Last update: 2026-12-29 18:22:35 UTC
+# Last update: 2026-12-29 23:58:45 UTC
 # Country: MN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MN&v4_format=prefix
 
