@@ -1,4 +1,4 @@
-# Last update: 2026-12-30 12:28:19 UTC
+# Last update: 2026-12-30 19:58:09 UTC
 # Country: CL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CL&v4_format=prefix
 
@@ -511,7 +511,6 @@
 :do { add address=152.74.0.0/16 list=IP-CL } on-error={}
 :do { add address=152.139.0.0/16 list=IP-CL } on-error={}
 :do { add address=152.172.0.0/15 list=IP-CL } on-error={}
-:do { add address=152.174.0.0/16 list=IP-CL } on-error={}
 :do { add address=152.230.0.0/16 list=IP-CL } on-error={}
 :do { add address=152.231.64.0/18 list=IP-CL } on-error={}
 :do { add address=156.97.0.0/16 list=IP-CL } on-error={}

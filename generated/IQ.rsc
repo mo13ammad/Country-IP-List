@@ -1,4 +1,4 @@
-# Last update: 2026-12-30 12:28:19 UTC
+# Last update: 2026-12-30 19:58:09 UTC
 # Country: IQ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IQ&v4_format=prefix
 
@@ -243,6 +243,7 @@
 :do { add address=150.251.112.0/22 list=IP-IQ } on-error={}
 :do { add address=150.251.176.0/20 list=IP-IQ } on-error={}
 :do { add address=151.236.160.0/19 list=IP-IQ } on-error={}
+:do { add address=152.89.40.0/22 list=IP-IQ } on-error={}
 :do { add address=159.255.160.0/21 list=IP-IQ } on-error={}
 :do { add address=164.138.232.0/21 list=IP-IQ } on-error={}
 :do { add address=167.160.5.0/24 list=IP-IQ } on-error={}

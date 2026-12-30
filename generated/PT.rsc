@@ -1,4 +1,4 @@
-# Last update: 2026-12-30 12:28:19 UTC
+# Last update: 2026-12-30 19:58:09 UTC
 # Country: PT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PT&v4_format=prefix
 
@@ -51,7 +51,6 @@
 :do { add address=2a04:53c0::/29 list=PTv6 } on-error={}
 :do { add address=2a04:6d80::/29 list=PTv6 } on-error={}
 :do { add address=2a04:8940::/29 list=PTv6 } on-error={}
-:do { add address=2a04:b040::/29 list=PTv6 } on-error={}
 :do { add address=2a04:e040::/29 list=PTv6 } on-error={}
 :do { add address=2a05:7540::/29 list=PTv6 } on-error={}
 :do { add address=2a05:7800::/29 list=PTv6 } on-error={}
@@ -75,7 +74,6 @@
 :do { add address=2a0a:5b00::/29 list=PTv6 } on-error={}
 :do { add address=2a0a:9000::/29 list=PTv6 } on-error={}
 :do { add address=2a0a:e3c0::/29 list=PTv6 } on-error={}
-:do { add address=2a0b:8400::/29 list=PTv6 } on-error={}
 :do { add address=2a0b:94c0::/32 list=PTv6 } on-error={}
 :do { add address=2a0b:c1c0::/29 list=PTv6 } on-error={}
 :do { add address=2a0b:e740::/29 list=PTv6 } on-error={}
@@ -87,7 +85,6 @@
 :do { add address=2a0d:3b80::/29 list=PTv6 } on-error={}
 :do { add address=2a0d:7200::/29 list=PTv6 } on-error={}
 :do { add address=2a0d:82c0::/29 list=PTv6 } on-error={}
-:do { add address=2a0d:94c0::/29 list=PTv6 } on-error={}
 :do { add address=2a0d:e300::/29 list=PTv6 } on-error={}
 :do { add address=2a0d:f600::/29 list=PTv6 } on-error={}
 :do { add address=2a0e:1f40::/29 list=PTv6 } on-error={}
@@ -573,7 +570,6 @@
 :do { add address=213.228.128.0/19 list=IP-PT } on-error={}
 :do { add address=213.228.160.0/19 list=IP-PT } on-error={}
 :do { add address=217.28.143.0/24 list=IP-PT } on-error={}
-:do { add address=217.65.73.0/24 list=IP-PT } on-error={}
 :do { add address=217.70.64.0/20 list=IP-PT } on-error={}
 :do { add address=217.129.0.0/16 list=IP-PT } on-error={}
 :do { add address=217.168.112.0/21 list=IP-PT } on-error={}

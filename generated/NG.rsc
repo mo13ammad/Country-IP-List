@@ -1,4 +1,4 @@
-# Last update: 2026-12-30 12:28:19 UTC
+# Last update: 2026-12-30 19:58:09 UTC
 # Country: NG
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=NG&v4_format=prefix
 
@@ -259,6 +259,7 @@
 :do { add address=102.165.184.0/22 list=IP-NG } on-error={}
 :do { add address=102.176.240.0/22 list=IP-NG } on-error={}
 :do { add address=102.176.244.0/22 list=IP-NG } on-error={}
+:do { add address=102.200.72.0/22 list=IP-NG } on-error={}
 :do { add address=102.200.100.0/22 list=IP-NG } on-error={}
 :do { add address=102.200.128.0/22 list=IP-NG } on-error={}
 :do { add address=102.200.136.0/23 list=IP-NG } on-error={}

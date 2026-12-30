@@ -1,4 +1,4 @@
-# Last update: 2026-12-30 12:28:19 UTC
+# Last update: 2026-12-30 19:58:09 UTC
 # Country: US
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=US&v4_format=prefix
 
@@ -1230,6 +1230,9 @@
 :do { add address=2602:81f:d000::/44 list=USv6 } on-error={}
 :do { add address=2602:81f:e000::/44 list=USv6 } on-error={}
 :do { add address=2602:81f:f000::/44 list=USv6 } on-error={}
+:do { add address=2602:f206::/40 list=USv6 } on-error={}
+:do { add address=2602:f207::/40 list=USv6 } on-error={}
+:do { add address=2602:f208::/40 list=USv6 } on-error={}
 :do { add address=2602:f209::/40 list=USv6 } on-error={}
 :do { add address=2602:f20a::/40 list=USv6 } on-error={}
 :do { add address=2602:f20b::/40 list=USv6 } on-error={}
@@ -4992,6 +4995,7 @@
 :do { add address=2605:100::/32 list=USv6 } on-error={}
 :do { add address=2605:160::/32 list=USv6 } on-error={}
 :do { add address=2605:1c0::/32 list=USv6 } on-error={}
+:do { add address=2605:200::/32 list=USv6 } on-error={}
 :do { add address=2605:240::/32 list=USv6 } on-error={}
 :do { add address=2605:280::/32 list=USv6 } on-error={}
 :do { add address=2605:2c0::/32 list=USv6 } on-error={}
@@ -8099,6 +8103,7 @@
 :do { add address=2620:a:c000::/48 list=USv6 } on-error={}
 :do { add address=2620:a:e000::/48 list=USv6 } on-error={}
 :do { add address=2620:b::/48 list=USv6 } on-error={}
+:do { add address=2620:b:2000::/48 list=USv6 } on-error={}
 :do { add address=2620:b:4000::/48 list=USv6 } on-error={}
 :do { add address=2620:b:6000::/48 list=USv6 } on-error={}
 :do { add address=2620:b:8000::/48 list=USv6 } on-error={}
@@ -15941,6 +15946,7 @@
 :do { add address=45.253.130.0/23 list=IP-US } on-error={}
 :do { add address=45.254.244.0/22 list=IP-US } on-error={}
 :do { add address=45.255.128.0/22 list=IP-US } on-error={}
+:do { add address=46.17.32.0/21 list=IP-US } on-error={}
 :do { add address=46.17.176.0/22 list=IP-US } on-error={}
 :do { add address=46.19.168.0/21 list=IP-US } on-error={}
 :do { add address=46.21.144.0/20 list=IP-US } on-error={}
@@ -25888,6 +25894,7 @@
 :do { add address=80.91.64.0/20 list=IP-US } on-error={}
 :do { add address=80.91.80.0/20 list=IP-US } on-error={}
 :do { add address=80.91.218.0/24 list=IP-US } on-error={}
+:do { add address=80.93.0.0/20 list=IP-US } on-error={}
 :do { add address=80.126.0.0/15 list=IP-US } on-error={}
 :do { add address=80.173.192.0/21 list=IP-US } on-error={}
 :do { add address=80.173.232.0/21 list=IP-US } on-error={}
@@ -26048,6 +26055,8 @@
 :do { add address=85.149.240.0/20 list=IP-US } on-error={}
 :do { add address=85.150.0.0/16 list=IP-US } on-error={}
 :do { add address=85.151.0.0/16 list=IP-US } on-error={}
+:do { add address=85.155.9.0/24 list=IP-US } on-error={}
+:do { add address=85.155.10.0/23 list=IP-US } on-error={}
 :do { add address=85.155.96.0/21 list=IP-US } on-error={}
 :do { add address=85.155.112.0/22 list=IP-US } on-error={}
 :do { add address=85.155.124.0/22 list=IP-US } on-error={}
@@ -27652,7 +27661,6 @@
 :do { add address=104.166.122.0/24 list=IP-US } on-error={}
 :do { add address=104.166.128.0/18 list=IP-US } on-error={}
 :do { add address=104.166.192.0/18 list=IP-US } on-error={}
-:do { add address=104.167.16.0/24 list=IP-US } on-error={}
 :do { add address=104.167.22.0/23 list=IP-US } on-error={}
 :do { add address=104.167.32.0/20 list=IP-US } on-error={}
 :do { add address=104.167.48.0/20 list=IP-US } on-error={}
@@ -32057,7 +32065,8 @@
 :do { add address=140.232.0.0/18 list=IP-US } on-error={}
 :do { add address=140.232.64.0/23 list=IP-US } on-error={}
 :do { add address=140.232.66.0/23 list=IP-US } on-error={}
-:do { add address=140.232.68.0/22 list=IP-US } on-error={}
+:do { add address=140.232.68.0/23 list=IP-US } on-error={}
+:do { add address=140.232.70.0/23 list=IP-US } on-error={}
 :do { add address=140.232.72.0/23 list=IP-US } on-error={}
 :do { add address=140.232.74.0/23 list=IP-US } on-error={}
 :do { add address=140.232.76.0/23 list=IP-US } on-error={}
@@ -33754,7 +33763,9 @@
 :do { add address=147.153.240.0/23 list=IP-US } on-error={}
 :do { add address=147.153.242.0/24 list=IP-US } on-error={}
 :do { add address=147.153.243.0/24 list=IP-US } on-error={}
-:do { add address=147.153.244.0/22 list=IP-US } on-error={}
+:do { add address=147.153.244.0/24 list=IP-US } on-error={}
+:do { add address=147.153.245.0/24 list=IP-US } on-error={}
+:do { add address=147.153.246.0/23 list=IP-US } on-error={}
 :do { add address=147.153.248.0/24 list=IP-US } on-error={}
 :do { add address=147.153.250.0/24 list=IP-US } on-error={}
 :do { add address=147.153.251.0/24 list=IP-US } on-error={}

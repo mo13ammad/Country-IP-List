@@ -1,4 +1,4 @@
-# Last update: 2026-12-30 12:28:19 UTC
+# Last update: 2026-12-30 19:58:09 UTC
 # Country: PS
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PS&v4_format=prefix
 
@@ -185,7 +185,6 @@
 :do { add address=149.126.88.0/21 list=IP-PS } on-error={}
 :do { add address=150.253.32.0/19 list=IP-PS } on-error={}
 :do { add address=151.252.96.0/21 list=IP-PS } on-error={}
-:do { add address=152.89.40.0/22 list=IP-PS } on-error={}
 :do { add address=152.89.156.0/22 list=IP-PS } on-error={}
 :do { add address=158.140.16.0/20 list=IP-PS } on-error={}
 :do { add address=158.140.64.0/18 list=IP-PS } on-error={}
