@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 00:51:39 UTC
+# Last update: 2026-12-31 07:30:54 UTC
 # Country: PW
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PW&v4_format=prefix
 

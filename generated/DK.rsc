@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 00:51:39 UTC
+# Last update: 2026-12-31 07:30:54 UTC
 # Country: DK
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=DK&v4_format=prefix
 
