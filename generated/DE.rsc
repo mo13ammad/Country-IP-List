@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 15:51:24 UTC
+# Last update: 2026-12-31 21:37:52 UTC
 # Country: DE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=DE&v4_format=prefix
 
@@ -766,6 +766,7 @@
 :do { add address=2001:67c:2f60::/48 list=DEv6 } on-error={}
 :do { add address=2001:67c:2f78::/48 list=DEv6 } on-error={}
 :do { add address=2001:67c:2f84::/48 list=DEv6 } on-error={}
+:do { add address=2001:67c:2f90::/48 list=DEv6 } on-error={}
 :do { add address=2001:67c:2fa4::/48 list=DEv6 } on-error={}
 :do { add address=2001:67c:2fd8::/48 list=DEv6 } on-error={}
 :do { add address=2001:67c:2fdc::/48 list=DEv6 } on-error={}

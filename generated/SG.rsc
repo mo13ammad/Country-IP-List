@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 15:51:24 UTC
+# Last update: 2026-12-31 21:37:52 UTC
 # Country: SG
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SG&v4_format=prefix
 
@@ -864,7 +864,6 @@
 :do { add address=103.11.188.0/22 list=IP-SG } on-error={}
 :do { add address=103.11.200.0/22 list=IP-SG } on-error={}
 :do { add address=103.12.2.0/24 list=IP-SG } on-error={}
-:do { add address=103.12.182.0/23 list=IP-SG } on-error={}
 :do { add address=103.13.128.0/22 list=IP-SG } on-error={}
 :do { add address=103.13.172.0/22 list=IP-SG } on-error={}
 :do { add address=103.14.32.0/22 list=IP-SG } on-error={}
@@ -983,7 +982,6 @@
 :do { add address=103.75.175.0/24 list=IP-SG } on-error={}
 :do { add address=103.75.216.0/22 list=IP-SG } on-error={}
 :do { add address=103.76.30.0/24 list=IP-SG } on-error={}
-:do { add address=103.76.36.0/22 list=IP-SG } on-error={}
 :do { add address=103.77.130.0/23 list=IP-SG } on-error={}
 :do { add address=103.77.140.0/22 list=IP-SG } on-error={}
 :do { add address=103.77.200.0/24 list=IP-SG } on-error={}
@@ -1402,7 +1400,6 @@
 :do { add address=116.193.0.0/21 list=IP-SG } on-error={}
 :do { add address=116.197.192.0/18 list=IP-SG } on-error={}
 :do { add address=116.206.24.0/22 list=IP-SG } on-error={}
-:do { add address=116.206.76.0/22 list=IP-SG } on-error={}
 :do { add address=116.206.148.0/24 list=IP-SG } on-error={}
 :do { add address=116.206.150.0/24 list=IP-SG } on-error={}
 :do { add address=116.206.204.0/22 list=IP-SG } on-error={}

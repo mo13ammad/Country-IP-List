@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 15:51:24 UTC
+# Last update: 2026-12-31 21:37:52 UTC
 # Country: ZA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ZA&v4_format=prefix
 
@@ -917,6 +917,7 @@
 :do { add address=102.200.4.0/22 list=IP-ZA } on-error={}
 :do { add address=102.200.20.0/22 list=IP-ZA } on-error={}
 :do { add address=102.200.24.0/22 list=IP-ZA } on-error={}
+:do { add address=102.200.56.0/22 list=IP-ZA } on-error={}
 :do { add address=102.200.84.0/22 list=IP-ZA } on-error={}
 :do { add address=102.200.96.0/22 list=IP-ZA } on-error={}
 :do { add address=102.200.104.0/22 list=IP-ZA } on-error={}

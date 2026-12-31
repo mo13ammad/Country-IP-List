@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 15:51:24 UTC
+# Last update: 2026-12-31 21:37:52 UTC
 # Country: SA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SA&v4_format=prefix
 
@@ -58,6 +58,7 @@
 :do { add address=2a02:ea00::/29 list=SAv6 } on-error={}
 :do { add address=2a02:edc0::/29 list=SAv6 } on-error={}
 :do { add address=2a02:fa00::/29 list=SAv6 } on-error={}
+:do { add address=2a03:5c0::/29 list=SAv6 } on-error={}
 :do { add address=2a03:11e0::/32 list=SAv6 } on-error={}
 :do { add address=2a03:4a60::/32 list=SAv6 } on-error={}
 :do { add address=2a03:77c0::/32 list=SAv6 } on-error={}

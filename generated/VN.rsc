@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 15:51:24 UTC
+# Last update: 2026-12-31 21:37:52 UTC
 # Country: VN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=VN&v4_format=prefix
 
@@ -264,7 +264,6 @@
 :do { add address=2001:df4:47c0::/48 list=VNv6 } on-error={}
 :do { add address=2001:df4:4940::/48 list=VNv6 } on-error={}
 :do { add address=2001:df4:49c0::/48 list=VNv6 } on-error={}
-:do { add address=2001:df4:4ec0::/48 list=VNv6 } on-error={}
 :do { add address=2001:df4:5040::/48 list=VNv6 } on-error={}
 :do { add address=2001:df4:50c0::/48 list=VNv6 } on-error={}
 :do { add address=2001:df4:5740::/48 list=VNv6 } on-error={}
@@ -797,7 +796,6 @@
 :do { add address=2401:9f60::/32 list=VNv6 } on-error={}
 :do { add address=2401:b5c0::/32 list=VNv6 } on-error={}
 :do { add address=2401:b800::/32 list=VNv6 } on-error={}
-:do { add address=2401:c120::/32 list=VNv6 } on-error={}
 :do { add address=2401:c440::/32 list=VNv6 } on-error={}
 :do { add address=2401:c660::/32 list=VNv6 } on-error={}
 :do { add address=2401:c760::/32 list=VNv6 } on-error={}
@@ -986,6 +984,7 @@
 /ip firewall address-list remove [/ip firewall address-list find list=IP-VN]
 /ip firewall address-list
 :do { add address=1.52.0.0/14 list=IP-VN } on-error={}
+:do { add address=2.152.112.0/20 list=IP-VN } on-error={}
 :do { add address=14.0.16.0/20 list=IP-VN } on-error={}
 :do { add address=14.160.0.0/11 list=IP-VN } on-error={}
 :do { add address=14.224.0.0/11 list=IP-VN } on-error={}
@@ -2313,7 +2312,6 @@
 :do { add address=160.30.254.0/23 list=IP-VN } on-error={}
 :do { add address=160.187.0.0/23 list=IP-VN } on-error={}
 :do { add address=160.187.2.0/23 list=IP-VN } on-error={}
-:do { add address=160.187.10.0/23 list=IP-VN } on-error={}
 :do { add address=160.187.38.0/23 list=IP-VN } on-error={}
 :do { add address=160.187.58.0/23 list=IP-VN } on-error={}
 :do { add address=160.187.74.0/23 list=IP-VN } on-error={}
@@ -2322,7 +2320,6 @@
 :do { add address=160.187.90.0/23 list=IP-VN } on-error={}
 :do { add address=160.187.94.0/24 list=IP-VN } on-error={}
 :do { add address=160.187.104.0/23 list=IP-VN } on-error={}
-:do { add address=160.187.114.0/23 list=IP-VN } on-error={}
 :do { add address=160.187.120.0/23 list=IP-VN } on-error={}
 :do { add address=160.187.122.0/23 list=IP-VN } on-error={}
 :do { add address=160.187.146.0/23 list=IP-VN } on-error={}

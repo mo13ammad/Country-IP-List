@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 15:51:24 UTC
+# Last update: 2026-12-31 21:37:52 UTC
 # Country: SE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SE&v4_format=prefix
 
@@ -556,7 +556,6 @@
 :do { add address=2a03:2780::/32 list=SEv6 } on-error={}
 :do { add address=2a03:28e0::/29 list=SEv6 } on-error={}
 :do { add address=2a03:2f80::/32 list=SEv6 } on-error={}
-:do { add address=2a03:4440::/29 list=SEv6 } on-error={}
 :do { add address=2a03:4bc0::/32 list=SEv6 } on-error={}
 :do { add address=2a03:4f20::/29 list=SEv6 } on-error={}
 :do { add address=2a03:5e00::/32 list=SEv6 } on-error={}
@@ -792,7 +791,6 @@
 :do { add address=2a0e:c000::/29 list=SEv6 } on-error={}
 :do { add address=2a0f:440::/29 list=SEv6 } on-error={}
 :do { add address=2a0f:10c0::/29 list=SEv6 } on-error={}
-:do { add address=2a0f:1600::/29 list=SEv6 } on-error={}
 :do { add address=2a0f:3300::/29 list=SEv6 } on-error={}
 :do { add address=2a0f:3600::/29 list=SEv6 } on-error={}
 :do { add address=2a0f:3e40::/29 list=SEv6 } on-error={}

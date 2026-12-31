@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 15:51:24 UTC
+# Last update: 2026-12-31 21:37:52 UTC
 # Country: NL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=NL&v4_format=prefix
 
@@ -1011,7 +1011,6 @@
 :do { add address=2a07:8500::/29 list=NLv6 } on-error={}
 :do { add address=2a07:8840::/29 list=NLv6 } on-error={}
 :do { add address=2a07:8a00::/29 list=NLv6 } on-error={}
-:do { add address=2a07:94c0::/29 list=NLv6 } on-error={}
 :do { add address=2a07:9ac0::/29 list=NLv6 } on-error={}
 :do { add address=2a07:9fc0::/29 list=NLv6 } on-error={}
 :do { add address=2a07:a140::/29 list=NLv6 } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 15:51:24 UTC
+# Last update: 2026-12-31 21:37:52 UTC
 # Country: BE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BE&v4_format=prefix
 
@@ -470,7 +470,6 @@
 :do { add address=79.142.176.0/22 list=IP-BE } on-error={}
 :do { add address=79.174.128.0/21 list=IP-BE } on-error={}
 :do { add address=80.65.128.0/20 list=IP-BE } on-error={}
-:do { add address=80.66.128.0/20 list=IP-BE } on-error={}
 :do { add address=80.84.16.0/20 list=IP-BE } on-error={}
 :do { add address=80.90.208.0/20 list=IP-BE } on-error={}
 :do { add address=80.91.144.0/20 list=IP-BE } on-error={}

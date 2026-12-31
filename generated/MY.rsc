@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 15:51:24 UTC
+# Last update: 2026-12-31 21:37:52 UTC
 # Country: MY
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MY&v4_format=prefix
 
@@ -87,7 +87,6 @@
 :do { add address=2001:df3::/48 list=MYv6 } on-error={}
 :do { add address=2001:df3:740::/48 list=MYv6 } on-error={}
 :do { add address=2001:df3:f00::/48 list=MYv6 } on-error={}
-:do { add address=2001:df3:2b00::/48 list=MYv6 } on-error={}
 :do { add address=2001:df3:2c00::/48 list=MYv6 } on-error={}
 :do { add address=2001:df3:5a00::/48 list=MYv6 } on-error={}
 :do { add address=2001:df3:7b80::/48 list=MYv6 } on-error={}
@@ -621,7 +620,6 @@
 :do { add address=103.97.142.0/23 list=IP-MY } on-error={}
 :do { add address=103.97.152.0/24 list=IP-MY } on-error={}
 :do { add address=103.98.237.0/24 list=IP-MY } on-error={}
-:do { add address=103.100.46.0/23 list=IP-MY } on-error={}
 :do { add address=103.100.152.0/22 list=IP-MY } on-error={}
 :do { add address=103.100.200.0/24 list=IP-MY } on-error={}
 :do { add address=103.100.204.0/22 list=IP-MY } on-error={}

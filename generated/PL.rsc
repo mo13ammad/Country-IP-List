@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 15:51:24 UTC
+# Last update: 2026-12-31 21:37:52 UTC
 # Country: PL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PL&v4_format=prefix
 
@@ -512,7 +512,6 @@
 :do { add address=2a03:e800::/32 list=PLv6 } on-error={}
 :do { add address=2a03:ed40::/32 list=PLv6 } on-error={}
 :do { add address=2a03:f840::/32 list=PLv6 } on-error={}
-:do { add address=2a04:80::/29 list=PLv6 } on-error={}
 :do { add address=2a04:400::/29 list=PLv6 } on-error={}
 :do { add address=2a04:440::/29 list=PLv6 } on-error={}
 :do { add address=2a04:4c0::/29 list=PLv6 } on-error={}

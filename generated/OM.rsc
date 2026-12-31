@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 15:51:24 UTC
+# Last update: 2026-12-31 21:37:52 UTC
 # Country: OM
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=OM&v4_format=prefix
 
@@ -15,7 +15,6 @@
 :do { add address=2a04:c400::/29 list=OMv6 } on-error={}
 :do { add address=2a05:24c0::/29 list=OMv6 } on-error={}
 :do { add address=2a06:dac0::/29 list=OMv6 } on-error={}
-:do { add address=2a07:bb00::/29 list=OMv6 } on-error={}
 :do { add address=2a09:1540::/32 list=OMv6 } on-error={}
 :do { add address=2a09:5580::/32 list=OMv6 } on-error={}
 :do { add address=2a0a:c740::/29 list=OMv6 } on-error={}
