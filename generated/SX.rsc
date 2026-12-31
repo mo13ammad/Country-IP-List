@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 07:30:54 UTC
+# Last update: 2026-12-31 15:51:24 UTC
 # Country: SX
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SX&v4_format=prefix
 
