@@ -1,4 +1,4 @@
-# Last update: 2026-12-31 21:37:52 UTC
+# Last update: 2027-01-01 02:17:59 UTC
 # Country: SC
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SC&v4_format=prefix
 
