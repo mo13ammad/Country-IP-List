@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: RS
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=RS&v4_format=prefix
 
@@ -249,7 +249,8 @@
 :do { add address=93.187.240.0/21 list=IP-RS } on-error={}
 :do { add address=93.190.160.0/21 list=IP-RS } on-error={}
 :do { add address=94.127.0.0/21 list=IP-RS } on-error={}
-:do { add address=94.154.104.0/21 list=IP-RS } on-error={}
+:do { add address=94.154.104.0/22 list=IP-RS } on-error={}
+:do { add address=94.154.108.0/22 list=IP-RS } on-error={}
 :do { add address=94.189.128.0/17 list=IP-RS } on-error={}
 :do { add address=94.198.8.0/21 list=IP-RS } on-error={}
 :do { add address=94.228.224.0/20 list=IP-RS } on-error={}

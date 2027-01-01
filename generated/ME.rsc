@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: ME
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ME&v4_format=prefix
 
@@ -19,8 +19,6 @@
 :do { add address=2a05:7b40::/29 list=MEv6 } on-error={}
 :do { add address=2a06:e340::/29 list=MEv6 } on-error={}
 :do { add address=2a0c:60c0::/29 list=MEv6 } on-error={}
-:do { add address=2a0d:aa40::/29 list=MEv6 } on-error={}
-:do { add address=2a0f:3bc0::/29 list=MEv6 } on-error={}
 :do { add address=2a10:100::/30 list=MEv6 } on-error={}
 
 /ip firewall address-list remove [/ip firewall address-list find list=IP-ME]

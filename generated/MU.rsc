@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: MU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MU&v4_format=prefix
 
@@ -8,10 +8,13 @@
 :do { add address=2001:4248::/32 list=MUv6 } on-error={}
 :do { add address=2001:4290::/32 list=MUv6 } on-error={}
 :do { add address=2001:42a8::/32 list=MUv6 } on-error={}
+:do { add address=2001:42d0::/40 list=MUv6 } on-error={}
 :do { add address=2001:4328::/32 list=MUv6 } on-error={}
 :do { add address=2001:43b8::/32 list=MUv6 } on-error={}
 :do { add address=2001:43f8:90::/48 list=MUv6 } on-error={}
 :do { add address=2001:43f8:92::/48 list=MUv6 } on-error={}
+:do { add address=2001:43f8:110::/48 list=MUv6 } on-error={}
+:do { add address=2001:43f8:120::/48 list=MUv6 } on-error={}
 :do { add address=2001:43f8:270::/48 list=MUv6 } on-error={}
 :do { add address=2001:43f8:271::/48 list=MUv6 } on-error={}
 :do { add address=2001:43f8:280::/48 list=MUv6 } on-error={}
@@ -31,6 +34,8 @@
 :do { add address=2c0f:f748::/32 list=MUv6 } on-error={}
 :do { add address=2c0f:f830::/32 list=MUv6 } on-error={}
 :do { add address=2c0f:f8e0::/32 list=MUv6 } on-error={}
+:do { add address=2c0f:f8f0::/32 list=MUv6 } on-error={}
+:do { add address=2c0f:f980::/32 list=MUv6 } on-error={}
 :do { add address=2c0f:fa10::/32 list=MUv6 } on-error={}
 :do { add address=2c0f:fe30::/32 list=MUv6 } on-error={}
 :do { add address=2c0f:fe40::/32 list=MUv6 } on-error={}
@@ -41,6 +46,7 @@
 /ip firewall address-list remove [/ip firewall address-list find list=IP-MU]
 /ip firewall address-list
 :do { add address=37.139.132.0/22 list=IP-MU } on-error={}
+:do { add address=41.60.0.0/16 list=IP-MU } on-error={}
 :do { add address=41.72.192.0/19 list=IP-MU } on-error={}
 :do { add address=41.76.40.0/21 list=IP-MU } on-error={}
 :do { add address=41.77.144.0/21 list=IP-MU } on-error={}
@@ -63,6 +69,7 @@
 :do { add address=41.215.248.0/22 list=IP-MU } on-error={}
 :do { add address=41.216.96.0/19 list=IP-MU } on-error={}
 :do { add address=41.217.212.0/22 list=IP-MU } on-error={}
+:do { add address=41.218.64.0/18 list=IP-MU } on-error={}
 :do { add address=41.220.224.0/20 list=IP-MU } on-error={}
 :do { add address=41.220.240.0/20 list=IP-MU } on-error={}
 :do { add address=41.222.0.0/21 list=IP-MU } on-error={}
@@ -103,13 +110,16 @@
 :do { add address=154.65.8.0/22 list=IP-MU } on-error={}
 :do { add address=154.66.240.0/21 list=IP-MU } on-error={}
 :do { add address=154.71.0.0/19 list=IP-MU } on-error={}
+:do { add address=154.72.240.0/20 list=IP-MU } on-error={}
 :do { add address=154.120.192.0/18 list=IP-MU } on-error={}
-:do { add address=154.127.48.0/20 list=IP-MU } on-error={}
 :do { add address=160.0.0.0/17 list=IP-MU } on-error={}
+:do { add address=160.242.0.0/17 list=IP-MU } on-error={}
 :do { add address=169.239.140.0/22 list=IP-MU } on-error={}
 :do { add address=169.255.160.0/22 list=IP-MU } on-error={}
 :do { add address=196.1.0.0/24 list=IP-MU } on-error={}
 :do { add address=196.1.7.0/24 list=IP-MU } on-error={}
+:do { add address=196.1.28.0/22 list=IP-MU } on-error={}
+:do { add address=196.2.3.0/24 list=IP-MU } on-error={}
 :do { add address=196.2.64.0/20 list=IP-MU } on-error={}
 :do { add address=196.3.109.0/24 list=IP-MU } on-error={}
 :do { add address=196.12.128.0/19 list=IP-MU } on-error={}
@@ -118,7 +128,9 @@
 :do { add address=196.20.128.0/17 list=IP-MU } on-error={}
 :do { add address=196.22.144.0/20 list=IP-MU } on-error={}
 :do { add address=196.27.64.0/19 list=IP-MU } on-error={}
+:do { add address=196.27.96.0/19 list=IP-MU } on-error={}
 :do { add address=196.46.32.0/19 list=IP-MU } on-error={}
+:do { add address=196.46.124.0/22 list=IP-MU } on-error={}
 :do { add address=196.47.80.0/20 list=IP-MU } on-error={}
 :do { add address=196.49.9.0/24 list=IP-MU } on-error={}
 :do { add address=196.50.2.0/24 list=IP-MU } on-error={}
@@ -128,12 +140,19 @@
 :do { add address=196.192.96.0/20 list=IP-MU } on-error={}
 :do { add address=196.192.112.0/23 list=IP-MU } on-error={}
 :do { add address=196.192.114.0/23 list=IP-MU } on-error={}
+:do { add address=196.192.124.0/24 list=IP-MU } on-error={}
 :do { add address=196.192.140.0/22 list=IP-MU } on-error={}
+:do { add address=196.201.1.0/24 list=IP-MU } on-error={}
 :do { add address=196.201.16.0/21 list=IP-MU } on-error={}
 :do { add address=196.201.228.0/22 list=IP-MU } on-error={}
 :do { add address=196.207.48.0/20 list=IP-MU } on-error={}
+:do { add address=196.216.2.0/23 list=IP-MU } on-error={}
+:do { add address=196.216.32.0/19 list=IP-MU } on-error={}
 :do { add address=196.216.64.0/19 list=IP-MU } on-error={}
+:do { add address=196.216.168.0/24 list=IP-MU } on-error={}
+:do { add address=196.216.169.0/24 list=IP-MU } on-error={}
 :do { add address=196.216.213.0/24 list=IP-MU } on-error={}
+:do { add address=196.216.238.0/23 list=IP-MU } on-error={}
 :do { add address=196.223.0.0/24 list=IP-MU } on-error={}
 :do { add address=196.250.252.0/22 list=IP-MU } on-error={}
 :do { add address=196.251.148.0/22 list=IP-MU } on-error={}
@@ -143,6 +162,7 @@
 :do { add address=197.211.192.0/18 list=IP-MU } on-error={}
 :do { add address=197.224.0.0/14 list=IP-MU } on-error={}
 :do { add address=197.231.184.0/21 list=IP-MU } on-error={}
+:do { add address=197.234.64.0/18 list=IP-MU } on-error={}
 :do { add address=197.242.184.0/21 list=IP-MU } on-error={}
 :do { add address=202.60.0.0/21 list=IP-MU } on-error={}
 :do { add address=202.123.0.0/19 list=IP-MU } on-error={}

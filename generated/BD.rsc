@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: BD
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BD&v4_format=prefix
 
@@ -19,6 +19,8 @@
 :do { add address=2001:df0:c40::/48 list=BDv6 } on-error={}
 :do { add address=2001:df0:da0::/48 list=BDv6 } on-error={}
 :do { add address=2001:df0:f80::/48 list=BDv6 } on-error={}
+:do { add address=2001:df0:fe0::/48 list=BDv6 } on-error={}
+:do { add address=2001:df0:1020::/48 list=BDv6 } on-error={}
 :do { add address=2001:df0:1640::/48 list=BDv6 } on-error={}
 :do { add address=2001:df0:1680::/48 list=BDv6 } on-error={}
 :do { add address=2001:df0:1880::/48 list=BDv6 } on-error={}
@@ -3943,6 +3945,9 @@
 :do { add address=192.232.58.0/23 list=IP-BD } on-error={}
 :do { add address=192.232.60.0/23 list=IP-BD } on-error={}
 :do { add address=192.232.62.0/23 list=IP-BD } on-error={}
+:do { add address=192.245.73.0/24 list=IP-BD } on-error={}
+:do { add address=192.245.75.0/24 list=IP-BD } on-error={}
+:do { add address=192.245.76.0/24 list=IP-BD } on-error={}
 :do { add address=198.15.27.0/24 list=IP-BD } on-error={}
 :do { add address=198.56.24.0/23 list=IP-BD } on-error={}
 :do { add address=202.0.94.0/24 list=IP-BD } on-error={}

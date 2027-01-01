@@ -1,10 +1,11 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: SN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SN&v4_format=prefix
 
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=SNv6]
 /ipv6 firewall address-list
 :do { add address=2001:4278::/32 list=SNv6 } on-error={}
+:do { add address=2001:43f8:1d0::/48 list=SNv6 } on-error={}
 :do { add address=2001:43f8:cf0::/48 list=SNv6 } on-error={}
 :do { add address=2001:43f8:cf1::/48 list=SNv6 } on-error={}
 :do { add address=2001:43f8:1400::/48 list=SNv6 } on-error={}
@@ -57,6 +58,7 @@
 :do { add address=196.60.40.0/24 list=IP-SN } on-error={}
 :do { add address=196.60.252.0/24 list=IP-SN } on-error={}
 :do { add address=196.207.192.0/18 list=IP-SN } on-error={}
+:do { add address=196.216.188.0/22 list=IP-SN } on-error={}
 :do { add address=196.223.252.0/24 list=IP-SN } on-error={}
 :do { add address=196.250.200.0/22 list=IP-SN } on-error={}
 :do { add address=213.154.64.0/19 list=IP-SN } on-error={}

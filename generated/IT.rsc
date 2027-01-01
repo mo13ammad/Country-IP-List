@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: IT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=IT&v4_format=prefix
 
@@ -1797,14 +1797,17 @@
 :do { add address=82.52.0.0/18 list=IP-IT } on-error={}
 :do { add address=82.52.64.0/19 list=IP-IT } on-error={}
 :do { add address=82.52.96.0/20 list=IP-IT } on-error={}
-:do { add address=82.52.112.0/21 list=IP-IT } on-error={}
+:do { add address=82.52.112.0/22 list=IP-IT } on-error={}
+:do { add address=82.52.116.0/22 list=IP-IT } on-error={}
 :do { add address=82.52.120.0/22 list=IP-IT } on-error={}
 :do { add address=82.52.124.0/23 list=IP-IT } on-error={}
 :do { add address=82.52.126.0/24 list=IP-IT } on-error={}
 :do { add address=82.52.127.0/24 list=IP-IT } on-error={}
 :do { add address=82.52.128.0/19 list=IP-IT } on-error={}
 :do { add address=82.52.160.0/19 list=IP-IT } on-error={}
-:do { add address=82.52.192.0/19 list=IP-IT } on-error={}
+:do { add address=82.52.192.0/21 list=IP-IT } on-error={}
+:do { add address=82.52.200.0/21 list=IP-IT } on-error={}
+:do { add address=82.52.208.0/20 list=IP-IT } on-error={}
 :do { add address=82.52.224.0/20 list=IP-IT } on-error={}
 :do { add address=82.52.240.0/22 list=IP-IT } on-error={}
 :do { add address=82.52.244.0/23 list=IP-IT } on-error={}

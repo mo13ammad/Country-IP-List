@@ -1,10 +1,9 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: SS
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SS&v4_format=prefix
 
 /ipv6 firewall address-list remove [/ipv6 firewall address-list find list=SSv6]
 /ipv6 firewall address-list
-:do { add address=2001:43f8:13b1::/48 list=SSv6 } on-error={}
 :do { add address=2001:43f8:1a40::/48 list=SSv6 } on-error={}
 :do { add address=2001:43f8:1a41::/48 list=SSv6 } on-error={}
 :do { add address=2c0f:5a0::/32 list=SSv6 } on-error={}

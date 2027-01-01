@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: ZW
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ZW&v4_format=prefix
 
@@ -22,7 +22,6 @@
 :do { add address=2c0f:f4a0::/32 list=ZWv6 } on-error={}
 :do { add address=2c0f:f758::/32 list=ZWv6 } on-error={}
 :do { add address=2c0f:f7a0::/32 list=ZWv6 } on-error={}
-:do { add address=2c0f:f8f0::/32 list=ZWv6 } on-error={}
 :do { add address=2c0f:fa98::/32 list=ZWv6 } on-error={}
 :do { add address=2c0f:fd48::/32 list=ZWv6 } on-error={}
 
@@ -59,7 +58,6 @@
 :do { add address=168.253.32.0/19 list=IP-ZW } on-error={}
 :do { add address=169.239.24.0/22 list=IP-ZW } on-error={}
 :do { add address=196.4.80.0/24 list=IP-ZW } on-error={}
-:do { add address=196.27.96.0/19 list=IP-ZW } on-error={}
 :do { add address=196.29.32.0/21 list=IP-ZW } on-error={}
 :do { add address=196.41.88.0/24 list=IP-ZW } on-error={}
 :do { add address=196.43.96.0/19 list=IP-ZW } on-error={}
@@ -67,7 +65,6 @@
 :do { add address=196.44.176.0/20 list=IP-ZW } on-error={}
 :do { add address=196.49.46.0/24 list=IP-ZW } on-error={}
 :do { add address=196.60.44.0/24 list=IP-ZW } on-error={}
-:do { add address=196.201.1.0/24 list=IP-ZW } on-error={}
 :do { add address=196.216.224.0/23 list=IP-ZW } on-error={}
 :do { add address=196.220.96.0/19 list=IP-ZW } on-error={}
 :do { add address=197.157.204.0/22 list=IP-ZW } on-error={}

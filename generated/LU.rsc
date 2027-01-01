@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: LU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=LU&v4_format=prefix
 
@@ -165,6 +165,7 @@
 :do { add address=5.189.220.0/23 list=IP-LU } on-error={}
 :do { add address=5.189.222.0/24 list=IP-LU } on-error={}
 :do { add address=5.252.24.0/22 list=IP-LU } on-error={}
+:do { add address=13.140.196.0/24 list=IP-LU } on-error={}
 :do { add address=31.13.213.0/24 list=IP-LU } on-error={}
 :do { add address=31.22.120.0/21 list=IP-LU } on-error={}
 :do { add address=31.171.215.0/24 list=IP-LU } on-error={}

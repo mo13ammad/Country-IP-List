@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: TZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TZ&v4_format=prefix
 
@@ -102,7 +102,6 @@
 :do { add address=41.78.168.0/22 list=IP-TZ } on-error={}
 :do { add address=41.79.68.0/22 list=IP-TZ } on-error={}
 :do { add address=41.79.184.0/22 list=IP-TZ } on-error={}
-:do { add address=41.79.248.0/22 list=IP-TZ } on-error={}
 :do { add address=41.86.160.0/19 list=IP-TZ } on-error={}
 :do { add address=41.93.0.0/17 list=IP-TZ } on-error={}
 :do { add address=41.188.128.0/18 list=IP-TZ } on-error={}

@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: BW
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BW&v4_format=prefix
 
@@ -82,6 +82,7 @@
 :do { add address=156.38.16.0/20 list=IP-BW } on-error={}
 :do { add address=168.167.0.0/16 list=IP-BW } on-error={}
 :do { add address=169.255.80.0/22 list=IP-BW } on-error={}
+:do { add address=196.2.2.0/24 list=IP-BW } on-error={}
 :do { add address=196.45.164.0/22 list=IP-BW } on-error={}
 :do { add address=196.49.24.0/24 list=IP-BW } on-error={}
 :do { add address=196.60.4.0/24 list=IP-BW } on-error={}

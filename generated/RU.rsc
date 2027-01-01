@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: RU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=RU&v4_format=prefix
 
@@ -5509,6 +5509,7 @@
 :do { add address=91.193.236.0/22 list=IP-RU } on-error={}
 :do { add address=91.193.240.0/22 list=IP-RU } on-error={}
 :do { add address=91.194.2.0/23 list=IP-RU } on-error={}
+:do { add address=91.194.11.0/24 list=IP-RU } on-error={}
 :do { add address=91.194.12.0/23 list=IP-RU } on-error={}
 :do { add address=91.194.16.0/23 list=IP-RU } on-error={}
 :do { add address=91.194.58.0/23 list=IP-RU } on-error={}
@@ -6374,6 +6375,7 @@
 :do { add address=91.226.132.0/22 list=IP-RU } on-error={}
 :do { add address=91.226.136.0/24 list=IP-RU } on-error={}
 :do { add address=91.226.137.0/24 list=IP-RU } on-error={}
+:do { add address=91.226.138.0/23 list=IP-RU } on-error={}
 :do { add address=91.226.140.0/22 list=IP-RU } on-error={}
 :do { add address=91.226.148.0/22 list=IP-RU } on-error={}
 :do { add address=91.226.152.0/22 list=IP-RU } on-error={}
@@ -8229,7 +8231,8 @@
 :do { add address=147.78.188.0/22 list=IP-RU } on-error={}
 :do { add address=147.138.224.0/22 list=IP-RU } on-error={}
 :do { add address=147.138.228.0/23 list=IP-RU } on-error={}
-:do { add address=147.138.230.0/23 list=IP-RU } on-error={}
+:do { add address=147.138.230.0/24 list=IP-RU } on-error={}
+:do { add address=147.138.231.0/24 list=IP-RU } on-error={}
 :do { add address=147.138.232.0/22 list=IP-RU } on-error={}
 :do { add address=147.138.236.0/22 list=IP-RU } on-error={}
 :do { add address=147.138.240.0/20 list=IP-RU } on-error={}

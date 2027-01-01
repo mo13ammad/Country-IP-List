@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: FI
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=FI&v4_format=prefix
 
@@ -60,7 +60,6 @@
 :do { add address=2001:7f8:7::/48 list=FIv6 } on-error={}
 :do { add address=2001:7f8:1d::/48 list=FIv6 } on-error={}
 :do { add address=2001:7f8:af::/48 list=FIv6 } on-error={}
-:do { add address=2001:7f8:b4::/48 list=FIv6 } on-error={}
 :do { add address=2001:8b8::/29 list=FIv6 } on-error={}
 :do { add address=2001:998::/29 list=FIv6 } on-error={}
 :do { add address=2001:9f0::/29 list=FIv6 } on-error={}

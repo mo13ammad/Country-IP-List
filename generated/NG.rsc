@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: NG
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=NG&v4_format=prefix
 
@@ -479,12 +479,12 @@
 :do { add address=196.6.204.0/22 list=IP-NG } on-error={}
 :do { add address=196.6.216.0/23 list=IP-NG } on-error={}
 :do { add address=196.6.228.0/24 list=IP-NG } on-error={}
+:do { add address=196.10.202.0/24 list=IP-NG } on-error={}
 :do { add address=196.10.231.0/24 list=IP-NG } on-error={}
 :do { add address=196.11.104.0/24 list=IP-NG } on-error={}
 :do { add address=196.11.150.0/23 list=IP-NG } on-error={}
 :do { add address=196.11.184.0/22 list=IP-NG } on-error={}
 :do { add address=196.11.231.0/24 list=IP-NG } on-error={}
-:do { add address=196.13.0.0/24 list=IP-NG } on-error={}
 :do { add address=196.13.103.0/24 list=IP-NG } on-error={}
 :do { add address=196.13.111.0/24 list=IP-NG } on-error={}
 :do { add address=196.13.112.0/24 list=IP-NG } on-error={}
@@ -493,7 +493,6 @@
 :do { add address=196.13.245.0/24 list=IP-NG } on-error={}
 :do { add address=196.22.6.0/24 list=IP-NG } on-error={}
 :do { add address=196.27.128.0/17 list=IP-NG } on-error={}
-:do { add address=196.28.10.0/24 list=IP-NG } on-error={}
 :do { add address=196.29.44.0/22 list=IP-NG } on-error={}
 :do { add address=196.32.224.0/23 list=IP-NG } on-error={}
 :do { add address=196.40.160.0/20 list=IP-NG } on-error={}

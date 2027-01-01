@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: CD
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CD&v4_format=prefix
 
@@ -95,7 +95,6 @@
 :do { add address=169.239.156.0/22 list=IP-CD } on-error={}
 :do { add address=169.239.212.0/22 list=IP-CD } on-error={}
 :do { add address=169.255.64.0/22 list=IP-CD } on-error={}
-:do { add address=169.255.120.0/22 list=IP-CD } on-error={}
 :do { add address=169.255.188.0/22 list=IP-CD } on-error={}
 :do { add address=169.255.204.0/22 list=IP-CD } on-error={}
 :do { add address=192.145.188.0/22 list=IP-CD } on-error={}

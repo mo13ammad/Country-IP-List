@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: MX
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=MX&v4_format=prefix
 
@@ -130,7 +130,6 @@
 :do { add address=2801:c4:ab::/48 list=MXv6 } on-error={}
 :do { add address=2801:c4:af::/48 list=MXv6 } on-error={}
 :do { add address=2801:c4:b0::/48 list=MXv6 } on-error={}
-:do { add address=2801:c4:b1::/48 list=MXv6 } on-error={}
 :do { add address=2801:c4:b3::/48 list=MXv6 } on-error={}
 :do { add address=2801:c4:b4::/48 list=MXv6 } on-error={}
 :do { add address=2801:c4:b5::/48 list=MXv6 } on-error={}
@@ -1820,7 +1819,6 @@
 :do { add address=201.131.16.0/22 list=IP-MX } on-error={}
 :do { add address=201.131.20.0/22 list=IP-MX } on-error={}
 :do { add address=201.131.32.0/24 list=IP-MX } on-error={}
-:do { add address=201.131.33.0/24 list=IP-MX } on-error={}
 :do { add address=201.131.34.0/23 list=IP-MX } on-error={}
 :do { add address=201.131.36.0/24 list=IP-MX } on-error={}
 :do { add address=201.131.40.0/24 list=IP-MX } on-error={}

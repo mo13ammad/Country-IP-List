@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: ZA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ZA&v4_format=prefix
 
@@ -11,7 +11,6 @@
 :do { add address=2001:4260::/32 list=ZAv6 } on-error={}
 :do { add address=2001:42a0::/32 list=ZAv6 } on-error={}
 :do { add address=2001:42c8::/32 list=ZAv6 } on-error={}
-:do { add address=2001:42d0::/40 list=ZAv6 } on-error={}
 :do { add address=2001:42f0::/32 list=ZAv6 } on-error={}
 :do { add address=2001:4308::/32 list=ZAv6 } on-error={}
 :do { add address=2001:4330::/32 list=ZAv6 } on-error={}
@@ -22,8 +21,6 @@
 :do { add address=2001:43f8:70::/45 list=ZAv6 } on-error={}
 :do { add address=2001:43f8:a0::/48 list=ZAv6 } on-error={}
 :do { add address=2001:43f8:100::/48 list=ZAv6 } on-error={}
-:do { add address=2001:43f8:110::/48 list=ZAv6 } on-error={}
-:do { add address=2001:43f8:120::/48 list=ZAv6 } on-error={}
 :do { add address=2001:43f8:1b0::/48 list=ZAv6 } on-error={}
 :do { add address=2001:43f8:1f0::/47 list=ZAv6 } on-error={}
 :do { add address=2001:43f8:1f2::/48 list=ZAv6 } on-error={}
@@ -63,6 +60,7 @@
 :do { add address=2001:43f8:1300::/48 list=ZAv6 } on-error={}
 :do { add address=2001:43f8:1330::/48 list=ZAv6 } on-error={}
 :do { add address=2001:43f8:13b0::/48 list=ZAv6 } on-error={}
+:do { add address=2001:43f8:13b1::/48 list=ZAv6 } on-error={}
 :do { add address=2001:43f8:1430::/48 list=ZAv6 } on-error={}
 :do { add address=2001:43f8:1450::/48 list=ZAv6 } on-error={}
 :do { add address=2001:43f8:14b0::/48 list=ZAv6 } on-error={}
@@ -627,6 +625,7 @@
 :do { add address=41.79.212.0/22 list=IP-ZA } on-error={}
 :do { add address=41.79.220.0/22 list=IP-ZA } on-error={}
 :do { add address=41.79.240.0/22 list=IP-ZA } on-error={}
+:do { add address=41.79.248.0/22 list=IP-ZA } on-error={}
 :do { add address=41.79.252.0/22 list=IP-ZA } on-error={}
 :do { add address=41.84.0.0/17 list=IP-ZA } on-error={}
 :do { add address=41.85.0.0/17 list=IP-ZA } on-error={}
@@ -679,10 +678,10 @@
 :do { add address=41.222.32.0/21 list=IP-ZA } on-error={}
 :do { add address=41.222.48.0/21 list=IP-ZA } on-error={}
 :do { add address=41.222.104.0/21 list=IP-ZA } on-error={}
+:do { add address=41.222.112.0/21 list=IP-ZA } on-error={}
 :do { add address=41.222.120.0/21 list=IP-ZA } on-error={}
 :do { add address=41.222.136.0/21 list=IP-ZA } on-error={}
 :do { add address=41.222.152.0/21 list=IP-ZA } on-error={}
-:do { add address=41.222.160.0/21 list=IP-ZA } on-error={}
 :do { add address=41.222.212.0/22 list=IP-ZA } on-error={}
 :do { add address=41.222.224.0/22 list=IP-ZA } on-error={}
 :do { add address=41.222.228.0/22 list=IP-ZA } on-error={}
@@ -1544,7 +1543,6 @@
 :do { add address=154.72.40.0/21 list=IP-ZA } on-error={}
 :do { add address=154.72.56.0/21 list=IP-ZA } on-error={}
 :do { add address=154.72.96.0/20 list=IP-ZA } on-error={}
-:do { add address=154.72.240.0/20 list=IP-ZA } on-error={}
 :do { add address=154.73.0.0/22 list=IP-ZA } on-error={}
 :do { add address=154.73.4.0/22 list=IP-ZA } on-error={}
 :do { add address=154.73.16.0/22 list=IP-ZA } on-error={}
@@ -1576,6 +1574,7 @@
 :do { add address=154.119.160.0/19 list=IP-ZA } on-error={}
 :do { add address=154.119.224.0/19 list=IP-ZA } on-error={}
 :do { add address=154.126.192.0/19 list=IP-ZA } on-error={}
+:do { add address=154.127.48.0/20 list=IP-ZA } on-error={}
 :do { add address=154.127.112.0/20 list=IP-ZA } on-error={}
 :do { add address=155.93.128.0/17 list=IP-ZA } on-error={}
 :do { add address=155.159.0.0/16 list=IP-ZA } on-error={}
@@ -2012,8 +2011,6 @@
 :do { add address=196.1.129.0/24 list=IP-ZA } on-error={}
 :do { add address=196.1.130.0/24 list=IP-ZA } on-error={}
 :do { add address=196.1.144.0/20 list=IP-ZA } on-error={}
-:do { add address=196.2.2.0/24 list=IP-ZA } on-error={}
-:do { add address=196.2.3.0/24 list=IP-ZA } on-error={}
 :do { add address=196.2.16.0/20 list=IP-ZA } on-error={}
 :do { add address=196.2.32.0/19 list=IP-ZA } on-error={}
 :do { add address=196.2.96.0/19 list=IP-ZA } on-error={}
@@ -2051,9 +2048,6 @@
 :do { add address=196.4.28.0/23 list=IP-ZA } on-error={}
 :do { add address=196.4.30.0/23 list=IP-ZA } on-error={}
 :do { add address=196.4.32.0/22 list=IP-ZA } on-error={}
-:do { add address=196.4.36.0/22 list=IP-ZA } on-error={}
-:do { add address=196.4.40.0/22 list=IP-ZA } on-error={}
-:do { add address=196.4.44.0/23 list=IP-ZA } on-error={}
 :do { add address=196.4.71.0/24 list=IP-ZA } on-error={}
 :do { add address=196.4.72.0/22 list=IP-ZA } on-error={}
 :do { add address=196.4.76.0/24 list=IP-ZA } on-error={}
@@ -2214,7 +2208,6 @@
 :do { add address=196.10.192.0/21 list=IP-ZA } on-error={}
 :do { add address=196.10.200.0/24 list=IP-ZA } on-error={}
 :do { add address=196.10.201.0/24 list=IP-ZA } on-error={}
-:do { add address=196.10.202.0/24 list=IP-ZA } on-error={}
 :do { add address=196.10.203.0/24 list=IP-ZA } on-error={}
 :do { add address=196.10.204.0/22 list=IP-ZA } on-error={}
 :do { add address=196.10.208.0/22 list=IP-ZA } on-error={}
@@ -2323,6 +2316,7 @@
 :do { add address=196.11.252.0/23 list=IP-ZA } on-error={}
 :do { add address=196.11.254.0/24 list=IP-ZA } on-error={}
 :do { add address=196.12.16.0/20 list=IP-ZA } on-error={}
+:do { add address=196.13.0.0/24 list=IP-ZA } on-error={}
 :do { add address=196.13.1.0/24 list=IP-ZA } on-error={}
 :do { add address=196.13.2.0/23 list=IP-ZA } on-error={}
 :do { add address=196.13.4.0/22 list=IP-ZA } on-error={}
@@ -2437,6 +2431,7 @@
 :do { add address=196.28.5.0/24 list=IP-ZA } on-error={}
 :do { add address=196.28.6.0/24 list=IP-ZA } on-error={}
 :do { add address=196.28.8.0/24 list=IP-ZA } on-error={}
+:do { add address=196.28.10.0/24 list=IP-ZA } on-error={}
 :do { add address=196.28.16.0/20 list=IP-ZA } on-error={}
 :do { add address=196.28.32.0/20 list=IP-ZA } on-error={}
 :do { add address=196.28.64.0/18 list=IP-ZA } on-error={}
@@ -2533,13 +2528,10 @@
 :do { add address=196.207.32.0/20 list=IP-ZA } on-error={}
 :do { add address=196.208.0.0/14 list=IP-ZA } on-error={}
 :do { add address=196.212.0.0/14 list=IP-ZA } on-error={}
-:do { add address=196.216.2.0/23 list=IP-ZA } on-error={}
 :do { add address=196.216.96.0/19 list=IP-ZA } on-error={}
 :do { add address=196.216.132.0/22 list=IP-ZA } on-error={}
 :do { add address=196.216.136.0/22 list=IP-ZA } on-error={}
 :do { add address=196.216.152.0/22 list=IP-ZA } on-error={}
-:do { add address=196.216.168.0/24 list=IP-ZA } on-error={}
-:do { add address=196.216.169.0/24 list=IP-ZA } on-error={}
 :do { add address=196.216.170.0/24 list=IP-ZA } on-error={}
 :do { add address=196.216.172.0/22 list=IP-ZA } on-error={}
 :do { add address=196.216.192.0/22 list=IP-ZA } on-error={}
@@ -2547,7 +2539,6 @@
 :do { add address=196.216.215.0/24 list=IP-ZA } on-error={}
 :do { add address=196.216.230.0/23 list=IP-ZA } on-error={}
 :do { add address=196.216.236.0/23 list=IP-ZA } on-error={}
-:do { add address=196.216.238.0/23 list=IP-ZA } on-error={}
 :do { add address=196.216.250.0/24 list=IP-ZA } on-error={}
 :do { add address=196.220.32.0/19 list=IP-ZA } on-error={}
 :do { add address=196.220.160.0/19 list=IP-ZA } on-error={}

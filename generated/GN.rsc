@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: GN
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GN&v4_format=prefix
 
@@ -14,7 +14,6 @@
 :do { add address=2c0f:6c40::/32 list=GNv6 } on-error={}
 :do { add address=2c0f:7100::/32 list=GNv6 } on-error={}
 :do { add address=2c0f:ee38::/32 list=GNv6 } on-error={}
-:do { add address=2c0f:f180::/32 list=GNv6 } on-error={}
 :do { add address=2c0f:f600::/32 list=GNv6 } on-error={}
 :do { add address=2c0f:f990::/32 list=GNv6 } on-error={}
 :do { add address=2c0f:fbd0::/32 list=GNv6 } on-error={}
@@ -39,11 +38,9 @@
 :do { add address=102.218.129.0/24 list=IP-GN } on-error={}
 :do { add address=102.218.136.0/22 list=IP-GN } on-error={}
 :do { add address=102.218.236.0/22 list=IP-GN } on-error={}
-:do { add address=154.73.56.0/22 list=IP-GN } on-error={}
 :do { add address=160.119.128.0/21 list=IP-GN } on-error={}
 :do { add address=196.49.40.0/24 list=IP-GN } on-error={}
 :do { add address=196.49.64.0/24 list=IP-GN } on-error={}
 :do { add address=196.60.38.0/24 list=IP-GN } on-error={}
 :do { add address=196.60.61.0/24 list=IP-GN } on-error={}
-:do { add address=197.149.168.0/22 list=IP-GN } on-error={}
 :do { add address=197.149.192.0/18 list=IP-GN } on-error={}

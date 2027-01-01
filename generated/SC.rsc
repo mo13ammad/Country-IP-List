@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: SC
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=SC&v4_format=prefix
 
@@ -1047,6 +1047,7 @@
 :do { add address=91.236.120.0/23 list=IP-SC } on-error={}
 :do { add address=91.237.104.0/23 list=IP-SC } on-error={}
 :do { add address=91.237.164.0/22 list=IP-SC } on-error={}
+:do { add address=91.237.230.0/24 list=IP-SC } on-error={}
 :do { add address=91.238.8.0/24 list=IP-SC } on-error={}
 :do { add address=91.241.4.0/24 list=IP-SC } on-error={}
 :do { add address=91.241.180.0/23 list=IP-SC } on-error={}
@@ -1560,6 +1561,9 @@
 :do { add address=195.245.80.0/23 list=IP-SC } on-error={}
 :do { add address=195.245.238.0/24 list=IP-SC } on-error={}
 :do { add address=196.1.120.0/21 list=IP-SC } on-error={}
+:do { add address=196.4.36.0/22 list=IP-SC } on-error={}
+:do { add address=196.4.40.0/22 list=IP-SC } on-error={}
+:do { add address=196.4.44.0/23 list=IP-SC } on-error={}
 :do { add address=196.13.208.0/24 list=IP-SC } on-error={}
 :do { add address=196.16.0.0/14 list=IP-SC } on-error={}
 :do { add address=196.46.148.0/22 list=IP-SC } on-error={}

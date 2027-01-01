@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: CG
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CG&v4_format=prefix
 
@@ -32,6 +32,7 @@
 :do { add address=160.113.0.0/16 list=IP-CG } on-error={}
 :do { add address=164.160.16.0/22 list=IP-CG } on-error={}
 :do { add address=169.255.72.0/22 list=IP-CG } on-error={}
+:do { add address=169.255.120.0/22 list=IP-CG } on-error={}
 :do { add address=196.43.240.0/24 list=IP-CG } on-error={}
 :do { add address=196.49.56.0/24 list=IP-CG } on-error={}
 :do { add address=196.49.60.0/24 list=IP-CG } on-error={}

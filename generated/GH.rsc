@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: GH
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GH&v4_format=prefix
 
@@ -7,7 +7,6 @@
 :do { add address=2001:43c0::/32 list=GHv6 } on-error={}
 :do { add address=2001:43e0::/32 list=GHv6 } on-error={}
 :do { add address=2001:43f8:1a0::/48 list=GHv6 } on-error={}
-:do { add address=2001:43f8:1d0::/48 list=GHv6 } on-error={}
 :do { add address=2001:43f8:240::/48 list=GHv6 } on-error={}
 :do { add address=2001:43f8:241::/48 list=GHv6 } on-error={}
 :do { add address=2001:43f8:2d0::/48 list=GHv6 } on-error={}
@@ -214,7 +213,6 @@
 :do { add address=196.201.4.0/23 list=IP-GH } on-error={}
 :do { add address=196.201.32.0/19 list=IP-GH } on-error={}
 :do { add address=196.216.180.0/22 list=IP-GH } on-error={}
-:do { add address=196.216.188.0/22 list=IP-GH } on-error={}
 :do { add address=196.216.228.0/23 list=IP-GH } on-error={}
 :do { add address=197.159.128.0/20 list=IP-GH } on-error={}
 :do { add address=197.190.0.0/15 list=IP-GH } on-error={}

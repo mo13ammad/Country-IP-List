@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: UA
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=UA&v4_format=prefix
 
@@ -279,7 +279,6 @@
 :do { add address=2a02:2000::/29 list=UAv6 } on-error={}
 :do { add address=2a02:2378::/32 list=UAv6 } on-error={}
 :do { add address=2a02:2540::/32 list=UAv6 } on-error={}
-:do { add address=2a02:2710::/32 list=UAv6 } on-error={}
 :do { add address=2a02:28d0::/32 list=UAv6 } on-error={}
 :do { add address=2a02:4be0::/32 list=UAv6 } on-error={}
 :do { add address=2a02:4e40::/32 list=UAv6 } on-error={}
@@ -1532,7 +1531,6 @@
 :do { add address=91.226.42.0/23 list=IP-UA } on-error={}
 :do { add address=91.226.44.0/23 list=IP-UA } on-error={}
 :do { add address=91.226.56.0/22 list=IP-UA } on-error={}
-:do { add address=91.226.138.0/23 list=IP-UA } on-error={}
 :do { add address=91.226.187.0/24 list=IP-UA } on-error={}
 :do { add address=91.226.190.0/23 list=IP-UA } on-error={}
 :do { add address=91.226.192.0/24 list=IP-UA } on-error={}

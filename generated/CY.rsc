@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: CY
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CY&v4_format=prefix
 
@@ -289,7 +289,6 @@
 :do { add address=2a10:a880::/29 list=CYv6 } on-error={}
 :do { add address=2a10:a980::/29 list=CYv6 } on-error={}
 :do { add address=2a10:b680::/32 list=CYv6 } on-error={}
-:do { add address=2a10:ec00::/29 list=CYv6 } on-error={}
 :do { add address=2a11:dc0::/29 list=CYv6 } on-error={}
 :do { add address=2a11:16c0::/29 list=CYv6 } on-error={}
 :do { add address=2a11:33c0::/29 list=CYv6 } on-error={}
@@ -620,7 +619,6 @@
 :do { add address=91.225.125.0/24 list=IP-CY } on-error={}
 :do { add address=91.227.40.0/23 list=IP-CY } on-error={}
 :do { add address=91.236.195.0/24 list=IP-CY } on-error={}
-:do { add address=91.237.230.0/24 list=IP-CY } on-error={}
 :do { add address=91.239.195.0/24 list=IP-CY } on-error={}
 :do { add address=91.245.222.0/24 list=IP-CY } on-error={}
 :do { add address=91.247.178.0/24 list=IP-CY } on-error={}

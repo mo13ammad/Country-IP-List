@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: UZ
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=UZ&v4_format=prefix
 
@@ -154,15 +154,7 @@
 :do { add address=94.154.128.0/22 list=IP-UZ } on-error={}
 :do { add address=94.158.48.0/20 list=IP-UZ } on-error={}
 :do { add address=94.158.208.0/21 list=IP-UZ } on-error={}
-:do { add address=94.230.224.0/24 list=IP-UZ } on-error={}
-:do { add address=94.230.225.0/24 list=IP-UZ } on-error={}
-:do { add address=94.230.226.0/24 list=IP-UZ } on-error={}
-:do { add address=94.230.227.0/24 list=IP-UZ } on-error={}
-:do { add address=94.230.228.0/22 list=IP-UZ } on-error={}
-:do { add address=94.230.232.0/24 list=IP-UZ } on-error={}
-:do { add address=94.230.233.0/24 list=IP-UZ } on-error={}
-:do { add address=94.230.234.0/23 list=IP-UZ } on-error={}
-:do { add address=94.230.236.0/22 list=IP-UZ } on-error={}
+:do { add address=94.230.224.0/20 list=IP-UZ } on-error={}
 :do { add address=94.232.24.0/22 list=IP-UZ } on-error={}
 :do { add address=94.232.253.0/24 list=IP-UZ } on-error={}
 :do { add address=95.214.208.0/22 list=IP-UZ } on-error={}
@@ -261,25 +253,7 @@
 :do { add address=213.110.238.0/23 list=IP-UZ } on-error={}
 :do { add address=213.148.16.0/21 list=IP-UZ } on-error={}
 :do { add address=213.148.28.0/22 list=IP-UZ } on-error={}
-:do { add address=213.206.32.0/22 list=IP-UZ } on-error={}
-:do { add address=213.206.36.0/23 list=IP-UZ } on-error={}
-:do { add address=213.206.38.0/24 list=IP-UZ } on-error={}
-:do { add address=213.206.39.0/24 list=IP-UZ } on-error={}
-:do { add address=213.206.40.0/24 list=IP-UZ } on-error={}
-:do { add address=213.206.41.0/24 list=IP-UZ } on-error={}
-:do { add address=213.206.42.0/24 list=IP-UZ } on-error={}
-:do { add address=213.206.43.0/24 list=IP-UZ } on-error={}
-:do { add address=213.206.44.0/23 list=IP-UZ } on-error={}
-:do { add address=213.206.46.0/24 list=IP-UZ } on-error={}
-:do { add address=213.206.47.0/24 list=IP-UZ } on-error={}
-:do { add address=213.206.48.0/24 list=IP-UZ } on-error={}
-:do { add address=213.206.49.0/24 list=IP-UZ } on-error={}
-:do { add address=213.206.50.0/23 list=IP-UZ } on-error={}
-:do { add address=213.206.52.0/22 list=IP-UZ } on-error={}
-:do { add address=213.206.56.0/23 list=IP-UZ } on-error={}
-:do { add address=213.206.58.0/24 list=IP-UZ } on-error={}
-:do { add address=213.206.59.0/24 list=IP-UZ } on-error={}
-:do { add address=213.206.60.0/22 list=IP-UZ } on-error={}
+:do { add address=213.206.32.0/19 list=IP-UZ } on-error={}
 :do { add address=213.230.64.0/18 list=IP-UZ } on-error={}
 :do { add address=213.232.225.0/24 list=IP-UZ } on-error={}
 :do { add address=213.232.245.0/24 list=IP-UZ } on-error={}

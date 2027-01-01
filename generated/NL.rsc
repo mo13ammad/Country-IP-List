@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: NL
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=NL&v4_format=prefix
 
@@ -867,7 +867,6 @@
 :do { add address=2a05:5540::/29 list=NLv6 } on-error={}
 :do { add address=2a05:5ac0::/29 list=NLv6 } on-error={}
 :do { add address=2a05:5f00::/29 list=NLv6 } on-error={}
-:do { add address=2a05:6440::/29 list=NLv6 } on-error={}
 :do { add address=2a05:6c80::/29 list=NLv6 } on-error={}
 :do { add address=2a05:6cc0::/29 list=NLv6 } on-error={}
 :do { add address=2a05:8400::/29 list=NLv6 } on-error={}
@@ -973,7 +972,6 @@
 :do { add address=2a07:2080::/29 list=NLv6 } on-error={}
 :do { add address=2a07:27c0::/29 list=NLv6 } on-error={}
 :do { add address=2a07:2b80::/29 list=NLv6 } on-error={}
-:do { add address=2a07:2c00::/29 list=NLv6 } on-error={}
 :do { add address=2a07:31c0::/29 list=NLv6 } on-error={}
 :do { add address=2a07:3200::/29 list=NLv6 } on-error={}
 :do { add address=2a07:3380::/29 list=NLv6 } on-error={}
@@ -1325,7 +1323,6 @@
 :do { add address=2a0d:89c0::/29 list=NLv6 } on-error={}
 :do { add address=2a0d:8ac0::/29 list=NLv6 } on-error={}
 :do { add address=2a0d:8c40::/29 list=NLv6 } on-error={}
-:do { add address=2a0d:8d05::/32 list=NLv6 } on-error={}
 :do { add address=2a0d:8d06::/31 list=NLv6 } on-error={}
 :do { add address=2a0d:9400::/29 list=NLv6 } on-error={}
 :do { add address=2a0d:9880::/29 list=NLv6 } on-error={}
@@ -5349,6 +5346,7 @@
 :do { add address=185.56.232.0/22 list=IP-NL } on-error={}
 :do { add address=185.57.8.0/22 list=IP-NL } on-error={}
 :do { add address=185.57.25.0/24 list=IP-NL } on-error={}
+:do { add address=185.57.27.0/24 list=IP-NL } on-error={}
 :do { add address=185.57.96.0/22 list=IP-NL } on-error={}
 :do { add address=185.57.140.0/22 list=IP-NL } on-error={}
 :do { add address=185.57.172.0/22 list=IP-NL } on-error={}

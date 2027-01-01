@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: TR
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=TR&v4_format=prefix
 
@@ -305,7 +305,6 @@
 :do { add address=2a09:5980::/29 list=TRv6 } on-error={}
 :do { add address=2a09:5b40::/29 list=TRv6 } on-error={}
 :do { add address=2a09:7200::/29 list=TRv6 } on-error={}
-:do { add address=2a09:7480::/29 list=TRv6 } on-error={}
 :do { add address=2a09:7c00::/29 list=TRv6 } on-error={}
 :do { add address=2a09:8200::/29 list=TRv6 } on-error={}
 :do { add address=2a09:8780::/29 list=TRv6 } on-error={}

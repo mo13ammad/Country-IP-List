@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: CM
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=CM&v4_format=prefix
 
@@ -26,7 +26,6 @@
 :do { add address=2c0f:f660::/32 list=CMv6 } on-error={}
 :do { add address=2c0f:f6c8::/32 list=CMv6 } on-error={}
 :do { add address=2c0f:f7d0::/32 list=CMv6 } on-error={}
-:do { add address=2c0f:fad8::/32 list=CMv6 } on-error={}
 :do { add address=2c0f:fae0::/32 list=CMv6 } on-error={}
 
 /ip firewall address-list remove [/ip firewall address-list find list=IP-CM]

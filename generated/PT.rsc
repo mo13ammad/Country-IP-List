@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: PT
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=PT&v4_format=prefix
 
@@ -88,7 +88,6 @@
 :do { add address=2a0d:e300::/29 list=PTv6 } on-error={}
 :do { add address=2a0d:f600::/29 list=PTv6 } on-error={}
 :do { add address=2a0e:1f40::/29 list=PTv6 } on-error={}
-:do { add address=2a0e:48c0::/29 list=PTv6 } on-error={}
 :do { add address=2a0e:5f00::/29 list=PTv6 } on-error={}
 :do { add address=2a0e:ec00::/30 list=PTv6 } on-error={}
 :do { add address=2a0e:ec04::/31 list=PTv6 } on-error={}
@@ -114,7 +113,6 @@
 :do { add address=2a12:c1c0::/29 list=PTv6 } on-error={}
 :do { add address=2a13:580::/29 list=PTv6 } on-error={}
 :do { add address=2a13:3500::/29 list=PTv6 } on-error={}
-:do { add address=2a13:3fc0::/29 list=PTv6 } on-error={}
 :do { add address=2a13:67c0::/29 list=PTv6 } on-error={}
 :do { add address=2a13:de80::/29 list=PTv6 } on-error={}
 :do { add address=2a13:f2c0::/29 list=PTv6 } on-error={}

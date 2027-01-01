@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: ZM
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=ZM&v4_format=prefix
 
@@ -22,7 +22,6 @@
 
 /ip firewall address-list remove [/ip firewall address-list find list=IP-ZM]
 /ip firewall address-list
-:do { add address=41.60.0.0/16 list=IP-ZM } on-error={}
 :do { add address=41.63.0.0/18 list=IP-ZM } on-error={}
 :do { add address=41.72.96.0/19 list=IP-ZM } on-error={}
 :do { add address=41.77.0.0/21 list=IP-ZM } on-error={}
@@ -56,7 +55,6 @@
 :do { add address=165.56.0.0/13 list=IP-ZM } on-error={}
 :do { add address=196.12.12.0/22 list=IP-ZM } on-error={}
 :do { add address=196.13.104.0/24 list=IP-ZM } on-error={}
-:do { add address=196.46.124.0/22 list=IP-ZM } on-error={}
 :do { add address=196.46.192.0/19 list=IP-ZM } on-error={}
 :do { add address=196.49.88.0/24 list=IP-ZM } on-error={}
 :do { add address=196.60.94.0/24 list=IP-ZM } on-error={}

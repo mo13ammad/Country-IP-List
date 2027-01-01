@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 10:26:04 UTC
+# Last update: 2027-01-01 18:37:58 UTC
 # Country: KE
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=KE&v4_format=prefix
 
@@ -184,6 +184,7 @@
 :do { add address=2c0f:f5e8::/32 list=KEv6 } on-error={}
 :do { add address=2c0f:f620::/32 list=KEv6 } on-error={}
 :do { add address=2c0f:f878::/32 list=KEv6 } on-error={}
+:do { add address=2c0f:fad8::/32 list=KEv6 } on-error={}
 :do { add address=2c0f:fae8::/32 list=KEv6 } on-error={}
 :do { add address=2c0f:fb50::/32 list=KEv6 } on-error={}
 :do { add address=2c0f:fb60::/32 list=KEv6 } on-error={}
@@ -225,6 +226,7 @@
 :do { add address=41.217.220.0/22 list=IP-KE } on-error={}
 :do { add address=41.220.112.0/20 list=IP-KE } on-error={}
 :do { add address=41.222.8.0/21 list=IP-KE } on-error={}
+:do { add address=41.222.160.0/21 list=IP-KE } on-error={}
 :do { add address=41.223.56.0/22 list=IP-KE } on-error={}
 :do { add address=41.223.148.0/22 list=IP-KE } on-error={}
 :do { add address=41.242.0.0/22 list=IP-KE } on-error={}
@@ -578,7 +580,6 @@
 :do { add address=196.60.168.0/23 list=IP-KE } on-error={}
 :do { add address=196.61.52.0/22 list=IP-KE } on-error={}
 :do { add address=196.96.0.0/12 list=IP-KE } on-error={}
-:do { add address=196.192.124.0/24 list=IP-KE } on-error={}
 :do { add address=196.200.16.0/20 list=IP-KE } on-error={}
 :do { add address=196.200.32.0/20 list=IP-KE } on-error={}
 :do { add address=196.201.128.0/19 list=IP-KE } on-error={}
