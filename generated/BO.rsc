@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 02:17:59 UTC
+# Last update: 2027-01-01 10:26:04 UTC
 # Country: BO
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=BO&v4_format=prefix
 
