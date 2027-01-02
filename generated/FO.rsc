@@ -1,4 +1,4 @@
-# Last update: 2027-01-02 00:21:07 UTC
+# Last update: 2027-01-02 07:19:30 UTC
 # Country: FO
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=FO&v4_format=prefix
 
