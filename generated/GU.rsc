@@ -1,4 +1,4 @@
-# Last update: 2027-01-01 18:37:58 UTC
+# Last update: 2027-01-02 00:21:07 UTC
 # Country: GU
 # Source: https://stat.ripe.net/data/country-resource-list/data.json?resource=GU&v4_format=prefix
 
